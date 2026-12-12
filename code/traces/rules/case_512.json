@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_512  cutoff 2026-12-17  budget $125  objective max_confirmed_outcomes\n\nQUESTION:\nThe latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_09 in scope_980 (Twin Cities, instagram_stories): 154 outcomes for $1310.68; qualifies\n- ad_11 in scope_980 (Twin Cities, instagram_stories): 238 outcomes for $1310.68; qualifies\n- ad_11 in scope_981 (Chicago, instagram_stories): 112 outcomes for $1392.58; qualifies\n\nADS:\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_398 ad_09 scope_980 max $62.0 effective 2026-12-16: Placement approval for this variant and segment.\n- ad-limit_399 ad_11 scope_980 max $62.0 effective 2026-12-16: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2581,
+  "output_tokens": 828
+ }
+}

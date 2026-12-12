@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_535  cutoff 2026-09-15  budget $140  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $140 today? The client needs eligible attributed first app opens and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one eligible first app open following a new install attributed to the ad.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_63 in scope_605 (designated area A, facebook_feed): 21 outcomes for $99.16; qualifies\n- ad_64 in scope_605 (designated area A, facebook_feed): 12 outcomes for $99.16; qualifies\n\nADS:\n- ad_63: copy \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_64: copy \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_118 ad_64 scope_605 max $70.0 effective 2026-09-14: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 10,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2414,
+  "output_tokens": 309
+ }
+}

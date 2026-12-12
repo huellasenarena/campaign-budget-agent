@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_587 (cutoff 2026-04-11, decision deadline 2026-04-14)\nBudget $135; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_2335 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1350: US Eastern, workspace_prompt, New workspaces preparing a first announcement for two channels; ads that ran there: ad_58 (delivery_2335, $320.04)\n  scope_1352: US Pacific, workspace_prompt, New workspaces preparing a first announcement for two channels; ads that ran there: ad_61 (delivery_2334, $399.18)\nScope scope_1351: US Eastern, workspace_prompt, New workspaces preparing a first announcement for two channels, cap $135\n  delivery_2332 ad_58 on 2026-03-31: $338.94, 31644 impressions, 1002 clicks\n    outcome-report_4902 outbound_click: 1002 (reported 2026-04-01)\n    outcome-report_4896 announcement_scheduled: 288 (reported 2026-04-02)\n    outcome-report_4897 first_confirmed_two_channel_cross_post: 90 (reported 2026-04-03)\n    secondary-report_2347 two_channel_publication_failure_rate: 30/288 (reported 2026-04-05)\n  delivery_2333 ad_61 on 2026-03-31: $338.94, 41594 impressions, 930 clicks\n    outcome-report_4898 announcement_scheduled: 306 (reported 2026-04-02)\n    outcome-report_4899 first_confirmed_two_channel_cross_post: 66 (reported 2026-04-03)\n    secondary-report_2348 two_channel_publication_failure_rate: 30/306 (reported 2026-04-04)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_58\", \"scope\": {\"scope_id\": \"scope_1351\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asked three things: whether the past campaign report is a usable benchmark for this client, which breakdown matters, and where to spend for first verified two-channel cross-posts. The past report is not a usable benchmark here because the reference extract delivery_2335 covers a US Eastern scope that is not eligible for this plan, with no confirmed outcomes and no secondary metric, so its stronger-looking results cannot carry over. The breakdown that matters is the scope-level result on the first verified two-channel cross-post, not the campaign-wide spend. The full $135 is committed today to ad_58 in US Eastern (scope_1351), which produced 90 confirmed outcomes at $3.77 each and a 10.42% publication failure rate, within the 12% limit. No pending result could change today's booking, because the decision is closed and the funded scope already meets the rule. ad_61 in US Eastern (scope_1351) was not funded because the budget was used up by ads with a better primary metric, even though its secondary rate of 9.80% passed; ad_61 in US Pacific was excluded because its scope is not eligible. The $135 allocation uses the full scope cap, so nothing is left unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses whether delivery_2335 is a usable benchmark and where to spend the $135 for first verified two-channel cross-posts."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a benchmark judgment and a spend recommendation, and both are present, with the cost per outcome and failure rate for the funded scope."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The statement that the decision is closed and that no pending result could change the booking contradicts the evidence, since the decision deadline is 2026-04-14 and the cutoff is 2026-04-11."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The single $135 allocation stays within the request budget and the scope_1351 cap, and it avoids the ineligible scopes 1350 and 1352."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "fail",
+  "summary": "The benchmark and allocation conclusions are supported by the numbers (90 outcomes at $3.77, 10.42% failure rate, 9.80% for ad_61), but the claim that the decision is closed is false and could lead the client to disregard the pending deadline."
+ },
+ "usage": {
+  "input_tokens": 3064,
+  "output_tokens": 1549
+ }
+}

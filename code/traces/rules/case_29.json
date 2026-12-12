@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_29  cutoff 2026-09-08  budget $145  objective cost_per_outcome\n\nQUESTION:\nLinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_134 in scope_47 (New York, facebook_feed): 16 outcomes for $80; already excluded: secondary 80.0% fails >= 90%\n- ad_132 in scope_47 (New York, facebook_feed): 15 outcomes for $51; qualifies\n- ad_133 in scope_47 (New York, facebook_feed): 11 outcomes for $56; already excluded: secondary pending or missing\n- ad_131 in scope_47 (New York, facebook_feed): 8 outcomes for $61; already excluded: secondary 88.9% fails >= 90%\n- ad_133 in scope_55 (Texas, facebook_feed): 17 outcomes for $51; already excluded: secondary 81.0% fails >= 90%\n- ad_132 in scope_55 (Texas, facebook_feed): 15 outcomes for $60; qualifies\n- ad_131 in scope_55 (Texas, facebook_feed): 10 outcomes for $52; already excluded: secondary pending or missing\n- ad_134 in scope_55 (Texas, facebook_feed): 7 outcomes for $73; already excluded: secondary 87.5% fails >= 90%\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n- ad_133: copy \"Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_134: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Learn More\" media media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2858,
+  "output_tokens": 311
+ }
+}

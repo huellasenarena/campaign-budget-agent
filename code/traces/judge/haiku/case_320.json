@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_320 (cutoff 2026-07-14, decision deadline 2026-07-17)\nBudget $150; objective cost_per_outcome; success event retained_eligible_soundgear_clips_order; limit eligible_soundgear_clips_return_rate <= 10%\nQuestion: How should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nBrief:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_1407: California, instagram_feed, Open-ear shoppers comparing earbuds for work calls, cap none\n  delivery_2410 ad_117 on 2026-07-03: $349.35, 23572 impressions, 840 clicks\n    outcome-report_5055 soundgear_order_placed: 155 (reported 2026-07-04)\n    outcome-report_5056 retained_eligible_soundgear_clips_order: 110 (reported 2026-07-10)\n    secondary-report_2421 eligible_soundgear_clips_return_rate: 10/155 (reported 2026-07-10)\n  delivery_2412 ad_121 on 2026-07-03: $349.35, 22874 impressions, 1349 clicks\n    outcome-report_5059 soundgear_order_placed: 488 (reported 2026-07-04)\n    outcome-report_5060 retained_eligible_soundgear_clips_order: 150 (reported 2026-07-10)\n    secondary-report_2423 eligible_soundgear_clips_return_rate: 65/435 (reported 2026-07-10)\n  ad-limit_537 ad_117: max $70.0, capacity None, effective 2026-07-07: Earlier provisional allocation limit.\n  ad-limit_538 ad_117: max $55.0, capacity None, effective 2026-07-13: Current signed spend clearance for this placement.\n  ad-limit_540 ad_117: max $150.0, capacity None, effective 2026-07-18: Next allocation window after the current booking closes.\nScope scope_1408: Florida, instagram_feed, Open-ear shoppers comparing earbuds for work calls, cap $130\n  delivery_2411 ad_118 on 2026-07-03: $349.35, 20822 impressions, 1105 clicks\n    outcome-report_5057 soundgear_order_placed: 225 (reported 2026-07-04)\n    outcome-report_5058 retained_eligible_soundgear_clips_order: 75 (reported 2026-07-10)\n    secondary-report_2422 eligible_soundgear_clips_return_rate: 15/225 (reported 2026-07-12)\n  ad-limit_539 ad_118: max $85.0, capacity None, effective 2026-07-13: Current signed spend clearance for this placement.\nAd ad_117: \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\nAd ad_118: \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\nAd ad_121: \"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_117\", \"scope\": {\"scope_id\": \"scope_1407\"}, \"allocation_usd\": 55}, {\"ad_variant_id\": \"ad_118\", \"scope\": {\"scope_id\": \"scope_1408\"}, \"allocation_usd\": 85}]\nunallocated_budget_usd: 10\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your $150 is split as $55 for ad_117 in California and $85 for ad_118 in Florida, with $10 left unspent. The $10 stays unspent because no other eligible ad has capacity under today's signed clearances. ad_117 costs $3.18 per outcome and ad_118 costs $4.66, but both are funded only up to their current signed caps, and ad_118's $130 scope cap does not bind. ad_121 received no money because its return rate of 14.9% fails the 10% secondary limit. The proposed creative comparison cannot change today's spend: it is still awaiting approval, has no results, and the $150 ad limit (ad-limit_540) only takes effect on 2026-07-18, after the 2026-07-17 decision deadline. As drafted, the question does not isolate ear fit because the two candidate clips also differ in use case and market, so I recommend no test for now.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The response gives the $150 split across California and Florida, states whether the pending creative comparison affects today's spend, and evaluates the draft creative question."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "It provides the current rollout allocation ($55 for ad_117, $85 for ad_118), the cost-per-outcome figures, and an explicit answer on whether the comparison should be recommended."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out: $349.35/110 = $3.18, $349.35/75 = $4.66, 65/435 = 14.9% return rate, $55 + $85 leaves $10, and the $150 limit (ad-limit_540) takes effect 2026-07-18, after the 2026-07-17 deadline."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the signed ad limits effective by the decision date, the $130 scope cap, and the 10% return-rate limit, and the later $150 limit is not used."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed, and the response correctly explains that the draft comparison would not isolate ear fit because the two clips also differ in use case and market."
+  },
+  "overall": "pass",
+  "summary": "The allocation, cost figures, return-rate exclusion, limit timing, and reasoning for declining the non-isolating comparison are all supported by the evidence and respect the written constraints."
+ },
+ "usage": {
+  "input_tokens": 3472,
+  "output_tokens": 1528
+ }
+}

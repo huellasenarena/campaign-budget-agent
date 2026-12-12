@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_515 (cutoff 2026-05-19, decision deadline 2026-05-21)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $150. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nScope scope_1437: Parbhani, google_display, People searching for directions to a participating parlour, cap none\n  delivery_2445 ad_72 on 2026-05-05: $531.88, 100169 impressions, 2480 clicks\n    outcome-report_5125 parlour_directions_tap: 300 (reported 2026-05-07)\n    outcome-report_5126 verified_eligible_in_store_purchase: 104 (reported 2026-05-08)\n    secondary-report_2456 invalid_campaign_code_rate: 24/300 (reported 2026-05-12)\n  ad-limit_597 ad_72: max $97.0, capacity None, effective 2026-05-12: Earlier provisional allocation limit.\n  ad-limit_598 ad_72: max $85.0, capacity None, effective 2026-05-18: Current signed spend clearance for this placement.\n  ad-limit_600 ad_72: max $150.0, capacity None, effective 2026-05-22: Next allocation window after the current booking closes.\nScope scope_1438: Nashik, google_display, People searching for directions to a participating parlour, cap $150\n  delivery_2446 ad_71 on 2026-05-05: $531.88, 66585 impressions, 1049 clicks\n    outcome-report_5127 parlour_directions_tap: 132 (reported 2026-05-06)\n    outcome-report_5128 verified_eligible_in_store_purchase: 80 (reported 2026-05-08)\n    secondary-report_2457 invalid_campaign_code_rate: 12/132 (reported 2026-05-11)\n  ad-limit_599 ad_71: max $65.0, capacity None, effective 2026-05-18: Current signed spend clearance for this placement.\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_72\", \"scope\": {\"scope_id\": \"scope_1437\"}, \"allocation_usd\": 85}, {\"ad_variant_id\": \"ad_71\", \"scope\": {\"scope_id\": \"scope_1438\"}, \"allocation_usd\": 65}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked how many dollars can go into next week's budget for receipt-verified eligible in-store purchases, and the plan commits $150 in total: $85 to ad_72 in Parbhani and $65 to ad_71 in Nashik, which together fill the $150 shared cap effective 2026-05-18 and leave $0 unallocated. ad_72 has the lower cost per outcome at $5.11 versus $6.65 for ad_71, and both ads are within the 10% invalid campaign code limit (8.00% and 9.09%), so both are funded. The $85 ad_72 figure is set by its current signed clearance, and ad_71's $65 is set by its signed clearance, so no money is left over; the $97 and $150 limits are not in effect for today's booking and the $150 limit effective 2026-05-22 cannot be used before the 2026-05-21 deadline. You asked which breakdown matters: the cost per verified in-store purchase is the one that matters, and the secondary invalid-code rate only has to stay at or below 10%. You asked what blocks more spending: the signed ad caps, not the shared cap, which would allow more. Because the plan commits the full $150, nothing is left to hold back, and the draft location-error creative test is awaiting approval, so it cannot change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers how many dollars can go into next week's budget, the cost-per-outcome basis, the blocking constraint, and the pending creative test status."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for how the second variant would be tested later, and the answer offers no proposed comparison (comparisons_json is empty) and no test design for the location-error creative question."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "Cost per outcome ($531.88/104 ≈ $5.11 and $531.88/80 ≈ $6.65), invalid-code rates (8.00% and 9.09%), and the cap effective dates are consistent with the evidence provided."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan commits $150 within the shared cap effective 2026-05-18, uses the signed per-ad limits in effect, and excludes the 2026-05-22 limit that cannot apply before the deadline."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "The request asks for a test of the second variant, and the answer proposes no comparison with two arms, a single varied element, a decision rule, or cost and timing, despite the draft creative question being available to design."
+  },
+  "overall": "fail",
+  "summary": "The allocation and rationale are accurate and respect constraints, but the client explicitly asked how to test the second variant later and the answer provides no test design or comparison, which leaves a requested item missing."
+ },
+ "usage": {
+  "input_tokens": 3371,
+  "output_tokens": 492
+ }
+}

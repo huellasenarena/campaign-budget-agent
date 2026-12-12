@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_275  cutoff 2026-04-26  budget $155  objective cost_per_outcome\n\nQUESTION:\nThe Renault dealer group needs a brief for one new still-image ad for Greater London. What should a small-fleet owner see in the image, and what should the ad say? Review Renault’s existing ads and Ford Pro UK’s creative. Explain which detail is worth borrowing and how the idea might help bring buyers to an eligible Kangoo E-Tech test drive. Give your spend recommendation for the current ads separately. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_257 (Greater London, facebook_feed): 12 outcomes for $120; already excluded: secondary 33.3% fails <= 18%\n- ad_76 in scope_257 (Greater London, facebook_feed): 19 outcomes for $120; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2449,
+  "output_tokens": 244
+ }
+}

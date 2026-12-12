@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_507  cutoff 2026-11-08  budget $155  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_586 (California, facebook_feed): 209 outcomes for $1142.24; qualifies\n- ad_38 in scope_586 (California, facebook_feed): 154 outcomes for $1142.24; qualifies\n\nADS:\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2316,
+  "output_tokens": 350
+ }
+}

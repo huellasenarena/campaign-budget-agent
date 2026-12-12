@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_195 (cutoff 2026-05-05, decision deadline 2026-05-09)\nBudget $160; objective cost_per_outcome; success event retained_order_with_featured_creme_bar; limit featured_bar_substitution_rate <= 10%\nQuestion: How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nBrief:\n# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n\nEVIDENCE AT CUTOFF:\nScope scope_1390: Northeast, facebook_feed, Shoppers browsing both featured Creme Bar flavors, cap $160\n  delivery_2387 ad_127 on 2026-04-24: $1593.44, 132355 impressions, 5550 clicks\n    outcome-report_5009 featured_bar_order_placed: 1793 (reported 2026-04-25)\n    outcome-report_5010 retained_order_with_featured_creme_bar: 320 (reported 2026-04-29)\n    secondary-report_2398 featured_bar_substitution_rate: 143/1793 (reported 2026-04-27)\n  delivery_2389 ad_129 on 2026-04-24: $1593.44, 114007 impressions, 4303 clicks\n    outcome-report_5013 featured_bar_order_placed: 1262 (reported 2026-04-26)\n    outcome-report_5014 retained_order_with_featured_creme_bar: 448 (reported 2026-04-29)\n    secondary-report_2400 featured_bar_substitution_rate: 194/1261 (reported 2026-04-30)\n  ad-limit_505 ad_127: max $75.0, capacity None, effective 2026-04-28: Earlier provisional allocation limit.\n  ad-limit_506 ad_127: max $60.0, capacity None, effective 2026-05-04: Current signed spend clearance for this placement.\n  ad-limit_508 ad_127: max $160.0, capacity None, effective 2026-05-10: Next allocation window after the current booking closes.\nScope scope_1391: Midwest, facebook_feed, Shoppers browsing both featured Creme Bar flavors, cap $160\n  delivery_2388 ad_128 on 2026-04-24: $1593.44, 157171 impressions, 5931 clicks\n    outcome-report_5011 featured_bar_order_placed: 1785 (reported 2026-04-26)\n    outcome-report_5012 retained_order_with_featured_creme_bar: 208 (reported 2026-04-29)\n    secondary-report_2399 featured_bar_substitution_rate: 136/1785 (reported 2026-04-28)\n  ad-limit_507 ad_128: max $90.0, capacity None, effective 2026-05-04: Current signed spend clearance for this placement.\nAd ad_127: \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\nAd ad_128: \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\nAd ad_129: \"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_127\", \"scope\": {\"scope_id\": \"scope_1390\"}, \"allocation_usd\": 60}, {\"ad_variant_id\": \"ad_128\", \"scope\": {\"scope_id\": \"scope_1391\"}, \"allocation_usd\": 90}]\nunallocated_budget_usd: 10\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked how to split the $160 across the Northeast and Midwest for retained orders with a featured Creme Bar. The current rollout gives $60 to ad_127 in the Northeast, which is its signed clearance cap, and $90 to ad_128 in the Midwest, which is its signed cap. That leaves $10 unallocated, and the unspent amount is unspent because no further signed clearance exists until the 2026-05-10 window, which is after the 2026-05-09 decision deadline, so it cannot be committed today. ad_129 was EXCLUDED because its secondary substitution rate was 15.4%, which fails the 10% limit, even though its $3.56 cost per outcome was the lowest. The draft isolated first-flavor creative question is not approved and does not change today's booking, because the plan's funded amounts are fixed by the signed caps and any pending test result cannot alter today's spend. Scope-level constraints in the written rules shaped the plan: the secondary limit removed ad_129 and the per-ad clearance caps set the amounts for the two funded ads.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer gives the two-market split, states that the pending creative test does not change today's spend, and explains why no comparison is recommended."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "It provides the current rollout allocation and addresses the pending draft test, and it is conditional whether a comparison should be recommended."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The 15.4% substitution rate (194/1261), the $3.56 cost per outcome for ad_129, and the cap amounts all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Both funded ads are within their signed caps and the 10% substitution limit, and the unspent $10 is correctly tied to the 2026-05-10 window after the deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test is proposed and the request asks for one only if the draft question addresses the goal, so none is required."
+  },
+  "overall": "pass",
+  "summary": "The plan allocates $60 to ad_127 and $90 to ad_128 within signed caps, excludes ad_129 for its 15.4% substitution rate, and correctly keeps the pending creative test from changing today's spend. Its figures check out against the evidence."
+ },
+ "usage": {
+  "input_tokens": 3568,
+  "output_tokens": 1645
+ }
+}

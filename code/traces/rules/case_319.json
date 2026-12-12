@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_319  cutoff 2026-11-04  budget $155  objective cost_per_outcome\n\nQUESTION:\nHow should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_1405 (California, facebook_feed): 133 outcomes for $1084.09; qualifies\n- ad_154 in scope_1405 (California, facebook_feed): 189 outcomes for $1084.09; already excluded: secondary 13.4% fails <= 8%\n- ad_38 in scope_1406 (New York, facebook_feed): 84 outcomes for $1084.09; qualifies\n\nADS:\n- ad_154: copy \"Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_533 ad_37 scope_1405 max $72.0 effective 2026-10-28: Earlier provisional allocation limit.\n- ad-limit_534 ad_37 scope_1405 max $92.0 effective 2026-11-03: Current signed spend clearance for this placement.\n- ad-limit_536 ad_37 scope_1405 max $155.0 effective 2026-11-09: Next allocation window after the current booking closes.\n- ad-limit_535 ad_38 scope_1406 max $88.0 effective 2026-11-03: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2760,
+  "output_tokens": 363
+ }
+}

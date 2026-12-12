@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_118 (cutoff 2026-11-04, decision deadline 2026-11-08)\nBudget $155; objective cost_per_outcome; success event first_completed_eligible_trade_in_estimate; limit invalid_estimate_rate <= 8%\nQuestion: Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\n\nBrief:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nEVIDENCE AT CUTOFF:\nScope scope_376: California, google_display, iPhone shoppers who opened a trade-in quote, cap none\n  delivery_885 ad_37 on 2026-10-24: $103.95, 8456 impressions, 261 clicks\n    outcome-report_1790 trade_in_estimate_started: 97 (reported 2026-10-27)\n    outcome-report_1793 first_completed_eligible_trade_in_estimate: pending, settles 2026-11-09 (reported 2026-11-01)\n    secondary-report_954 invalid_estimate_rate: 6/97 (reported 2026-10-27)\n  delivery_886 ad_38 on 2026-10-24: $103.95, 8840 impressions, 234 clicks\n    outcome-report_1791 trade_in_estimate_started: 91 (reported 2026-10-26)\n    outcome-report_1792 first_completed_eligible_trade_in_estimate: 10 (reported 2026-10-27)\n    secondary-report_955 invalid_estimate_rate: 5/91 (reported 2026-10-27)\n  ad-limit_81 ad_38: max $77.0, capacity None, effective 2026-11-03: Current approved ceiling for this delivery line.\nAd ad_37: \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\nAd ad_38: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_38\", \"scope\": {\"scope_id\": \"scope_376\"}, \"allocation_usd\": 77}]\nunallocated_budget_usd: 78\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit only $77 today, not the full $155: ad_38 in California is funded up to its approved ceiling of $77, and the remaining $78 stays unspent. The $78 is unspent because the approved ceiling for ad_38 (effective 2026-11-03) is $77 and no other ad qualifies for funding. Ad_38 is the only funded option because it cleared your rule of at least 8 confirmed outcomes with 10, at $10.39 per outcome, and its invalid estimate rate of 5.49% is within your 8% limit. Ad_37 in California received no money because it was EXCLUDED: no confirmed outcome by cutoff, so it is not an unproven option you can fund. Outcomes were counted only as the first completed trade-in estimate for a supported device and condition, and no pending result is shown that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer directly addresses whether the full $155 can be committed today, explaining that only $77 is fundable under the approved ceiling and identifying the funded option."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the unallocated shortfall ($78), the outcome count and cost per outcome for the funded option, and the decision on the unproven option, which covers what the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out against the evidence: 10 outcomes, $10.39 per outcome, 5/91 (5.49%) invalid rate, ad_37 with no confirmed outcome, and the $77 ceiling effective 2026-11-03."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays at the $77 approved ceiling for ad_38, and the agent does not fund the unproven ad_37 below the 8-outcome rule."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed in the answer, so this criterion does not apply."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly limits funding to ad_38 at $77 under its ceiling, excludes ad_37 for lacking confirmed outcomes, and states its numbers accurately. The only soft spot is that it does not mention that ad_37's pending outcome settles after the decision deadline, though this does not change today's decision."
+ },
+ "usage": {
+  "input_tokens": 2874,
+  "output_tokens": 1313
+ }
+}

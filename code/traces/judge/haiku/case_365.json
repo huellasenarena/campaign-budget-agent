@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_365 (cutoff 2026-05-06, decision deadline 2026-05-10)\nBudget $160; objective cost_per_outcome; success event retained_order_with_featured_creme_bar; limit featured_bar_substitution_rate <= 10%\nQuestion: Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nBrief:\n# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n\nEVIDENCE AT CUTOFF:\nScope scope_877: Northeast, instagram_feed, Shoppers browsing both featured Creme Bar flavors, cap $160\n  delivery_1662 ad_127 on 2026-04-15: $1609.58, 106669 impressions, 2307 clicks\n    outcome-report_3494 featured_bar_order_placed: 658 (reported 2026-04-16)\n    outcome-report_3495 retained_order_with_featured_creme_bar: 336 (reported 2026-04-20)\n    secondary-report_1731 featured_bar_substitution_rate: 42/658 (reported 2026-04-19)\n  ad-limit_296 ad_127: max $160.0, capacity None, effective 2026-04-30: Provisional allocation before review of participating retailer stock for featured flavors.\n  ad-limit_297 ad_127: max $160.0, capacity None, effective 2026-05-05: Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.\n  ad-limit_298 ad_127: max $160.0, capacity None, effective 2026-05-11: Next release for participating retailer stock for featured flavors.\nScope scope_878: Midwest, instagram_feed, Shoppers browsing both featured Creme Bar flavors, cap $160\n  delivery_1663 ad_128 on 2026-04-15: $1609.58, 132251 impressions, 4134 clicks\n    outcome-report_3496 featured_bar_order_placed: 1450 (reported 2026-04-18)\n    outcome-report_3497 retained_order_with_featured_creme_bar: 252 (reported 2026-04-20)\n    secondary-report_1732 featured_bar_substitution_rate: 110/1450 (reported 2026-04-19)\n  ad-limit_299 ad_128: max $80.0, capacity None, effective 2026-05-05: Approved local backup capacity.\nAd ad_127: \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\nAd ad_128: \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_127\", \"scope\": {\"scope_id\": \"scope_877\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Only $160 can be committed today, and it goes to ad_127 in the Northeast, which is funded at the full $160 approved by the May 5 operations review. The Northeast ad delivers about $4.79 per retained featured Creme Bar order with a 6.38% substitution rate, which is under the 10% limit, so it is the only plan that meets both the cost goal and the secondary limit. ad_128 in the Midwest received no money: it was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its approved backup capacity is $80. The remaining $0 is unspent because the approved $160 is the entire amount this plan allows today. The ad_128 result cannot change today's booking because its $80 is local backup capacity, and the Northeast availability cannot be transferred to it; ad_127's next release (ad-limit_298, effective May 11) falls after the May 10 deadline, so it cannot be used for today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer identifies the usable spend before the cutoff and applies the retained-order and substitution counting rule the client asked for."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the usable additional spend and nothing beyond the allocation."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_128's $80 is only local backup capacity that cannot change today's booking and that ad_127 is the only plan meeting both goals, but ad_128's approved $80 is not stated to be unusable and its 7.6% substitution rate (110/1450) is also under the 10% limit."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $160 allocation stays within the May 5 approved cap for ad_127 and does not use the May 11 release that falls after the May 10 deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation of $160 to ad_127 is arithmetically sound and respects the caps, but the rationale misstates ad_128's approved $80 backup capacity as unusable and wrongly claims ad_127 is the only plan under the substitution limit, which could mislead the client about whether additional spend can reach retained featured-bar orders."
+ },
+ "usage": {
+  "input_tokens": 3173,
+  "output_tokens": 1811
+ }
+}

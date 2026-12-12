@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_224  cutoff 2026-10-14  budget $130  objective cost_per_outcome\n\nQUESTION:\nHow should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_97 in scope_1398 (Colorado, instagram_feed): 160 outcomes for $880.64; qualifies\n- ad_99 in scope_1398 (Colorado, instagram_feed): 224 outcomes for $880.64; already excluded: secondary 15.0% fails <= 10%\n- ad_98 in scope_1399 (Texas, instagram_feed): 104 outcomes for $880.64; qualifies\n\nADS:\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n- ad_99: copy \"Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_521 ad_97 scope_1398 max $60.0 effective 2026-10-07: Earlier provisional allocation limit.\n- ad-limit_522 ad_97 scope_1398 max $45.0 effective 2026-10-13: Current signed spend clearance for this placement.\n- ad-limit_524 ad_97 scope_1398 max $130.0 effective 2026-10-19: Next allocation window after the current booking closes.\n- ad-limit_523 ad_98 scope_1399 max $75.0 effective 2026-10-13: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2752,
+  "output_tokens": 462
+ }
+}

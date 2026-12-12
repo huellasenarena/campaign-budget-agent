@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_145 (cutoff 2026-09-25, decision deadline 2026-09-28)\nBudget $125; objective net_value; success event retained_eligible_air_monarch_iv_order; limit eligible_air_monarch_iv_return_rate <= 10%\nQuestion: The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\n\nBrief:\n# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_390: São Paulo, google_display, Shoppers comparing everyday trainers for long shifts; ads that ran there: ad_92 (delivery_908, $1480.87)\nScope scope_389: California, google_display, Shoppers comparing everyday trainers for long shifts, cap $125\n  delivery_906 ad_92 on 2026-05-14: $1480.87, 122039 impressions, 6753 clicks\n    outcome-report_1840 air_monarch_order_placed: 1428 (reported 2026-05-17)\n    outcome-report_1841 retained_eligible_air_monarch_iv_order: 391 (reported 2026-05-22)\n    outcome-report_1844 retained_eligible_air_monarch_iv_order: 221 (reported 2026-05-24)\n    secondary-report_975 eligible_air_monarch_iv_return_rate: 102/1428 (reported 2026-05-23)\n  delivery_907 ad_93 on 2026-05-14: $1480.87, 142918 impressions, 4172 clicks\n    outcome-report_1842 air_monarch_order_placed: 1700 (reported 2026-05-15)\n    outcome-report_1843 retained_eligible_air_monarch_iv_order: 289 (reported 2026-05-22)\n    secondary-report_976 eligible_air_monarch_iv_return_rate: 119/1700 (reported 2026-05-21)\n  ad-limit_749 ad_92: max $125.0, capacity None, effective 2026-09-24: Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n  ad-limit_751 ad_93: max $125.0, capacity None, effective 2026-09-24: Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\nAd ad_92: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\nAd ad_93: \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_92\", \"scope\": {\"scope_id\": \"scope_389\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Recommend ad_92 (Air Monarch IV on and off the field, Shop Now) for the California block, because at the full $125 it projects 18 retained-eligible orders at $28 signed contribution each, or $504 total, which is $379 net before incentive. Ad_93 projects 24 orders at $18 each, or $432 total and $307 net before incentive, so ad_92 has higher net value at any equal per-order incentive because its higher margin outweighs its lower outcome count. Your request does not state a per-order incentive amount, so these figures exclude it; ad_92 stays net-positive while the incentive is below about $21.06 per order, and ad_93 only below about $12.79, so if the incentive reaches those levels the block should be left unallocated. Both ads pass the 10% return limit on settled history: ad_92 at 7.14% (102/1,428) and ad_93 at 7.00% (119/1,700). Ad_93 received no money because its fixed block $125 exceeds its cap (ad $125, scope $0), and the São Paulo ad_92 placement received none because scope not eligible. Only one reservation can be used, so the $125 block is committed today and the remaining budget is $0 unallocated.",
+ "model": "claude-sonnet-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "It compares signed contribution, projected retained orders and incentive sensitivity, then recommends ad_92 for the block."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "Projected outcomes, signed contribution, net value and the return-rate check are all given, and the missing incentive is flagged with breakeven values."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "It says ad_93 got no money because its $125 block exceeds its cap, but ad-limit_751 sets the cap at exactly $125, so the block fits; it also uses 221 retained orders for ad_92 without explaining why it ignores the 391 report."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "It books one full $125 block, makes no partial allocation, and the ad_92 reservation limit is effective before the cutoff."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed."
+  },
+  "overall": "fail",
+  "summary": "The recommendation and breakeven reasoning are sound, but the rationale falsely says ad_93 exceeds its cap, which misstates why it was rejected, and the choice of 221 over 391 retained orders is unexplained."
+ },
+ "usage": {
+  "input_tokens": 3443,
+  "output_tokens": 1233
+ }
+}

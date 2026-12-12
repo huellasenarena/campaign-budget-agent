@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_76  cutoff 2026-12-11  budget $135  objective cost_per_outcome\n\nQUESTION:\nCadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_353 (Greater London, youtube_in_feed): 288 outcomes for $1234.08; already excluded: secondary 83.3% fails >= 88%\n- ad_23 in scope_353 (Greater London, youtube_in_feed): 192 outcomes for $1234.08; qualifies\n\nADS:\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2416,
+  "output_tokens": 436
+ }
+}

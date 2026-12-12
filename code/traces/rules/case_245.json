@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_245  cutoff 2026-05-15  budget $150  objective net_value\n\nQUESTION:\nDailyObjects is using its Mumbai budget to improve contribution on kept Stack Leatherette orders. Use the signed contribution for each form of the ad and the request’s offer credit. Which full placement can pay for itself and contribute more? Count eligible Stack Leatherette orders paid, fulfilled, and kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_33 in scope_449 (Mumbai, facebook_feed): 90 outcomes for $661.25; qualifies\n- ad_34 in scope_449 (Mumbai, facebook_feed): 110 outcomes for $661.25; qualifies\n\nADS:\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_743 ad_33 scope_449 max $150.0 effective 2026-05-14: Signed account finance terms for this full $150 booking. Contribution is $10.50 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n- ad-limit_745 ad_34 scope_449 max $150.0 effective 2026-05-14: Signed account finance terms for this full $150 booking. Contribution is $7.40 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "highest_net_value",
+   "options": [
+    {
+     "ad_id": "ad_33",
+     "scope_id": "scope_449",
+     "limit_id": "ad-limit_743",
+     "amount_usd": 150.0
+    },
+    {
+     "ad_id": "ad_34",
+     "scope_id": "scope_449",
+     "limit_id": "ad-limit_745",
+     "amount_usd": 150.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 3017,
+  "output_tokens": 613
+ }
+}

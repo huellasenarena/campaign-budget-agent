@@ -1,0 +1,34 @@
+{
+ "prompt": "CASE case_33  cutoff 2026-11-18  decision deadline 2026-11-21\nBudget $50. Objective: cost_per_outcome. Success event: first_paid_delivered_eligible_app_order. Secondary limit: first_order_delivery_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nMeesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCAMPAIGN BRIEF:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_85 in Hyderabad (scope_124, facebook_feed, scope cap $50): spent $40 (delivery_519), 10 outcomes (outcome-report_1038), $4.00/outcome; secondary 4.00% (2/50, secondary-report_580) -> FUNDED $50\nUnallocated: $0\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg",
+ "output": {
+  "rationale": "Your $50 is going to ad_85 in Hyderabad, the only ad in the plan that passed the 10% delivery-failure limit: 2 of 50 orders failed (4.00%), and it produced 10 qualifying outcomes at $4.00 each, with $40 spent. The plan has $0 unallocated. I can't read a Meesho creative or any peer performance data here, so I can't identify a bundled incentive or confirm a fair benchmark, and the peer numbers can't be used to set a target for your campaign. For the delivery-message test, the funded ad_85 is the only ad with evidence, so the test runs on that ad.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_85 with current copy (control)",
+     "ad_85 with the delivery-to-PIN-code message placed first in the copy (test)"
+    ],
+    "varied": [
+     "Position and emphasis of the delivery-to-PIN-code message in the ad copy"
+    ],
+    "held_fixed": [
+     "Image media/flipkart/apparel-first-order-2747340085716616.jpg",
+     "CTA Shop Now",
+     "Scope scope_124 (Hyderabad, facebook_feed)",
+     "Client-funded budget",
+     "Qualifying outcome: first paid, delivered, eligible app order after an attributed click",
+     "Offer and serviceable pin codes"
+    ],
+    "decision_rule": "Choose the arm with the lower cost per first paid, delivered, eligible app order, but only if its first_order_delivery_failure_rate is at or below 10%; if the test arm fails that limit, keep the control. Decide by 2026-11-21.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 2391,
+  "output_tokens": 1274
+ }
+}

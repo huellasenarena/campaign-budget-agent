@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_236  cutoff 2026-06-04  budget $130  objective cost_per_outcome\n\nQUESTION:\nSeattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_1179 (Seattle, facebook_feed): 104 outcomes for $666.32; qualifies\n- ad_12 in scope_1179 (Seattle, facebook_feed): 104 outcomes for $666.32; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n- ad_146: copy \"Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_628 ad_12 scope_1179 max $130.0 effective 2026-05-31: The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.\n- ad-limit_629 ad_12 scope_1179 max $130.0 effective 2026-06-03: Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.\n- ad-limit_625 ad_13 scope_1179 max $130.0 effective 2026-05-31: The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.\n- ad-limit_626 ad_13 scope_1179 max $105.0 effective 2026-06-03: Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_1179",
+    "reason": "Seattle mobile video clearance requires a video showing a working pickup-time choice; ad_12 is text only with no media file",
+    "source": "ad-limit_629"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2770,
+  "output_tokens": 757
+ }
+}

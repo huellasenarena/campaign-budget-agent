@@ -1,0 +1,33 @@
+{
+ "prompt": "CASE case_143  cutoff 2026-02-04  decision deadline 2026-02-07\nBudget $145. Objective: cost_per_outcome. Success event: verified_first_published_working_project. Secondary limit: post_publish_verification_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $145. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCAMPAIGN BRIEF:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_113 in Northeast (scope_1385, youtube_in_feed, scope cap $110): spent $516.95 (delivery_2381), 85 outcomes (outcome-report_4998), $6.08/outcome; secondary 7.69% (34/442, secondary-report_2392); ad cap $82 (ad-limit_498) -> FUNDED $82 (funded only up to its cap ($82))\n- ad_114 in West Coast (scope_1386, youtube_in_feed, scope cap $90): spent $516.95 (delivery_2382), 55 outcomes (outcome-report_5000), $9.40/outcome; secondary 7.45% (35/470, secondary-report_2393); ad cap $63 (ad-limit_499) -> FUNDED $63\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [{\"ad_ids\": [\"ad_113\", \"ad_114\"], \"scope_ids\": [\"scope_1385\", \"scope_1386\"], \"max_usd\": 145.0, \"source\": \"question: shared cap published and effective 2026-02-03 ($145), the latest shared cap effective on or before cutoff 2026-02-04\"}], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_497 ad_113 scope_1385 max $94.0 capacity None effective 2026-01-28: Earlier provisional allocation limit.\n- ad-limit_498 ad_113 scope_1385 max $82.0 capacity None effective 2026-02-03: Current signed spend clearance for this placement.\n- ad-limit_500 ad_113 scope_1385 max $145.0 capacity None effective 2026-02-08: Next allocation window after the current booking closes.\n- ad-limit_499 ad_114 scope_1386 max $63.0 capacity None effective 2026-02-03: Current signed spend clearance for this placement.",
+ "output": {
+  "rationale": "The full $145 you have left can go into next week's budget: $82 to ad_113 in the Northeast and $63 to ad_114 on the West Coast, so nothing is unallocated. The shared $145 cap effective 2026-02-03 is the binding limit, and each ad is held to its current signed clearance (ad-limit_498 and ad-limit_499, both effective 2026-02-03). The $153 cap from 2026-01-28 is superseded, and the $145 limit effective 2026-02-08 is not in force at the cutoff, so it cannot raise this week's amounts. The breakdown that matters is cost per verified first published project: ad_113 came in at $6.08 and ad_114 at $9.40, but both stay within the secondary limit of post-publish verification failure rate at or below 10% (7.69% and 7.45%), so both remain eligible and the funding follows the clearances. No ad was excluded, no written minimum-outcome or placement rule applied, and no budget is unspent. The workflow-check timing question has no completed test results yet, so the proposed comparison is set out below and would only be decided after approval.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_113 with the workflow check stated early in the video",
+     "ad_113 with the workflow check stated late in the video"
+    ],
+    "varied": [
+     "timing of the workflow check line within the ad"
+    ],
+    "held_fixed": [
+     "video media media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+     "CTA none",
+     "scope_1385 Northeast audience and placement youtube_in_feed",
+     "spend cap $82 under ad-limit_498",
+     "starter brief and campaign_24 success event"
+    ],
+    "decision_rule": "Pick the arm with the lower cost per verified first published project, but only if its post_publish_verification_failure_rate is at or below 10%; if neither arm meets the limit, keep neither and do not change the plan.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3184,
+  "output_tokens": 2029
+ }
+}

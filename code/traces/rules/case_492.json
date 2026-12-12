@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_492  cutoff 2026-06-18  budget $155  objective net_value\n\nQUESTION:\nWhich additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_966 (New York, instagram_stories): 276 outcomes for $943.32; qualifies\n- ad_124 in scope_967 (Massachusetts, instagram_stories): 204 outcomes for $943.32; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_386 ad_123 scope_966 max $155.0 effective 2026-06-12: Provisional allocation before review of stock and contribution by Coastal Collection SKU.\n- ad-limit_387 ad_123 scope_966 max $0.0 effective 2026-06-17: Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.\n- ad-limit_388 ad_123 scope_966 max $155.0 effective 2026-06-22: Next release for stock and contribution by Coastal Collection SKU.\n- ad-limit_389 ad_124 scope_967 max $77.0 effective 2026-06-17: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_966",
+    "reason": "Ad limit set to $0 with no transfer of availability; the note says availability is local and cannot be transferred.",
+    "source": "ad-limit_387"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2613,
+  "output_tokens": 694
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_74  cutoff 2026-05-05  budget $160  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_352 (Northeast, instagram_feed): 22 outcomes for $77.56; qualifies\n- ad_128 in scope_352 (Northeast, instagram_feed): 13 outcomes for $77.56; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_74 ad_128 scope_352 max $80.0 effective 2026-05-04: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2456,
+  "output_tokens": 528
+ }
+}

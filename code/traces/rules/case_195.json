@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_195  cutoff 2026-05-05  budget $160  objective cost_per_outcome\n\nQUESTION:\nHow should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_1390 (Northeast, facebook_feed): 320 outcomes for $1593.44; qualifies\n- ad_129 in scope_1390 (Northeast, facebook_feed): 448 outcomes for $1593.44; already excluded: secondary 15.4% fails <= 10%\n- ad_128 in scope_1391 (Midwest, facebook_feed): 208 outcomes for $1593.44; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n- ad_129: copy \"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_505 ad_127 scope_1390 max $75.0 effective 2026-04-28: Earlier provisional allocation limit.\n- ad-limit_506 ad_127 scope_1390 max $60.0 effective 2026-05-04: Current signed spend clearance for this placement.\n- ad-limit_508 ad_127 scope_1390 max $160.0 effective 2026-05-10: Next allocation window after the current booking closes.\n- ad-limit_507 ad_128 scope_1391 max $90.0 effective 2026-05-04: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2810,
+  "output_tokens": 578
+ }
+}

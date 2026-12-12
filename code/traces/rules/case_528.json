@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_528  cutoff 2026-10-17  budget $130  objective cost_per_outcome\n\nQUESTION:\nReview the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_97 in scope_211 (Colorado, instagram_feed): 84 outcomes for $486.92; qualifies\n- ad_174 in scope_211 (Colorado, instagram_feed): 147 outcomes for $486.92; qualifies\n\nADS:\n- ad_174: copy \"Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2406,
+  "output_tokens": 153
+ }
+}

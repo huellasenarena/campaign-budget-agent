@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_432  cutoff 2026-12-09  budget $135  objective cost_per_outcome\n\nQUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_552 (Greater London, facebook_feed): None outcomes for $342.35; already excluded: no confirmed outcome by cutoff\n- ad_23 in scope_552 (Greater London, facebook_feed): 50 outcomes for $406.6; qualifies\n\nADS:\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_112 ad_23 scope_552 max $67.0 effective 2026-12-08: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2461,
+  "output_tokens": 401
+ }
+}

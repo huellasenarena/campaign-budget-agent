@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_452  cutoff 2026-05-21  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Would showing the correct parlour name first reduce location errors? Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_71 in scope_1296 (Nashik, facebook_feed): 96 outcomes for $488.52; qualifies\n- ad_72 in scope_1297 (Parbhani, facebook_feed): 96 outcomes for $488.52; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n- ad_73: copy \"Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1296",
+    "reason": "Placement approval requires Parbhani participating parlour wording and storefront creative; ad_71 copy names Nashik and its media is Nashik-specific.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_73",
+    "scope_id": null,
+    "reason": "Placement approval requires Parbhani participating parlour wording; ad_73 copy says 'Amul Parlour near you' and does not use Parbhani wording.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2471,
+  "output_tokens": 1171
+ }
+}

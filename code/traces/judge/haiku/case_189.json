@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_189 (cutoff 2026-11-13, decision deadline 2026-11-16)\nBudget $130; objective cost_per_outcome; success event first_verified_assigned_workflow_after_install; limit correct_practice_org_share_of_workflow_starts >= 82%\nQuestion: GitHub wants to fund the Northeast workflow with the lowest cost per verified first completion. Check the practice-organization audit before booking. Use its latest published snapshot even if reconciliation is pending. Count a new install’s first verified assigned workflow if its output matches the expected result. The audited rate must be at least 82%. Divide audited first workflow starts in the developer’s assigned practice organization by all audited first workflow starts after attributed installs. The audit includes starts that never reach verification. If the latest audit is pending, defer that ad and use the settled eligible alternative if available.\n\nBrief:\n# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_416: Warsaw, youtube_in_feed, Maintainers trying the assigned workflow in a practice organization; ads that ran there: ad_139 (delivery_948, $559.38)\nScope scope_415: Northeast, youtube_in_feed, Maintainers trying the assigned workflow in a practice organization, cap $130\n  delivery_946 ad_139 on 2026-10-30: $559.38, 68719 impressions, 2056 clicks\n    outcome-report_1930 attributed_new_copilot_app_install: 618 (reported 2026-11-02)\n    outcome-report_1931 first_verified_assigned_workflow_after_install: 144 (reported 2026-11-03)\n    outcome-report_1934 first_verified_assigned_workflow_after_install: 84 (reported 2026-11-09)\n    secondary-report_1015 workflow_verification_failure_rate: 60/618 (reported 2026-11-02)\n    secondary-report_2516 correct_practice_org_share_of_workflow_starts: 50/60 (reported 2026-11-12)\n  delivery_947 ad_140 on 2026-10-30: $559.38, 41302 impressions, 1241 clicks\n    outcome-report_1932 attributed_new_copilot_app_install: 450 (reported 2026-11-02)\n    outcome-report_1933 first_verified_assigned_workflow_after_install: 108 (reported 2026-11-03)\n    secondary-report_1016 workflow_verification_failure_rate: 42/450 (reported 2026-11-02)\n    secondary-report_2518 correct_practice_org_share_of_workflow_starts: 85/98 (reported 2026-11-09)\n    secondary-report_2517 correct_practice_org_share_of_workflow_starts: pending, settles 2026-11-18 (reported 2026-11-12)\nAd ad_139: \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\nAd ad_140: \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_139\", \"scope\": {\"scope_id\": \"scope_415\"}, \"allocation_usd\": 130}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked for the Northeast workflow with the lowest cost per verified first completion, so the plan funds ad_139 at $130, the scope cap, because it has a settled audit of 83.33% (50/60), which clears the 82% minimum. ad_140 has a lower cost per outcome at $5.18, but its practice-organization audit is still pending until 2026-11-18, after the 2026-11-16 decision deadline, so that pending result cannot change today's booking and ad_140 is excluded because its secondary result is pending or missing. ad_139 in Warsaw is excluded because that scope is not eligible for this Northeast plan. The full $130 that can be committed today is booked, so $0 is unallocated. No written exclusions or blocks were applied, and the Northeast cap of $130 was the rule that shaped the booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses the Northeast lowest-cost-per-verified-completion question, the audit check, and the deferral rule for ad_140."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks for a booking decision and audit check, not a separate cost, shortfall, timestamp, or explanation beyond the allocation and rationale given."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures check out: ad_139's settled audit is 50/60 (83.33%), ad_140's cost per outcome is $5.18 ($559.38/108), and its pending audit settles 2026-11-18."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one ad at the $130 scope cap, defers ad_140 because its latest audit is pending, and excludes the ineligible Warsaw scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so there is no test design to grade."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly defers ad_140 under the pending-audit rule, books the settled eligible alternative ad_139 at the $130 cap, and its cited figures match the evidence. The only ambiguity, the ad_140 audit snapshot reported 2026-11-09, is covered by the request's deferral instruction."
+ },
+ "usage": {
+  "input_tokens": 3217,
+  "output_tokens": 1577
+ }
+}

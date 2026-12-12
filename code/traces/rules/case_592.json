@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_592  cutoff 2026-04-22  budget $204  objective cost_per_outcome\n\nQUESTION:\nRenault wants small-fleet buyers to arrive for the right electric van at a participating dealer. Recommend an A/B test of a clearer booking cue. Use the mature evidence to fund the approved rollout placements in Greater London and West Midlands up to their applicable caps. Assess a separate test slot in Greater London using the balance after those rollout allocations. A useful comparison requires at least $28 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_315 (Greater London, facebook_feed): 23 outcomes for $104; qualifies\n- ad_76 in scope_315 (Greater London, facebook_feed): 30 outcomes for $104; already excluded: secondary 20.7% fails <= 18%\n- ad_76 in scope_316 (West Midlands, facebook_feed): 16 outcomes for $104; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_51 ad_75 scope_315 max $95.0 effective 2026-04-17: Provisional clearance before the placement review.\n- ad-limit_52 ad_75 scope_315 max $69.0 effective 2026-04-21: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2642,
+  "output_tokens": 498
+ }
+}

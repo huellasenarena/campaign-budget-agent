@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_472 (cutoff 2026-12-17, decision deadline 2026-12-20)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: The latest performance deck credits one creative for net contribution from retained eligible playsets. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nScope scope_949: Northeast, instagram_feed, Gift buyers who saved a Calico Critters playset, cap $62\n  delivery_1766 ad_50 on 2026-12-01: $553.6, 50573 impressions, 1227 clicks\n    outcome-report_3710 playset_order_placed: 510 (reported 2026-12-02)\n    outcome-report_3711 retained_eligible_playset_order: 136 (reported 2026-12-08)\n    outcome-report_3716 planning_deck_credited_outcomes: 184 (reported 2026-12-10)\n    secondary-report_1835 late_gift_delivery_rate: 30/510 (reported 2026-12-05)\n  delivery_1767 ad_51 on 2026-12-01: $553.6, 45246 impressions, 1605 clicks\n    outcome-report_3712 playset_order_placed: 660 (reported 2026-12-03)\n    outcome-report_3713 retained_eligible_playset_order: 184 (reported 2026-12-08)\n    secondary-report_1836 late_gift_delivery_rate: 36/660 (reported 2026-12-04)\n  ad-limit_368 ad_50: max $62.0, capacity None, effective 2026-12-16: Placement approval for this variant and segment.\n  ad-limit_369 ad_51: max $62.0, capacity None, effective 2026-12-16: Placement approval for this variant and segment.\nScope scope_950: Midwest, instagram_feed, Gift buyers who saved a Calico Critters playset, cap $35\n  delivery_1768 ad_51 on 2026-12-01: $588.16, 45088 impressions, 1953 clicks\n    outcome-report_3714 playset_order_placed: 903 (reported 2026-12-04)\n    outcome-report_3715 retained_eligible_playset_order: 112 (reported 2026-12-08)\n    secondary-report_1837 late_gift_delivery_rate: 49/903 (reported 2026-12-05)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_51\", \"scope\": {\"scope_id\": \"scope_949\"}, \"allocation_usd\": 62}, {\"ad_variant_id\": \"ad_51\", \"scope\": {\"scope_id\": \"scope_950\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 28\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, so the plan funds ad_51 in two places: $62 in the Northeast and $35 in the Midwest, for $97 committed of your $125 budget. Ad_51 produced the lowest cost per retained eligible playset order in the Northeast ($3.01 versus $4.07 for ad_50) and also delivered orders in the Midwest at $5.25 each. ad_50 was NOT FUNDED because the scope_949 scope cap was used up by ads with a better primary metric. The remaining $28 is unspent because no further approved room with delivery-level support exists in the available scopes under the 8% late-gift delivery limit; ad_50 is not funded in Northeast, and no other approved scope had capacity. The Northeast ad_51 placement passes the 8% late-gift delivery limit at 5.45%, and the Midwest placement passes at 5.43%. Account note: the $28 remains uncommitted and can be used only after room with supporting results is approved. The pending result cannot change today's booking, since the decision was made on the reported figures as of the cutoff.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale states which version (ad_51), where (Northeast and Midwest), and how much ($62 and $35) the client asked for."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for the allocation, and the answer gives the version, the scopes, the dollar amounts, and the unallocated remainder."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost-per-order figures ($3.01, $4.07, $5.25) and late-gift rates (5.45%, 5.43%) match the evidence, and ad_51 does have the lower cost per retained order in the Northeast."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the scope caps, the Midwest allocation is the $35 cap, and both placements are under the 8% late-gift limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation is well supported by the retained-order and late-delivery figures and respects the caps. The main weakness is the muddled rationale for not funding ad_50, which says the scope_949 cap was 'used up by ads with a better primary metric' when the cap was simply allocated to ad_51. The pending ad_50 result is also not discussed beyond a single sentence, so the client gets less clarity than the request implies."
+ },
+ "usage": {
+  "input_tokens": 3377,
+  "output_tokens": 1568
+ }
+}

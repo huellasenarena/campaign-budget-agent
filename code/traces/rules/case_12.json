@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_12  cutoff 2026-12-16  budget $125  objective net_value\n\nQUESTION:\nBarnes & Noble has $125 to commit before the playset shipping cutoff. Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner. Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_51 in scope_46 (Northeast, facebook_feed): 19 outcomes for $58; already excluded: secondary 17.4% fails <= 13%\n- ad_53 in scope_46 (Northeast, facebook_feed): 16 outcomes for $73; qualifies\n- ad_52 in scope_46 (Northeast, facebook_feed): 12 outcomes for $80; already excluded: secondary pending or missing\n- ad_50 in scope_46 (Northeast, facebook_feed): 8 outcomes for $58; qualifies\n- ad_51 in scope_101 (Midwest, facebook_feed): 18 outcomes for $76; already excluded: secondary 18.2% fails <= 13%\n- ad_53 in scope_101 (Midwest, facebook_feed): 15 outcomes for $61; qualifies\n- ad_52 in scope_101 (Midwest, facebook_feed): 13 outcomes for $72; already excluded: secondary pending or missing\n- ad_50 in scope_101 (Midwest, facebook_feed): 8 outcomes for $76; qualifies\n\nADS:\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n- ad_52: copy \"Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_53: copy \"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2905,
+  "output_tokens": 730
+ }
+}

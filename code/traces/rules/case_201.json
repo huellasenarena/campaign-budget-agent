@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_201  cutoff 2026-03-25  budget $160  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for retained Fold8 switcher orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_41 in scope_760 (California, instagram_feed): 224 outcomes for $1242.56; qualifies\n- ad_42 in scope_760 (California, instagram_feed): 128 outcomes for $1242.56; qualifies\n- ad_42 in scope_761 (Texas, instagram_feed): 80 outcomes for $1320.16; qualifies\n\nADS:\n- ad_41: copy \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_42: copy \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_208 ad_41 scope_760 max $80.0 effective 2026-03-24: Placement approval for this variant and segment.\n- ad-limit_209 ad_42 scope_760 max $80.0 effective 2026-03-24: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2523,
+  "output_tokens": 578
+ }
+}

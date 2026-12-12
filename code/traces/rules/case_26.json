@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_26  cutoff 2026-07-23  budget $162  objective cost_per_outcome\n\nQUESTION:\nJBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_121 in scope_70 (Florida, facebook_feed): 19 outcomes for $52; already excluded: secondary 17.4% fails <= 12%\n- ad_120 in scope_70 (Florida, facebook_feed): 16 outcomes for $72; qualifies\n- ad_118 in scope_70 (Florida, facebook_feed): 14 outcomes for $60; already excluded: secondary pending or missing\n- ad_117 in scope_70 (Florida, facebook_feed): 9 outcomes for $64; qualifies\n- ad_121 in scope_113 (California, facebook_feed): 18 outcomes for $57; already excluded: secondary 18.2% fails <= 12%\n- ad_120 in scope_113 (California, facebook_feed): 17 outcomes for $82; qualifies\n- ad_117 in scope_113 (California, facebook_feed): 14 outcomes for $82; already excluded: secondary pending or missing\n- ad_118 in scope_113 (California, facebook_feed): 11 outcomes for $56; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n- ad_120: copy \"Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n- ad_121: copy \"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_06 ad_120 scope_70 max $25.0 effective 2026-07-23: The available stock supports only $25 of additional spend for this version in the scope.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2935,
+  "output_tokens": 398
+ }
+}

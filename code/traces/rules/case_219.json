@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_219  cutoff 2026-06-05  budget $130  objective cost_per_outcome\n\nQUESTION:\nSeattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_137 (Seattle, facebook_feed): 104 outcomes for $880.16; qualifies\n- ad_146 in scope_137 (Seattle, facebook_feed): 48 outcomes for $528.08; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n- ad_146: copy \"Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2425,
+  "output_tokens": 434
+ }
+}

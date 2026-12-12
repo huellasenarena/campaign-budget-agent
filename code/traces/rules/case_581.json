@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_581  cutoff 2026-12-18  budget $145  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use festive get-together multipack video. Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_1344 (Greater London, facebook_feed): 136 outcomes for $609.76; qualifies\n- ad_68 in scope_1344 (Greater London, facebook_feed): 136 outcomes for $609.76; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n- ad_70: copy \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1344",
+    "reason": "Placement approval requires the shipped creative to use festive get-together multipack video; ad_68's copy is about picking up drinks for the weekend and its media is festive-plans-2, so it does not meet the requirement.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2433,
+  "output_tokens": 660
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_413 (cutoff 2026-05-09, decision deadline 2026-05-13)\nBudget $160; objective cost_per_outcome; success event retained_order_with_featured_creme_bar; limit featured_bar_substitution_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nBrief:\n# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1283: Northeast, facebook_feed, Chocolate shoppers comparing Salted Caramel and Affogato; ads that ran there: ad_127 (delivery_2244, $872.28)\n  scope_1285: Midwest, facebook_feed, Chocolate shoppers comparing Salted Caramel and Affogato; ads that ran there: ad_128 (delivery_2243, $1087.65)\nScope scope_1284: Northeast, facebook_feed, Chocolate shoppers comparing Salted Caramel and Affogato, cap $160\n  delivery_2241 ad_127 on 2026-04-28: $923.49, 74835 impressions, 1431 clicks\n    outcome-report_4708 featured_bar_order_placed: 333 (reported 2026-04-29)\n    outcome-report_4714 outbound_click: 1431 (reported 2026-04-29)\n    outcome-report_4709 retained_order_with_featured_creme_bar: 198 (reported 2026-05-03)\n    secondary-report_2269 featured_bar_substitution_rate: 27/333 (reported 2026-05-03)\n  delivery_2242 ad_128 on 2026-04-28: $923.49, 82692 impressions, 1664 clicks\n    outcome-report_4710 featured_bar_order_placed: 448 (reported 2026-04-29)\n    outcome-report_4711 retained_order_with_featured_creme_bar: 162 (reported 2026-05-03)\n    secondary-report_2270 featured_bar_substitution_rate: 35/448 (reported 2026-05-04)\nAd ad_127: \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\nAd ad_128: \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_127\", \"scope\": {\"scope_id\": \"scope_1284\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks whether the past campaign report is a usable benchmark, which breakdown matters, and where to spend for retained orders with a featured Creme Bar. The past report is not part of the evidence for this review, so I cannot confirm it as a benchmark. The reference extract delivery_2244 belongs to ad_127 in Northeast scope_1283, which was excluded as scope not eligible with no confirmed outcomes, so it cannot support a funding decision. The Northeast scope_1284 breakdown is the one that matters here, because it is where ad_127 produced 198 outcomes at $4.66 per outcome with an 8.11% featured-bar substitution rate, within the 10% limit. ad_127 received the full $160 under the scope cap. ad_128 in Northeast scope_1284 was NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_128 in Midwest scope_1285 was EXCLUDED because its scope was not eligible. Nothing is unspent: the plan leaves $0 unallocated.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses both the benchmark question (the reference extract sits in an ineligible scope) and where to spend for retained featured-bar orders."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the retained-order count, cost per outcome ($4.66), substitution rate, and the reference extract's status, which covers what was asked."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures match the evidence: 198 retained orders, $923.49/198 ≈ $4.66, 27/333 ≈ 8.11%, and the reference extract's scope was ineligible."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the 8.11% substitution rate under the 10% limit and stays within the $160 scope cap."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "Neither the request nor the question asked for a proposed test."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly rejects the ineligible reference extract, allocates the full $160 to the eligible Northeast scope_1284 ad_127 with a 8.11% substitution rate, and its figures match the evidence. The only soft spot is that the explanation for not funding ad_128 is asserted without quantifying its cost per outcome, though it would be about $5.70 and would not change the decision."
+ },
+ "usage": {
+  "input_tokens": 3162,
+  "output_tokens": 1586
+ }
+}

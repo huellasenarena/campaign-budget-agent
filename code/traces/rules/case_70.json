@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_70  cutoff 2026-09-23  budget $125  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_92 in scope_351 (California, facebook_feed): 19 outcomes for $79.45; qualifies\n- ad_93 in scope_351 (California, facebook_feed): 10 outcomes for $79.45; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_73 ad_93 scope_351 max $62.0 effective 2026-09-22: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 8,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2418,
+  "output_tokens": 339
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_312  cutoff 2026-12-17  budget $145  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_838 (Greater London, youtube_in_feed): 198 outcomes for $941.05; qualifies\n- ad_68 in scope_839 (West Midlands, youtube_in_feed): 132 outcomes for $941.05; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_268 ad_67 scope_838 max $145.0 effective 2026-12-11: Provisional allocation before review of featured multipacks in the local fulfillment window.\n- ad-limit_269 ad_67 scope_838 max $145.0 effective 2026-12-16: Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.\n- ad-limit_270 ad_67 scope_838 max $145.0 effective 2026-12-21: Next release for featured multipacks in the local fulfillment window.\n- ad-limit_271 ad_68 scope_839 max $72.0 effective 2026-12-16: Approved local backup capacity.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2576,
+  "output_tokens": 371
+ }
+}

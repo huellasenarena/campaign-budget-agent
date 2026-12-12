@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_610  cutoff 2026-06-19  decision deadline 2026-06-22\nBudget $155. Objective: net_value. Success event: retained_eligible_coastal_collection_order. Secondary limit: coastal_collection_return_rate <= 8%.\nPrimary metric: higher is better. Secondary metric: lower is better.\nValue per outcome $42.0; incentive cost $0.\n\nCLIENT QUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCAMPAIGN BRIEF:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nPLAN AND METRICS (computed by code, final):\n- ad_123 in New York (scope_1369, facebook_feed, scope cap $155): spent $518.72 (delivery_2357), 112 outcomes (outcome-report_4950), $4.63/outcome; secondary 5.00% (18/360, secondary-report_2368) -> FUNDED $155\n- ad_124 in New York (scope_1369, facebook_feed, scope cap $155): spent $518.72 (delivery_2358), 112 outcomes (outcome-report_4952), $4.63/outcome; secondary 4.84% (12/248, secondary-report_2369) -> EXCLUDED: written rule (question): Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_124 features QuietComfort Headphones, not open-ear earbuds.\n- ad_126 in Massachusetts (scope_1370, facebook_feed, scope cap none): spent $560 (delivery_2359), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_124\", \"scope_id\": \"scope_1369\", \"reason\": \"Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_124 features QuietComfort Headphones, not open-ear earbuds.\", \"source\": \"question\"}, {\"ad_id\": \"ad_126\", \"scope_id\": null, \"reason\": \"Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_126 features QuietComfort Headphones, not open-ear earbuds.\", \"source\": \"question\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n- ad_126: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Shop Now\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "output": {
+  "rationale": "We recommend funding ad_123 in New York on facebook_feed with the full $155 for today's booking, and it is the only ad that remains after the placement review. Keep visible the copy line \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" and the Shop Now button with the open-ear earbuds image, since that is what meets the open-ear earbuds requirement. ad_123's reported 5.00% secondary return rate (18/360) is under the 8% limit, and its $4.63 per outcome is the reported cost across its full delivery, not a figure for the $155 alone. ad_124 was EXCLUDED: Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_124 features QuietComfort Headphones, not open-ear earbuds. ad_126 was EXCLUDED: scope not eligible. No money is unspent ($0 unallocated), so the full budget is committed. Our evidence has no completed test comparing availability-first against collection-first copy, so we cannot say that the order would help.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_123 current copy: collection message first, availability line second",
+     "ad_123 variant: actual SKU availability line first, collection message second"
+    ],
+    "varied": [
+     "order of the availability line and collection message in ad_123 copy"
+    ],
+    "held_fixed": [
+     "image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+     "Shop Now CTA",
+     "New York and facebook_feed scope",
+     "$155 budget"
+    ],
+    "decision_rule": "Prefer the variant only if it raises net value per retained eligible coastal_collection order (primary, higher is better) and keeps coastal_collection_return_rate at or below 8% (secondary limit).",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3226,
+  "output_tokens": 1631
+ }
+}

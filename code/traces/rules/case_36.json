@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_36  cutoff 2026-12-16  budget $125  objective net_value\n\nQUESTION:\nWe can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_09 in scope_1379 (Twin Cities, instagram_feed): 280 outcomes for $1340.64; qualifies\n- ad_11 in scope_1379 (Twin Cities, instagram_feed): 224 outcomes for $1340.64; qualifies\n\nADS:\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "highest_net_value",
+   "options": [
+    {
+     "ad_id": "ad_09",
+     "scope_id": "scope_1379",
+     "limit_id": null,
+     "amount_usd": 125.0
+    },
+    {
+     "ad_id": "ad_11",
+     "scope_id": "scope_1379",
+     "limit_id": null,
+     "amount_usd": 125.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2480,
+  "output_tokens": 731
+ }
+}

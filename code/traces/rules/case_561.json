@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_561  cutoff 2026-12-19  budget $145  objective cost_per_outcome\n\nQUESTION:\nReview the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_187 (Greater London, instagram_feed): 98 outcomes for $641.41; qualifies\n- ad_166 in scope_187 (Greater London, instagram_feed): 161 outcomes for $641.41; already excluded: secondary pending or missing\n\nADS:\n- ad_166: copy \"Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2430,
+  "output_tokens": 344
+ }
+}

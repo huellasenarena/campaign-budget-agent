@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_317  cutoff 2026-03-14  decision deadline 2026-03-18\nBudget $145. Objective: cost_per_outcome. Success event: four_distinct_lines_active_and_ports_complete. Secondary limit: number_transfer_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nCAMPAIGN BRIEF:\n# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_28 in Dallas–Fort Worth (scope_148, instagram_feed, scope cap $145): spent $475.56 (delivery_555), 52 outcomes (outcome-report_1166), $9.15/outcome; secondary 8.57% (24/280, secondary-report_645) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_151 in Dallas–Fort Worth (scope_148, instagram_feed, scope cap $145): spent $475.56 (delivery_556), 108 outcomes (outcome-report_1168), $4.40/outcome; secondary 8.73% (44/504, secondary-report_646) -> FUNDED $145\n- ad_29 in Houston (scope_149, instagram_feed, scope cap none): spent $404.24 (delivery_557), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_151: copy \"Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_28: copy \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_29: copy \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_317:\n  arm_01 ad_28 scope_148: spend $475.56, 52 outcomes, primary 9.15, secondary 8.57%. This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-02-27.\n  arm_02 ad_151 scope_148: spend $475.56, 108 outcomes, primary 4.4, secondary 8.73%. This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Shop Now”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026-02-27.\n  better on primary (cost_per_outcome): arm_02 ad_151\n  better on secondary (number_transfer_failure_rate): arm_01 ad_28",
+ "output": {
+  "rationale": "You asked what can be claimed about the account team's creative edit and where it could be repeated. The test supports a narrow claim: in Dallas–Fort Worth on Instagram feed, adding the opening line \"Check all four devices before you start switching your household.\" lowered cost per qualifying household from $9.15 to $4.40, but it also moved the transfer failure rate slightly worse, from 8.57% to 8.73%, which is still within the 10% limit. The $145 was committed to ad_151 because it had the better primary metric and passed the secondary limit; ad_28 was NOT FUNDED because the budget was used up by ads with a better primary metric. ad_29 was EXCLUDED because its Houston scope is not eligible, so it received no money and cannot be credited for the result. The remaining $0 is unallocated, so no budget is left unspent. The plan does not support repeating the edit in Houston or on other placements, since those were not tested. The test did not isolate pending outcomes, so no claim about them can be made today.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_317",
+    "varied": [
+     "Opening line added to the ad copy: arm_01 ad_28 uses \"Bring four eligible phones...\" as its opening, while arm_02 ad_151 opens with \"Check all four devices before you start switching your household.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed)",
+     "Dallas–Fort Worth scope",
+     "Delivery dates (2026-02-27)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (Shop Now)",
+     "Total arm spend ($475.56)"
+    ],
+    "finding": "Arm_02 ad_151 won on the primary metric, with cost per outcome of $4.40 (108 outcomes) versus $9.15 for arm_01 ad_28 (52 outcomes). Arm_01 ad_28 won on the secondary metric, with transfer failure of 8.57% (24/280) versus 8.73% (44/504) for arm_02. Both arms stayed within the 10% secondary limit. The test changed the whole opening line, so it does not isolate which words caused the gain."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_151",
+    "element": "headline",
+    "proposed_change": "Keep the opening line that names all four devices and test it in Houston, where ad_29 was excluded.",
+    "reference": "Check all four devices before you start switching your household.",
+    "reason": "The opening line is the only variable that differed in the completed test, and it produced the lower cost per qualifying household in Dallas–Fort Worth.",
+    "source_id": "ab-test_317"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3497,
+  "output_tokens": 886
+ }
+}

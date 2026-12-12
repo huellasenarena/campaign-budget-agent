@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_340  cutoff 2026-02-07  budget $145  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_113 in scope_854 (Northeast, facebook_feed): 152 outcomes for $902.96; qualifies\n- ad_114 in scope_854 (Northeast, facebook_feed): 88 outcomes for $902.96; qualifies\n- ad_113 in scope_855 (Northeast, facebook_feed): 80 outcomes for $902.96; qualifies\n- ad_114 in scope_855 (Northeast, facebook_feed): 184 outcomes for $902.96; qualifies\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2403,
+  "output_tokens": 312
+ }
+}

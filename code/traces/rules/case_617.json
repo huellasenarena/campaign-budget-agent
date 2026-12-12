@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_617  cutoff 2026-09-24  budget $125  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_92 in scope_1066 (California, instagram_feed): 162 outcomes for $642.24; qualifies\n- ad_93 in scope_1067 (New York, instagram_feed): 108 outcomes for $642.24; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_469 ad_92 scope_1066 max $125.0 effective 2026-09-18: Provisional allocation before review of approved colorway and sizes available to ship.\n- ad-limit_470 ad_92 scope_1066 max $125.0 effective 2026-09-23: Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred.\n- ad-limit_471 ad_92 scope_1066 max $125.0 effective 2026-09-28: Next release for approved colorway and sizes available to ship.\n- ad-limit_472 ad_93 scope_1067 max $62.0 effective 2026-09-23: Approved local backup capacity.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2574,
+  "output_tokens": 439
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_77  cutoff 2026-08-22  decision deadline 2026-08-25\nBudget $120. Objective: cost_per_outcome. Success event: unique_confirmed_ai_factory_guide_download. Secondary limit: failed_guide_delivery_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in unique confirmed AI factory guide downloads. What can we claim and where could we repeat it? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCAMPAIGN BRIEF:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_46 in Northeast (scope_167, facebook_feed, scope cap $120): spent $720.12 (delivery_584), 78 outcomes (outcome-report_1224), $9.23/outcome; secondary 7.14% (36/504, secondary-report_675) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_158 in Northeast (scope_167, facebook_feed, scope cap $120): spent $720.12 (delivery_585), 162 outcomes (outcome-report_1226), $4.45/outcome; secondary 7.14% (48/672, secondary-report_676) -> FUNDED $120\n- ad_47 in West Coast (scope_168, facebook_feed, scope cap none): spent $612.12 (delivery_586), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_158: copy \"Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"See Details\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_77:\n  arm_01 ad_46 scope_167: spend $720.12, 78 outcomes, primary 9.23, secondary 7.14%. This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30.\n  arm_02 ad_158 scope_167: spend $720.12, 162 outcomes, primary 4.45, secondary 7.14%. This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-30.\n  better on primary (cost_per_outcome): arm_02 ad_158",
+ "output": {
+  "rationale": "You asked what can be claimed from the single creative edit and where it could be repeated. The A/B test changed two things at once, an added opening line and the CTA from \"Learn more\" to \"See Details\", so the result can be credited to the combined edit, not to either element alone. On the Northeast Facebook feed, ad_158 delivered 162 confirmed guide downloads at $4.45 each versus $9.23 for the control, with the failed-delivery rate at 7.14% in both arms, which stays within the 8% limit. The plan funds ad_158 with $120 of the $120 scope cap, so nothing is unspent. ad_46 received no money because the budget was used up by ads with a better primary metric, and ad_47 was excluded because its West Coast scope is not eligible. The $120 request for today is therefore fully committed to ad_158, and the pending West Coast result cannot change today's booking because that scope is ineligible.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_77",
+    "varied": [
+     "Added opening line to ad copy (\"Start here if you are planning AI factory infrastructure.\")",
+     "CTA changed from \"Learn more\" to \"See Details\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Facebook feed, Northeast)",
+     "Delivery dates (2026-03-30)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend ($720.12)"
+    ],
+    "finding": "Cost per outcome fell from $9.23 (arm_01 ad_46, 78 outcomes) to $4.45 (arm_02 ad_158, 162 outcomes); better on primary (cost_per_outcome): arm_02 ad_158. Secondary failed-delivery rate stayed at 7.14% in both arms. The result is credited to the combined opening-line and CTA edit, not to either change alone."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_158",
+    "element": "CTA",
+    "proposed_change": "Test \"See Details\" against \"Learn more\" separately while keeping the new opening line, to isolate the CTA's contribution.",
+    "reference": "See Details",
+    "reason": "The completed test changed the opening line and CTA together, so the CTA's own effect is unknown; isolating it tells the team which element to repeat.",
+    "source_id": "ab-test_77"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3384,
+  "output_tokens": 785
+ }
+}

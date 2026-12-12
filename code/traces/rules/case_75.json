@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_75  cutoff 2026-01-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe Northeast Ramp account has room for another demo push. Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button? Say what visual cue must survive a refresh. Credit one attended Token Spend Management demo per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_1102 (Northeast, linkedin_feed): 40 outcomes for $503.2; qualifies\n- ad_55 in scope_1102 (Northeast, linkedin_feed): 40 outcomes for $503.2; qualifies\n\nADS:\n- ad_161: copy \"See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"See Details\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_637 ad_54 scope_1102 max $130.0 effective 2026-01-11: The first quote was for the connected-provider demo slot with a direct demo action.\n- ad-limit_638 ad_54 scope_1102 max $130.0 effective 2026-01-14: This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.\n- ad-limit_640 ad_55 scope_1102 max $130.0 effective 2026-01-11: The first quote was for the connected-provider demo slot with a direct demo action.\n- ad-limit_641 ad_55 scope_1102 max $130.0 effective 2026-01-14: Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_1102",
+    "reason": "The placement is for cost-ownership awareness, requires Learn More as the low-commitment action, and its artwork must show a team, project or key-level ownership breakdown. ad_55 uses a Request a demo CTA and connected-provider visibility media, so it fails the placement sign-off.",
+    "source": "ad-limit_641"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2821,
+  "output_tokens": 691
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_01  cutoff 2026-06-05  budget $180  objective cost_per_outcome\n\nQUESTION:\nBoston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_29 (Seattle, facebook_feed): 15 outcomes for $90; qualifies\n- ad_12 in scope_29 (Seattle, facebook_feed): 9 outcomes for $90; already excluded: secondary pending or missing\n- ad_13 in scope_110 (Boston, facebook_feed): 12 outcomes for $72; already excluded: secondary 12.0% fails <= 10.0%\n- ad_12 in scope_110 (Boston, facebook_feed): 8 outcomes for $72; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_01 ad_12 scope_110 max $55.0 effective 2026-06-05: Boston operations cleared up to $55 of additional spend for this placement and variant.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2557,
+  "output_tokens": 389
+ }
+}

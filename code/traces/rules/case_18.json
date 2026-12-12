@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_18  cutoff 2026-04-13  budget $200  objective cost_per_outcome\n\nQUESTION:\nRenault's dealer review wants to turn the next media reservation into attended Kangoo E-Tech drives. Use the approved Greater London and West Midlands reports. Translate the two funded dealers' reviewed no-show counts into attendance rates so the sales team can see the difference from raw booking volume. Credit the dealer for one eligible business per attended appointment in the featured Kangoo E-Tech trim.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_79 in scope_12 (West Midlands, facebook_feed): 15 outcomes for $79; qualifies\n- ad_76 in scope_12 (West Midlands, facebook_feed): 13 outcomes for $50; qualifies\n- ad_75 in scope_12 (West Midlands, facebook_feed): 10 outcomes for $78; already excluded: secondary pending or missing\n- ad_80 in scope_12 (West Midlands, facebook_feed): 6 outcomes for $71; qualifies\n- ad_80 in scope_122 (Greater London, facebook_feed): 16 outcomes for $72; already excluded: secondary 20.0% fails <= 18%\n- ad_75 in scope_122 (Greater London, facebook_feed): 12 outcomes for $71; qualifies\n- ad_76 in scope_122 (Greater London, facebook_feed): 10 outcomes for $67; already excluded: secondary pending or missing\n- ad_79 in scope_122 (Greater London, facebook_feed): 7 outcomes for $77; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n- ad_79: copy \"discover Renault Kangoo Kangoo\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_80: copy \"book a test drive at a retailer near you Renault Kangoo E-Tech electric\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2818,
+  "output_tokens": 404
+ }
+}

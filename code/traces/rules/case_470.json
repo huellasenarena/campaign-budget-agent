@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_470  cutoff 2026-07-24  budget $135  objective net_value\n\nQUESTION:\nThe Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_564 (Los Angeles, instagram_feed): 108 outcomes for $988.47; qualifies\n- ad_101 in scope_564 (Los Angeles, instagram_feed): 144 outcomes for $988.47; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_740 ad_101 scope_564 max $135.0 effective 2026-07-23: Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n- ad-limit_742 ad_102 scope_564 max $135.0 effective 2026-07-23: Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "highest_net_value",
+   "options": [
+    {
+     "ad_id": "ad_101",
+     "scope_id": "scope_564",
+     "limit_id": "ad-limit_740",
+     "amount_usd": 135.0
+    },
+    {
+     "ad_id": "ad_102",
+     "scope_id": "scope_564",
+     "limit_id": "ad-limit_742",
+     "amount_usd": 135.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2754,
+  "output_tokens": 472
+ }
+}

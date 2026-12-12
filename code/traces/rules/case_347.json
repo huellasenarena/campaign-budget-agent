@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_347  cutoff 2026-11-07  budget $155  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in first completed eligible trade-in estimates. What can we claim and where could we repeat it? Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_158 (California, google_display): 66 outcomes for $475.92; qualifies\n- ad_155 in scope_158 (California, google_display): 150 outcomes for $475.92; qualifies\n\nADS:\n- ad_155: copy \"Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Learn More\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2391,
+  "output_tokens": 401
+ }
+}

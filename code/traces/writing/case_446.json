@@ -1,0 +1,35 @@
+{
+ "prompt": "CASE case_446  cutoff 2026-07-22  decision deadline 2026-07-24\nBudget $176. Objective: cost_per_outcome. Success event: fulfilled_paid_featured_tiramisu_drink_order. Secondary limit: paid_pickup_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nCHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCAMPAIGN BRIEF:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nPLAN AND METRICS (computed by code, final):\n- ad_102 in Los Angeles (scope_323, facebook_feed, scope cap $86): spent $106 (delivery_804), 21 outcomes (outcome-report_1607), $5.05/outcome; secondary 4.17% (2/48, secondary-report_873); ad cap $51 (ad-limit_64) -> FUNDED $51 (funded only up to its cap ($51))\n- ad_101 in Los Angeles (scope_323, facebook_feed, scope cap $86): spent $106 (delivery_806), 28 outcomes (outcome-report_1611), $3.79/outcome; secondary 10.71% (6/56, secondary-report_875) -> EXCLUDED: secondary 10.7% fails <= 8%\n- ad_101 in Orange County (scope_324, facebook_feed, scope cap $71): spent $106 (delivery_805), 15 outcomes (outcome-report_1609), $7.07/outcome; secondary 6.67% (3/45, secondary-report_874) -> FUNDED $71\nUnallocated: $54\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_63 ad_102 scope_323 max $78.0 capacity None effective 2026-07-17: Provisional clearance before the placement review.\n- ad-limit_64 ad_102 scope_323 max $51.0 capacity None effective 2026-07-21: Signed placement clearance for the current rollout.",
+ "output": {
+  "rationale": "Your goal is the lowest cost per fulfilled featured tiramisu drink order, with paid pickup cancellations held at or below 8%, and the rollout is funded on that basis. We have committed $122 now: $51 for the Los Angeles ad_102 placement, capped by the signed clearance (ad-limit_64), and $71 for the Orange County ad_101 placement, which is at its scope cap. The provisional $78 clearance (ad-limit_63) cannot change today's booking because the signed $51 cap governs the current rollout. ad_101 in Los Angeles received no money because its paid pickup cancellation rate of 10.7% fails the 8% limit (EXCLUDED: secondary 10.7% fails <= 8%). The remaining $54 is unallocated because no other funded placement is eligible; it is the only balance available for a Los Angeles test, and it covers exactly two arms at the $27 minimum. Breakdown by ad and market matters most, since cost per outcome and cancellation rate differ sharply between placements. The test fits the $240 testing allowance and the decision deadline of 2026-07-24, since no separate review date is stated.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_102 image (tiramisu-teas-1-1714832280077078-01.jpg) in Los Angeles",
+     "ad_101 image (tiramisu-teas-1-1714832280077078-02.jpg) in Los Angeles"
+    ],
+    "varied": [
+     "product image crop size (confirm which image shows the larger product crop before launch)"
+    ],
+    "held_fixed": [
+     "copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+     "CTA none",
+     "market Los Angeles",
+     "platform facebook_feed",
+     "audience and pickup-range targeting",
+     "$27 minimum per arm",
+     "featured tiramisu drink success event and order-ID deduplication"
+    ],
+    "decision_rule": "Switch to the larger-crop arm only if its cost per fulfilled paid featured-drink order is lower than the other arm's and its paid pickup cancellation rate is at or below 8%; otherwise keep the current creative and do not switch.",
+    "estimated_cost_usd": 54
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3072,
+  "output_tokens": 2324
+ }
+}

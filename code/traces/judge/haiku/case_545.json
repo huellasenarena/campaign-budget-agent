@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_545 (cutoff 2026-10-14, decision deadline 2026-10-18)\nBudget $130; objective cost_per_outcome; success event fulfilled_first_app_order_from_new_install; limit seven_day_uninstall_rate <= 10%\nQuestion: Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nBrief:\n# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n\nEVIDENCE AT CUTOFF:\nScope scope_608: Colorado, google_display, Early-access subscribers with no PUMA app purchase, cap $130\n  delivery_1240 ad_97 on 2026-10-03: $118.68, 9848 impressions, 207 clicks\n    outcome-report_2598 attributed_new_app_install: 69 (reported 2026-10-04)\n    outcome-report_2601 fulfilled_first_app_order_from_new_install: pending, settles 2026-10-19 (reported 2026-10-11)\n    secondary-report_1309 seven_day_uninstall_rate: 5/69 (reported 2026-10-13)\n  delivery_1241 ad_98 on 2026-10-03: $118.68, 12172 impressions, 419 clicks\n    outcome-report_2599 attributed_new_app_install: 88 (reported 2026-10-05)\n    outcome-report_2600 fulfilled_first_app_order_from_new_install: 11 (reported 2026-10-07)\n    secondary-report_1310 seven_day_uninstall_rate: 7/88 (reported 2026-10-13)\n  ad-limit_119 ad_98: max $65.0, capacity None, effective 2026-10-13: Current approved ceiling for this delivery line.\nAd ad_97: \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\nAd ad_98: \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_98\", \"scope\": {\"scope_id\": \"scope_608\"}, \"allocation_usd\": 65}]\nunallocated_budget_usd: 65\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $130 can be committed today, and the answer is that $65 can be committed today, with the rest unspent. Only ad_98 in Colorado is funded, at $65, because it reached 11 confirmed fulfilled first app orders at $10.79 each, clearing your minimum of 9 confirmed outcomes, and its 7.95% seven-day uninstall rate is within the 10% limit; its ad-level ceiling of $65 is the reason only $65 is funded. ad_97 in Colorado was EXCLUDED because it had no confirmed outcome by the cutoff, so it received no money. The remaining $65 is unallocated because no other ad has confirmed outcomes or a cleared limit, so it cannot be placed under your rules. The Texas scope has no ad in this plan, so nothing is funded there. No written exclusions, caps, or blocks beyond the minimum-outcome rule and the ad-level ceiling were applied.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the last $130 can be committed today, explains the $65 partial commitment, and addresses the 9-outcome threshold and uninstall limit the client set."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a plan and explanation of the pending result, and the rationale explains ad_97 being excluded for lacking confirmed outcomes and the unallocated remainder, so the requested items are addressed."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_97 had 'no confirmed outcome by the cutoff' and was excluded, but its fulfilled-order result is pending rather than zero, and it says 'no written exclusions... beyond' while the ad-level ceiling is effective 2026-10-13 and the stated $65 cap is only the current approved ceiling, while the $10.79 cost-per-order figure is 118.68/11 which is correct, so the main issue is the ad_97 characterization and the claim that the remaining $65 has 'no other ad' with a cleared limit ignores that ad_97's uninstall rate of 5/69 (7.2%) also clears the limit."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation of $65 respects the ad-limit_119 ceiling for ad_98 and the $130 scope cap, and does not exceed the written limits."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly funds only ad_98 at $65 under the 9-outcome and uninstall rules, but the rationale mischaracterizes ad_97 as having no outcome when its fulfilled-order result is pending and overlooks that its uninstall rate clears the limit, which slightly weakens the explanation for leaving $65 unallocated."
+ },
+ "usage": {
+  "input_tokens": 2912,
+  "output_tokens": 635
+ }
+}

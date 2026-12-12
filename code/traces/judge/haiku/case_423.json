@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_423 (cutoff 2026-09-16, decision deadline 2026-09-18)\nBudget $140; objective cost_per_outcome; success event eligible_attributed_first_app_open; limit install_eligibility_rejection_rate <= 5%\nQuestion: Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.\n\nBrief:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nEVIDENCE AT CUTOFF:\nScope scope_908: designated area A, facebook_feed, Eligible adults viewing the lineup guide for a first contest, cap none\n  delivery_1705 ad_63 on 2026-09-03: $486, 45710 impressions, 2183 clicks\n    outcome-report_3583 eligible_app_install: 708 (reported 2026-09-04)\n    outcome-report_3584 eligible_attributed_first_app_open: 126 (reported 2026-09-06)\n    secondary-report_1774 install_eligibility_rejection_rate: 18/708 (reported 2026-09-08)\n  ad-limit_334 ad_63: max $140.0, capacity None, effective 2026-09-10: Provisional allocation before review of campaign delivery in eligible adult exercise areas.\n  ad-limit_335 ad_63: max $0.0, capacity 0, effective 2026-09-15: Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.\n  ad-limit_336 ad_63: max $140.0, capacity None, effective 2026-09-19: Next release for campaign delivery in eligible adult exercise areas.\nScope scope_909: designated area B, facebook_feed, Eligible adults viewing the lineup guide for a first contest, cap $140\n  delivery_1706 ad_64 on 2026-09-03: $486, 44432 impressions, 2290 clicks\n    outcome-report_3585 eligible_app_install: 624 (reported 2026-09-04)\n    outcome-report_3586 eligible_attributed_first_app_open: 90 (reported 2026-09-06)\n    secondary-report_1775 install_eligibility_rejection_rate: 12/624 (reported 2026-09-06)\n  ad-limit_337 ad_64: max $70.0, capacity None, effective 2026-09-15: Approved local backup capacity.\nAd ad_63: \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_64: \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_64\", \"scope\": {\"scope_id\": \"scope_909\"}, \"allocation_usd\": 70}]\nunallocated_budget_usd: 70\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can be used for eligible attributed first app opens before the next operating cutoff, and the answer is $70: that is the approved local capacity for ad_64 in designated area B, which the plan funds in full. Ad_63 in area A received nothing because its ad limit was set to $0 as of 2026-09-15 and that availability cannot be transferred, so it is excluded from funding before the cutoff. The $70 of the $140 budget that is not allocated stays unspent, because no other approved capacity exists before the cutoff; the $140 maximum for ad_63 (ad-limit_336) takes effect on 2026-09-19, after the cutoff. The next release is not usable before the decision deadline of 2026-09-18, so it cannot change today's booking. Ad_64 is the only funded ad at $5.40 per outcome, and it stays within the 5% secondary limit at 1.92% rejection.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which additional spend is usable before the cutoff ($70 approved capacity for ad_64) and explains why the remainder is excluded."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the usable spend figure and a count basis, both of which the answer provides, and asks for no test, timestamp, creative brief, or pending-result explanation."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The claims that ad_63 was zeroed as of 2026-09-15, that ad_64 is the only funded ad at $5.40 per outcome (70 divided by 90 from the eligible first app open figure of 90 in outcome-report_3586 reported 2026-09-06 for the 2026-09-03 delivery, given the cited spend), and the 1.92% rejection rate (12/624) all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan respects the rule that availability is local and cannot be transferred, excludes ad_63, and does not book the 2026-09-19 release before the 2026-09-18 decision deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly identifies $70 as the usable spend before the cutoff and respects the local-capacity and effective-date constraints. The only small gap is that the $5.40 per-outcome figure is stated without showing its derivation, though it is consistent with the evidence."
+ },
+ "usage": {
+  "input_tokens": 3070,
+  "output_tokens": 518
+ }
+}

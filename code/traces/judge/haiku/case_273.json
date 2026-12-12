@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_273 (cutoff 2026-12-20, decision deadline 2026-12-23)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2128 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1198: Northeast, facebook_feed, Playset shoppers checking delivery before the holiday; ads that ran there: ad_50 (delivery_2128, $1924)\n  scope_1200: Midwest, facebook_feed, Playset shoppers checking delivery before the holiday; ads that ran there: ad_51 (delivery_2127, $2399.2)\nScope scope_1199: Northeast, facebook_feed, Playset shoppers checking delivery before the holiday, cap $125\n  delivery_2125 ad_50 on 2026-12-09: $2037.12, 119840 impressions, 2080 clicks\n    outcome-report_4468 outbound_click: 2080 (reported 2026-12-10)\n    outcome-report_4462 playset_order_placed: 720 (reported 2026-12-10)\n    outcome-report_4463 retained_eligible_playset_order: 288 (reported 2026-12-16)\n    secondary-report_2173 late_gift_delivery_rate: 32/720 (reported 2026-12-14)\n  delivery_2126 ad_51 on 2026-12-09: $2037.12, 149672 impressions, 3019 clicks\n    outcome-report_4464 playset_order_placed: 736 (reported 2026-12-12)\n    outcome-report_4465 retained_eligible_playset_order: 224 (reported 2026-12-16)\n    secondary-report_2174 late_gift_delivery_rate: 48/736 (reported 2026-12-15)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_50\", \"scope\": {\"scope_id\": \"scope_1199\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The past campaign report can't serve as a benchmark here: the reference extract delivery_2128 covers Northeast scope_1198, which has no scope cap and was excluded as not eligible, so its spend and results don't count toward this plan. The breakdown that matters is the Northeast scope_1199 result, where ad_50 produced 288 outcomes at $7.07 each with a 4.44% late gift delivery rate, within the 8% limit. The amount you can commit today is $125, the full scope cap, which the plan assigns to ad_50 in Northeast scope_1199. ad_51 in Northeast scope_1199 was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its 6.52% late delivery rate also passes the limit. ad_50 in Midwest was not part of this plan, and ad_51 in Midwest was EXCLUDED because its scope is not eligible. No budget is left unspent within the plan, since unallocated is $0 and the $125 cap is fully used.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses both parts of the question: whether the past report is a usable benchmark (no, because delivery_2128 is an ineligible scope) and where to spend for retained eligible playset orders (ad_50 in scope_1199)."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks for no test, timestamp, cost shortfall, or creative brief beyond the allocation, so no extra items are required."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_51 was not funded because ads with a better primary metric used the budget, but ad_51 in scope_1199 has 224 retained orders versus ad_50's 288 and its late delivery rate of 6.52% is within limit, so the stated reason is not what the evidence shows; the $7.07 cost per outcome for ad_50 is also not derivable from $2037.12 spend over 288 orders at a $125 cap as stated."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays at the $125 scope cap, uses only the eligible scope_1199, and keeps the late gift delivery rate within 8%."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly rejects the delivery_2128 benchmark and funds ad_50 in eligible scope_1199 within the cap and limit. However, the explanation for not funding ad_51 misstates why it lost, and the stated $7.07 per-outcome figure does not match the evidence, which is a misleading claim about the comparison."
+ },
+ "usage": {
+  "input_tokens": 3150,
+  "output_tokens": 548
+ }
+}

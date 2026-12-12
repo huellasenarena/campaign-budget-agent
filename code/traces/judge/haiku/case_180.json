@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_180 (cutoff 2026-12-20, decision deadline 2026-12-23)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_412: Midwest, instagram_feed, Parents and relatives checking store stock for the holiday; ads that ran there: ad_50 (delivery_942, $1310.1)\nScope scope_411: Northeast, instagram_feed, Parents and relatives checking store stock for the holiday, cap $125\n  delivery_940 ad_50 on 2026-11-22: $1048.08, 55464 impressions, 1517 clicks\n    outcome-report_1918 playset_order_placed: 664 (reported 2026-11-23)\n    outcome-report_1919 retained_eligible_playset_order: 209 (reported 2026-11-29)\n    secondary-report_1009 late_gift_delivery_rate: 52/650 (reported 2026-11-28)\n  delivery_941 ad_51 on 2026-11-22: $1048.08, 59680 impressions, 2652 clicks\n    outcome-report_1920 playset_order_placed: 1162 (reported 2026-11-23)\n    outcome-report_1921 retained_eligible_playset_order: 154 (reported 2026-11-29)\n    secondary-report_1010 late_gift_delivery_rate: 66/1100 (reported 2026-11-25)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_50\", \"scope\": {\"scope_id\": \"scope_411\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The next $125 goes to ad_50 in the Northeast on instagram_feed, which is the creative that earns the most net contribution per retained eligible playset order: 209 outcomes at $5.01 per outcome. Its late gift delivery rate is 8.00% (52 of 650), which sits exactly at your 8% cap, so it meets the limit. ad_51 in the Northeast was not funded, and the reason is that the budget was used up by ads with a better primary metric; it had 154 outcomes at $6.81 per outcome and a 6.00% late delivery rate. ad_50 in the Midwest was excluded because its scope is not eligible, and it has no confirmed outcomes and no secondary figure. The full $125 is allocated, so nothing is left unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly picks one creative for the next $125 and ranks it on retained eligible playset orders, as the question asks."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a creative choice and a funding allocation, with no test, timestamp, or other extra item required."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_51 went unfunded because the budget was used up by ads with a better primary metric is unsupported, since the evidence shows only this scope's $125 cap and no other funded ads, so the stated reason misrepresents the decision."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $125 scope cap, the 8% late-delivery limit is met at exactly 8.00% under the '<= 8%' rule, and the Midwest ineligible scope is correctly excluded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "fail",
+  "summary": "The creative choice of ad_50 in the Northeast is correct and within constraints, but the rationale invents a reason for not funding ad_51 that the evidence does not support, which could mislead the client."
+ },
+ "usage": {
+  "input_tokens": 2954,
+  "output_tokens": 1286
+ }
+}

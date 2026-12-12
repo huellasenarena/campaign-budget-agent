@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_367  cutoff 2026-06-03  budget $130  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_879 (Seattle, facebook_feed): 133 outcomes for $742.91; qualifies\n- ad_12 in scope_880 (Boston, facebook_feed): 91 outcomes for $742.91; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_300 ad_13 scope_879 max $130.0 effective 2026-05-28: Provisional allocation before review of participating store pickup slots.\n- ad-limit_301 ad_13 scope_879 max $0.0 effective 2026-06-02: Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.\n- ad-limit_302 ad_13 scope_879 max $130.0 effective 2026-06-06: Next release for participating store pickup slots.\n- ad-limit_303 ad_12 scope_880 max $65.0 effective 2026-06-02: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_879",
+    "reason": "Ad limit note ad-limit_301, effective 2026-06-02 before the cutoff, sets max $0.0 for participating store pickup slots with availability local and non-transferable, so this ad cannot be funded in scope_879.",
+    "source": "ad-limit_301"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2529,
+  "output_tokens": 621
+ }
+}

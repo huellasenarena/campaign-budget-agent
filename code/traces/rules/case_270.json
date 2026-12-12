@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_270  cutoff 2026-07-25  budget $135  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_812 (Los Angeles, facebook_feed): 105 outcomes for $936.88; qualifies\n- ad_101 in scope_812 (Los Angeles, facebook_feed): 49 outcomes for $936.88; qualifies\n- ad_102 in scope_813 (Los Angeles, facebook_feed): 42 outcomes for $936.88; qualifies\n- ad_101 in scope_813 (Los Angeles, facebook_feed): 133 outcomes for $936.88; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2457,
+  "output_tokens": 160
+ }
+}

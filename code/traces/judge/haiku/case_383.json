@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_383 (cutoff 2026-11-17, decision deadline 2026-11-20)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $120. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_1417: Hyderabad, facebook_feed, First-time Flipkart customers checking the offer against their postcode, cap $120\n  delivery_2422 ad_85 on 2026-03-20: $456.88, 104363 impressions, 3839 clicks\n    outcome-report_5079 first_app_order_started: 1004 (reported 2026-03-23)\n    outcome-report_5080 first_paid_delivered_eligible_app_order: 216 (reported 2026-03-25)\n    secondary-report_2433 first_order_delivery_failure_rate: 80/1004 (reported 2026-03-23)\n  ad-limit_557 ad_85: max $82.0, capacity None, effective 2026-11-10: Earlier provisional allocation limit.\n  ad-limit_558 ad_85: max $70.0, capacity None, effective 2026-11-16: Current signed spend clearance for this placement.\n  ad-limit_560 ad_85: max $120.0, capacity None, effective 2026-11-21: Next allocation window after the current booking closes.\nScope scope_1418: Pune, facebook_feed, First-time Flipkart customers checking the offer against their postcode, cap $120\n  delivery_2423 ad_86 on 2026-03-20: $456.88, 96525 impressions, 3679 clicks\n    outcome-report_5081 first_app_order_started: 616 (reported 2026-03-21)\n    outcome-report_5082 first_paid_delivered_eligible_app_order: 168 (reported 2026-03-25)\n    secondary-report_2434 first_order_delivery_failure_rate: 48/616 (reported 2026-03-23)\n  ad-limit_559 ad_86: max $50.0, capacity None, effective 2026-11-16: Current signed spend clearance for this placement.\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_1417\"}, \"allocation_usd\": 70}, {\"ad_variant_id\": \"ad_86\", \"scope\": {\"scope_id\": \"scope_1418\"}, \"allocation_usd\": 50}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit $120 today, which is the full amount left; the plan funds ad_85 in Hyderabad at $70 and ad_86 in Pune at $50, so the whole $120 is allocated and nothing is unspent. The $120 figure is the shared cap effective 2026-11-16, which replaces the earlier $128 cap from 2026-11-10. Ad_85's $70 is its current signed clearance effective 2026-11-16, and the $82 provisional limit from 2026-11-10 is superseded. The $120 limit effective 2026-11-21 falls after the current booking window and the 2026-11-20 decision deadline, so it cannot change today's booking. Ad_85 has the lower cost per first paid delivered eligible app order at $2.12 versus $2.72 for ad_86, and both ads pass the 10% first-order delivery failure limit at 7.97% and 7.79%, so the cost-per-outcome breakdown is the one that matters for this decision. No ad was excluded, and no written rule other than the shared cap limited the plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The response allocates the $120 but never addresses how to test the second variant later or the draft PIN-code eligibility question the client asked about."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The explicitly requested test of the second variant and any comparison or status note on the pending PIN-code test are missing, with comparisons_json empty."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($2.12 vs $2.72), failure rates (7.97% and 7.79%), the superseded $128 and $82 limits, and the post-deadline 2026-11-21 limit all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $120 shared cap, per-ad limits of $70 and $50, the decision deadline, and the testing allowance are all respected."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "A test was requested for the second variant, but no two-arm comparison, decision rule, or timing was proposed."
+  },
+  "overall": "fail",
+  "summary": "The allocation and figures are accurate and within constraints, but the response ignores the requested later test of the second variant and the PIN-code creative question, which would mislead the client about next steps."
+ },
+ "usage": {
+  "input_tokens": 3325,
+  "output_tokens": 1235
+ }
+}

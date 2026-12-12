@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_519 (cutoff 2026-02-21, decision deadline 2026-02-24)\nBudget $140; objective cost_per_outcome; success event unique_confirmed_intended_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for unique intended PDF downloads? Explain which breakdown matters. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\nBrief:\n# Postman · Get more platform engineering guide downloads\n\n- **Campaign ID** `campaign_05`\n\n## What the campaign is about\n\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_987: Canada, facebook_feed, Platform leads building a shortlist for their API catalog; ads that ran there: ad_25 (delivery_1817, $376.56)\nScope scope_984: United States, facebook_feed, Platform leads building a shortlist for their API catalog, cap $140\n  delivery_1814 ad_24 on 2026-02-06: $376.56, 21384 impressions, 678 clicks\n    outcome-report_3810 guide_form_submitted: 189 (reported 2026-02-09)\n    outcome-report_3811 unique_confirmed_intended_guide_download: 138 (reported 2026-02-09)\n    secondary-report_1883 failed_guide_delivery_rate: 12/189 (reported 2026-02-09)\nScope scope_985: United States, facebook_feed, Platform leads building a shortlist for their API catalog, cap $0\n  delivery_1815 ad_24 on 2026-02-06: $376.56, 27275 impressions, 1129 clicks\n    outcome-report_3812 guide_form_submitted: 342 (reported 2026-02-07)\n    outcome-report_3813 unique_confirmed_intended_guide_download: 90 (reported 2026-02-09)\n    secondary-report_1884 failed_guide_delivery_rate: 19/342 (reported 2026-02-13)\nScope scope_986: Canada, facebook_feed, Platform leads building a shortlist for their API catalog, cap $140\n  delivery_1816 ad_25 on 2026-02-06: $376.56, 35636 impressions, 1060 clicks\n    outcome-report_3814 guide_form_submitted: 312 (reported 2026-02-07)\n    outcome-report_3815 unique_confirmed_intended_guide_download: 108 (reported 2026-02-09)\n    secondary-report_1885 failed_guide_delivery_rate: 18/312 (reported 2026-02-10)\nAd ad_24: \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\nAd ad_25: \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_24\", \"scope\": {\"scope_id\": \"scope_984\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient confirmed delivery of unique intended guide downloads, and which breakdown matters. The breakdown that matters is the scope, because each ad-by-country-by-scope cohort was judged on cost per unique confirmed download. The plan commits the full $140 to ad_24 in the United States (scope_984), which delivered 138 confirmed outcomes at $2.73 each with a 6.35% failed guide delivery rate. That rate is above the 8% secondary limit? No: it is below 8%, so it passes the limit and is eligible for funding. The same ad in scope_985 was NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_25 in Canada (scope_986) was NOT FUNDED for the same reason at $3.49 per outcome. ad_25 in scope_987 was EXCLUDED because that scope is not eligible. No budget is unspent: the allocation is $0 unallocated. The pending result cannot change today's booking because the plan has already committed the full $140 and the decision deadline is 2026-02-24.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses the question of where the $140 should go and names a breakdown, though naming scope as the breakdown that matters is debatable given the request's emphasis on confirmed delivery versus form submissions."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request's explicit asks (an allocation, an explanation of which breakdown matters) are present, and the one-download-per-person rule is reflected in using unique confirmed downloads as the metric."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: $376.56/138 is about $2.73, 12/189 is about 6.35%, $3.49 and $4.18 match the other cohorts, and the claim that scope_984 was best among eligible cohorts is supported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps funding within the $140 cap, funds only eligible scope_984, and passes the 8% failed-delivery limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and figures are correct and respect the cap, eligibility, and limit, but the rationale contains a confusing mid-sentence self-correction about the 8% limit and calls scope the key breakdown without clearly addressing the confirmed-versus-submitted delivery breakdown the request emphasizes."
+ },
+ "usage": {
+  "input_tokens": 3324,
+  "output_tokens": 1845
+ }
+}

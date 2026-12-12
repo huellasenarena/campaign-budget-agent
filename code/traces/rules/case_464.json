@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_464  cutoff 2026-12-19  budget $125  objective max_confirmed_outcomes\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_09 in scope_943 (Twin Cities, facebook_feed): 40 outcomes for $388.4; qualifies\n- ad_11 in scope_943 (Twin Cities, facebook_feed): 92 outcomes for $388.4; qualifies\n\nADS:\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2397,
+  "output_tokens": 257
+ }
+}

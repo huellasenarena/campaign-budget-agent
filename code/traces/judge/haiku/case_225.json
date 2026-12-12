@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_225 (cutoff 2026-05-19, decision deadline 2026-05-21)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nScope scope_431: Parbhani, google_display, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_970 ad_72 on 2026-05-08: $67.94, 14694 impressions, 364 clicks\n    outcome-report_1986 parlour_directions_tap: 119 (reported 2026-05-10)\n    outcome-report_1989 verified_eligible_in_store_purchase: pending, settles 2026-05-22 (reported 2026-05-16)\n    secondary-report_1039 invalid_campaign_code_rate: 9/119 (reported 2026-05-13)\nScope scope_432: Nashik, google_display, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_971 ad_71 on 2026-05-08: $67.94, 19667 impressions, 612 clicks\n    outcome-report_1987 parlour_directions_tap: 113 (reported 2026-05-10)\n    outcome-report_1988 verified_eligible_in_store_purchase: 10 (reported 2026-05-11)\n    secondary-report_1040 invalid_campaign_code_rate: 9/113 (reported 2026-05-12)\n  ad-limit_91 ad_71: max $75.0, capacity None, effective 2026-05-18: Current approved ceiling for this delivery line.\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_71\", \"scope\": {\"scope_id\": \"scope_432\"}, \"allocation_usd\": 75}]\nunallocated_budget_usd: 75\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $150 can be committed today, and the answer is that the plan commits $75 today, not $150. Only ad_71 in Nashik is funded, at $75, because it is the only option with 10 confirmed eligible in-store purchases, clearing your minimum of 8, at $6.79 per outcome and a secondary invalid campaign code rate of 7.96%, within your 10% limit. ad_72 in Parbhani is excluded because it has no confirmed outcome by the cutoff, so it cannot be funded yet. The remaining $75 is unspent because ad_71's approved ceiling is $75 and no other option has the required evidence, and the plan does not move money to an unproven option. Your written rules had no exclusions, caps, or blocks that changed the plan; the 8-outcome minimum is what kept ad_72 out. The information available by the cutoff cannot change today's booking, so the plan stands for the May 21 deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the last $150 can be committed today, explaining that only $75 is committed and why."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a plan before the deadline and a receipt-verified outcome basis, and the answer gives the allocation, the 10 confirmed outcomes, and the reason the rest is held."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated 10 outcomes, $6.79 per outcome (67.94/10), 7.96% invalid rate (9/113), the $75 ceiling effective 2026-05-18, and ad_72 having only a pending outcome all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $75 allocation stays within the ad_71 ceiling of $75, which was already effective before the 2026-05-19 cutoff, and the 8-outcome minimum is applied as the request requires."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "pass",
+  "summary": "The plan answers the client's question accurately, its figures and claims match the evidence, and it respects the $75 ceiling and the 8-outcome rule, with no test required."
+ },
+ "usage": {
+  "input_tokens": 2964,
+  "output_tokens": 1222
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_122  cutoff 2026-07-22  budget $176  objective cost_per_outcome\n\nQUESTION:\nCHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_325 (Los Angeles, facebook_feed): 21 outcomes for $106; qualifies\n- ad_101 in scope_325 (Los Angeles, facebook_feed): 28 outcomes for $106; already excluded: secondary 10.7% fails <= 8%\n- ad_101 in scope_326 (Orange County, facebook_feed): 15 outcomes for $106; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_66 ad_102 scope_325 max $78.0 effective 2026-07-17: Provisional clearance before the placement review.\n- ad-limit_67 ad_102 scope_325 max $68.0 effective 2026-07-21: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2662,
+  "output_tokens": 485
+ }
+}

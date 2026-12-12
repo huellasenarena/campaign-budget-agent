@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_302  cutoff 2026-07-17  decision deadline 2026-07-20\nBudget $150. Objective: cost_per_outcome. Success event: retained_eligible_soundgear_clips_order. Secondary limit: eligible_soundgear_clips_return_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for retained Soundgear Clips orders. Can the team apply the proposed creative edit in California before the next flight? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCAMPAIGN BRIEF:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nPLAN AND METRICS (computed by code, final):\n- ad_117 in California (scope_229, instagram_feed, scope cap $150): spent $896.07 (delivery_678), 84 outcomes (outcome-report_1412), $10.67/outcome; secondary 9.32% (55/590, secondary-report_773) -> FUNDED $150\n- ad_181 in California (scope_229, instagram_feed, scope cap $150): spent $896.07 (delivery_679), 147 outcomes (outcome-report_1414), $6.10/outcome; secondary pending until 2026-07-21 (secondary-report_774) -> EXCLUDED: secondary pending or missing\n- ad_118 in Florida (scope_230, instagram_feed, scope cap none): spent $761.6 (delivery_680), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n- ad_181: copy \"See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_302:\n  arm_01 ad_117 scope_229: spend $896.07, 84 outcomes, primary 10.67, secondary 9.32%. This is the JBL control in California. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-07-03.\n  arm_02 ad_181 scope_229: spend $896.07, 147 outcomes, primary 6.1, secondary None%. This is the JBL treatment in California. The caption opens with “See how the clip sits around your ear before choosing a pair.” The button reads “Shop now”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL treatment ran on Instagram feed in California on 2026-07-03.\n  better on primary (cost_per_outcome): arm_02 ad_181",
+ "output": {
+  "rationale": "Your goal is the lowest cost per retained Soundgear Clips order, within a secondary limit of 10% or less returns. The plan funds ad_117 in California at $150, the only California ad that passed the return-rate limit at 9.32% (55 of 590) with $10.67 per outcome. ad_181 had the lower cost per outcome at $6.10, but its return rate is still pending until 2026-07-21, after the decision deadline, so it could not be funded, and ad_118 in Florida has no confirmed outcomes and no eligible scope. The full $150 is allocated, so nothing is left unspent. Applying the opening-line edit before the next flight is supported by the A/B test, but ad_181's return rate must confirm within the limit before it gets budget.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_302",
+    "varied": [
+     "Opening line added to the existing ad copy: arm_02 (ad_181) opens with 'See how the clip sits around your ear before choosing a pair.'"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, California)",
+     "Delivery dates (2026-07-03)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label 'Shop now'",
+     "Total arm spend ($896.07)"
+    ],
+    "finding": "arm_02 (ad_181) had the better cost per outcome at $6.10 versus $10.67 for arm_01 (ad_117), with 147 outcomes versus 84 at the same spend. Arm_02's secondary return rate is still pending until 2026-07-21, so the return-rate comparison is not yet available. Better on primary (cost_per_outcome): arm_02 ad_181."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_181",
+    "element": "headline",
+    "proposed_change": "Use the opening line 'See how the clip sits around your ear before choosing a pair.' as the lead line on the California ad, keeping the existing body copy.",
+    "reference": "See how the clip sits around your ear before choosing a pair.",
+    "reason": "In the A/B test, this opening line drove a lower cost per outcome ($6.10 versus $10.67) at equal spend. Its return rate is still pending, so the edit should be applied only once the secondary result confirms it meets the 10% limit.",
+    "source_id": "ab-test_302"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3165,
+  "output_tokens": 785
+ }
+}

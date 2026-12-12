@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_166  cutoff 2026-02-07  decision deadline 2026-02-10\nBudget $145. Objective: cost_per_outcome. Success event: verified_first_published_working_project. Secondary limit: post_publish_verification_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in verified first published working projects. What can we claim and where could we repeat it? Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCAMPAIGN BRIEF:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_113 in Northeast (scope_223, youtube_in_feed, scope cap $145): spent $1050.3 (delivery_669), 99 outcomes (outcome-report_1394), $10.61/outcome; secondary 8.80% (99/1125, secondary-report_764) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_179 in Northeast (scope_223, youtube_in_feed, scope cap $145): spent $1050.3 (delivery_670), 225 outcomes (outcome-report_1396), $4.67/outcome; secondary 8.54% (63/738, secondary-report_765) -> FUNDED $145\n- ad_114 in West Coast (scope_224, youtube_in_feed, scope cap none): spent $892.71 (delivery_671), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_179: copy \"Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_166:\n  arm_01 ad_113 scope_223: spend $1050.3, 99 outcomes, primary 10.61, secondary 8.8%. This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-03.\n  arm_02 ad_179 scope_223: spend $1050.3, 225 outcomes, primary 4.67, secondary 8.54%. This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The ad has no CTA label. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-03.\n  better on primary (cost_per_outcome): arm_02 ad_179\n  better on secondary (post_publish_verification_failure_rate): arm_02 ad_179",
+ "output": {
+  "rationale": "You asked what can be claimed about the single creative edit and where it could be repeated. The test compared two arms on the Northeast YouTube in-feed placement with the same audience, media, offer, CTA, and spend; the arm that opened with the line \"Run the required workflow before publishing your first project.\" (ad_179) returned $4.67 per verified first published project against $10.61 for the control ad_113, and its failure rate was 8.54% versus 8.80%, so it also met the 10% limit. Because the test isolates the added opening line, that line is the element credited for the gain, though the test does not show the full effect of the rest of the copy. The $145 scope cap funds ad_179 only; ad_113 received no money because the budget was used up by ads with a better primary metric, and ad_114 was excluded because its West Coast scope is not eligible. The full $145 is committed to ad_179 with nothing unspent, and the plan applied the 10% failure limit, which ad_179 passes. Repeat the opening line only where the same Northeast in-feed setup is used, and do not extend the claim to the West Coast until that scope has eligible results.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_166",
+    "varied": [
+     "Opening line of the caption: control opens with \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and...\" (ad_113) versus treatment opening with \"Run the required workflow before publishing your first project.\" (ad_179)"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (YouTube in feed, Northeast)",
+     "Delivery dates (2025-12-03)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (none)",
+     "Total arm spend ($1050.3)"
+    ],
+    "finding": "The treatment arm ad_179 was better on the primary metric (cost_per_outcome: $4.67 vs $10.61, 225 vs 99 outcomes) and on the secondary metric (post_publish_verification_failure_rate: 8.54% vs 8.80%). Credit the opening line, since it is the only element changed."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_179",
+    "element": "headline",
+    "proposed_change": "Keep the opening line as the lead sentence in the Northeast in-feed version and use it as the template for the West Coast ad that is currently excluded, after that scope becomes eligible.",
+    "reference": "Run the required workflow before publishing your first project.",
+    "reason": "This is the line that the completed test isolated as the source of the lower cost per verified first published project in the Northeast.",
+    "source_id": "ab-test_166"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3273,
+  "output_tokens": 878
+ }
+}

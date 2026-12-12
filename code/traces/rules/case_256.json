@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_256  cutoff 2026-11-18  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_86 in scope_800 (Hyderabad, instagram_feed): 252 outcomes for $1027.56; qualifies\n- ad_85 in scope_800 (Hyderabad, instagram_feed): 180 outcomes for $1027.56; qualifies\n- ad_86 in scope_801 (Pune, instagram_feed): 144 outcomes for $1091.88; qualifies\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_231 ad_85 scope_800 max $60.0 effective 2026-11-17: Placement approval for this variant and segment.\n- ad-limit_230 ad_86 scope_800 max $60.0 effective 2026-11-17: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2529,
+  "output_tokens": 447
+ }
+}

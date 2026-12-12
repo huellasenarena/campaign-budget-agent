@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_237  cutoff 2026-12-11  budget $135  objective cost_per_outcome\n\nQUESTION:\nWe need a London Cadbury Secret Santa placement that works without sound. Check the signed production note against what is actually visible in the first seconds. Which version is bookable, and which on-screen wording must be retained? A claim counts after an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_1181 (Greater London, instagram_reels): 108 outcomes for $554.64; qualifies\n- ad_23 in scope_1181 (Greater London, instagram_reels): 108 outcomes for $554.64; qualifies\n\nADS:\n- ad_18: copy \"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_676 ad_21 scope_1181 max $135.0 effective 2026-12-07: The initial request was for the live postal booth cut.\n- ad-limit_677 ad_21 scope_1181 max $135.0 effective 2026-12-10: Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.\n- ad-limit_673 ad_23 scope_1181 max $135.0 effective 2026-12-07: The initial request was for the live postal booth cut.\n- ad-limit_674 ad_23 scope_1181 max $135.0 effective 2026-12-10: Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_1181",
+    "reason": "Placement requires the silent graphic cut; ad_21 uses the jeff 6s media file, which is outside this booking because a live performer opening is excluded.",
+    "source": "ad-limit_677"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2774,
+  "output_tokens": 1056
+ }
+}

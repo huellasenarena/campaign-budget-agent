@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_483 (cutoff 2026-12-20, decision deadline 2026-12-23)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2282 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1311: Greater London, facebook_feed, Hosts checking multipack stock at participating retailers; ads that ran there: ad_67 (delivery_2282, $944.2)\n  scope_1313: West Midlands, facebook_feed, Hosts checking multipack stock at participating retailers; ads that ran there: ad_68 (delivery_2281, $1177.5)\nScope scope_1312: Greater London, facebook_feed, Hosts checking multipack stock at participating retailers, cap $145\n  delivery_2279 ad_67 on 2026-12-09: $999.8, 73640 impressions, 1420 clicks\n    outcome-report_4792 outbound_click: 1420 (reported 2026-12-10)\n    outcome-report_4786 retailer_order_started: 450 (reported 2026-12-10)\n    outcome-report_4787 fulfilled_featured_multipack_order: 180 (reported 2026-12-14)\n    secondary-report_2302 stock_related_cancellation_rate: 20/450 (reported 2026-12-12)\n  delivery_2280 ad_68 on 2026-12-09: $999.8, 80922 impressions, 2210 clicks\n    outcome-report_4788 retailer_order_started: 470 (reported 2026-12-11)\n    outcome-report_4789 fulfilled_featured_multipack_order: 140 (reported 2026-12-14)\n    secondary-report_2303 stock_related_cancellation_rate: 30/470 (reported 2026-12-14)\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_67\", \"scope\": {\"scope_id\": \"scope_1312\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question about the past campaign report: the evidence provided doesn't include that report, so it can't serve as a benchmark here, and this review uses delivery_2282 as the reference extract as you asked. That extract is the Greater London scope_1311 delivery with no confirmed fulfilled outcomes, and it was excluded because its scope is not eligible, so it doesn't show what the featured multipack achieved. For where to spend, the full $145 goes to ad_67 in Greater London (scope_1312), which had 180 fulfilled featured multipack orders at $5.55 per outcome and a 4.44% stock-related cancellation rate, under your 8% limit. ad_68 in Greater London (scope_1312) was not funded because the budget was used up by ads with a better cost per outcome. Its cost was $7.14 per outcome and its cancellation rate was 6.38%, which passes the limit but lost on cost. ad_68 in West Midlands was excluded because its scope is not eligible and it has no confirmed outcomes. No budget is unspent, and no pending result appears in the evidence, so nothing is held back from today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses both the benchmark question (delivery_2282 is an ineligible scope with no confirmed outcomes, so it is not usable) and the spend recommendation for fulfilled featured multipack orders."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the benchmark judgement, the funding decision with cost per fulfilled order, and the cancellation rate for each eligible ad, which covers what the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out against the evidence: ad_67 at $999.8/180 is about $5.55 with a 20/450 (4.44%) cancellation rate, and ad_68 at $999.8/140 is about $7.14 with 30/470 (6.38%), so the cost comparison is correctly stated."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $145 cap, sends no money to the ineligible scopes scope_1311 and scope_1313, and stays within the 8% cancellation limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested in the question."
+  },
+  "overall": "pass",
+  "summary": "The agent answers the benchmark question, correctly excludes the ineligible delivery_2282 scope, allocates the full $145 to the eligible ad_67 with figures that match the evidence, and respects the scope and cancellation constraints."
+ },
+ "usage": {
+  "input_tokens": 3082,
+  "output_tokens": 1425
+ }
+}

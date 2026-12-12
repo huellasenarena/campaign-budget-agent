@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_617 (cutoff 2026-09-24, decision deadline 2026-09-27)\nBudget $125; objective cost_per_outcome; success event retained_eligible_air_monarch_iv_order; limit eligible_air_monarch_iv_return_rate <= 10%\nQuestion: Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nBrief:\n# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n\nEVIDENCE AT CUTOFF:\nScope scope_1066: California, instagram_feed, Shoppers comparing everyday trainers for long shifts, cap $125\n  delivery_1940 ad_92 on 2025-10-28: $642.24, 66761 impressions, 2439 clicks\n    outcome-report_4077 air_monarch_order_placed: 621 (reported 2025-10-29)\n    outcome-report_4078 retained_eligible_air_monarch_iv_order: 162 (reported 2025-11-05)\n    secondary-report_2009 eligible_air_monarch_iv_return_rate: 46/621 (reported 2025-11-05)\n  ad-limit_469 ad_92: max $125.0, capacity None, effective 2026-09-18: Provisional allocation before review of approved colorway and sizes available to ship.\n  ad-limit_470 ad_92: max $125.0, capacity None, effective 2026-09-23: Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred.\n  ad-limit_471 ad_92: max $125.0, capacity None, effective 2026-09-28: Next release for approved colorway and sizes available to ship.\nScope scope_1067: New York, instagram_feed, Shoppers comparing everyday trainers for long shifts, cap $80\n  delivery_1941 ad_93 on 2025-10-28: $642.24, 57737 impressions, 2545 clicks\n    outcome-report_4079 air_monarch_order_placed: 628 (reported 2025-10-29)\n    outcome-report_4080 retained_eligible_air_monarch_iv_order: 108 (reported 2025-11-05)\n    secondary-report_2010 eligible_air_monarch_iv_return_rate: 48/628 (reported 2025-11-06)\n  ad-limit_472 ad_93: max $62.0, capacity None, effective 2026-09-23: Approved local backup capacity.\nAd ad_92: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\nAd ad_93: \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_92\", \"scope\": {\"scope_id\": \"scope_1066\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The plan commits the full $125 budget today to ad_92 in California, the only ad with usable capacity under ad-limit_470 (effective 2026-09-23), which sets a $125 cap for that scope and says availability is local and cannot be transferred. At $3.96 per outcome and a 7.41% eligible Air Monarch IV return rate (46 of 621), ad_92 has the better primary result and stays within the 10% secondary limit, so this is the spend that can be used for retained eligible orders before the 2026-09-27 decision deadline. ad_93 in New York was NOT FUNDED because the budget was used up by ads with a better primary metric; its 7.64% return rate also passed the limit, but its $5.95 per outcome was higher. The next release, ad-limit_471, takes effect 2026-09-28, after the decision deadline, so it cannot be counted in today's booking. No budget is unspent, and no completed test or pending return result appears in the evidence, so nothing in this plan depends on a result that could still change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the usable spend before the cutoff (ad_92 under ad-limit_470 effective 2026-09-23) and explains why the 2026-09-28 release falls after the decision deadline."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only which spend can be used and asks for no test, timestamp, or creative brief beyond the allocation."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_92 is the only ad with usable capacity, but ad-limit_472 gives ad_93 approved local backup capacity of $62 effective 2026-09-23, so that claim contradicts the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $125 allocation stays within the ad_92 cap of $125 and the total budget, and it uses the locally available capacity for the California scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "fail",
+  "summary": "The allocation of the full $125 to ad_92 is supported by cost per outcome and return rate, but the rationale wrongly states ad_92 is the only ad with usable capacity while ad-limit_472 makes $62 available to ad_93, which misrepresents why ad_93 was not funded."
+ },
+ "usage": {
+  "input_tokens": 3160,
+  "output_tokens": 1426
+ }
+}

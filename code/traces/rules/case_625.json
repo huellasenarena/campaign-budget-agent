@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_625  cutoff 2026-04-24  budget $155  objective cost_per_outcome\n\nQUESTION:\nWe need to book the Renault dealer-calendar placement in Greater London today. Compare the copy and artwork of both apparently eligible units to the signed conditions. Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork? Count one attended test drive in the featured electric trim per eligible business.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_1375 (Greater London, google_display): 60 outcomes for $376.3; qualifies\n- ad_76 in scope_1375 (Greater London, google_display): 60 outcomes for $376.3; qualifies\n\nADS:\n- ad_169: copy \"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"See Details\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_694 ad_75 scope_1375 max $155.0 effective 2026-04-20: The unsigned version assumed a Learn More unit on the consideration page.\n- ad-limit_695 ad_75 scope_1375 max $155.0 effective 2026-04-23: Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.\n- ad-limit_691 ad_76 scope_1375 max $155.0 effective 2026-04-20: The unsigned version assumed a Learn More unit on the consideration page.\n- ad-limit_692 ad_76 scope_1375 max $128.0 effective 2026-04-23: This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_1375",
+    "reason": "The signed direct-booking condition requires Book Now and exact E-Tech Electric trim in the artwork. ad_75 uses Learn More, and its media file name does not show the trim.",
+    "source": "ad-limit_695"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2842,
+  "output_tokens": 931
+ }
+}

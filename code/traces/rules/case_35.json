@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_35  cutoff 2026-04-15  budget $70  objective cost_per_outcome\n\nQUESTION:\nThe cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_126 (West Midlands, facebook_feed): 15 outcomes for $45; qualifies\n- ad_76 in scope_126 (West Midlands, facebook_feed): 12 outcomes for $60; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_07 ad_75 scope_126 max $0.0 effective 2026-04-15: The dealer on this route has no remaining eligible appointments.\n- ad-limit_08 ad_76 scope_126 max $50.0 effective 2026-04-15: The dealer can support $50 of additional spend in this window.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_126",
+    "reason": "Ad limit states the dealer on this route has no remaining eligible appointments, so availability is zero.",
+    "source": "ad-limit_07"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2512,
+  "output_tokens": 389
+ }
+}

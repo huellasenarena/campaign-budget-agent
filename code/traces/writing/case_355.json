@@ -1,0 +1,48 @@
+{
+ "prompt": "CASE case_355  cutoff 2026-11-14  decision deadline 2026-11-17\nBudget $130. Objective: cost_per_outcome. Success event: first_verified_assigned_workflow_after_install. Secondary limit: workflow_verification_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nFor the Northeast GitHub exercise, reconstruct the opening-line experiment before we assign the next spend. Does the new line improve verified completion for this cohort, and what part of the design would you change if the evidence is inconclusive? Credit a developer’s first verified result for the assigned workflow after installation.\n\nCAMPAIGN BRIEF:\n# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_139 in Northeast (scope_248, youtube_in_feed, scope cap $130): spent $425.85 (delivery_707), 65 outcomes (outcome-report_1470), $6.55/outcome; secondary 10.87% (30/276, secondary-report_805) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_187 in Northeast (scope_248, youtube_in_feed, scope cap $130): spent $255.5 (delivery_708), 30 outcomes (outcome-report_1472), $8.52/outcome; secondary 11.11% (30/270, secondary-report_806) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_187 in Northeast (scope_248, youtube_in_feed, scope cap $130): spent $170.35 (delivery_709), 90 outcomes (outcome-report_1474), $1.89/outcome; secondary 9.80% (25/255, secondary-report_807) -> FUNDED $130\n- ad_140 in West Coast (scope_249, youtube_in_feed, scope cap none): spent $243.96 (delivery_710), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n- ad_187: copy \"Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_355:\n  arm_01 ad_139 scope_248: spend $425.85, 65 outcomes, primary 6.55, secondary 10.87%. The incumbent retains the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\n  arm_02 ad_187 scope_248: spend $255.5, 30 outcomes, primary 8.52, secondary 11.11%. The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\n  arm_02 ad_187 scope_248: spend $170.35, 90 outcomes, primary 1.89, secondary 9.8%. The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+ "output": {
+  "rationale": "Your question asks us to reconstruct the opening-line test, say whether the new line improves verified completion, credit only a first verified result for the assigned workflow after installation, and say what design change we would make if the evidence is inconclusive. The completed test is messy: the new opening line appears in two reporting rows for ad_187, one at $8.52 per outcome and one at $1.89, and the plan funded only the $1.89 row at $130, so the two rows cannot be cleanly separated into one arm result without the delivery records. The funded ad_187 row reached 9.80% secondary failure, under the 12% limit, so it stayed eligible. ad_139 ($6.55 per outcome, 10.87% failure) and the other ad_187 row ($8.52, 11.11%) were not funded because the budget went to the lowest-cost eligible result, and ad_140 was excluded because its West Coast scope is not eligible for this plan. The unspent amount is $0, since the full $130 was committed. Because the arms are not cleanly isolated, we would change the design by holding one reporting row per arm, keeping the opening line as the only variable, and reading only first verified assigned-workflow completions after installation before assigning the next spend.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_355",
+    "varied": [
+     "Opening line: new caption sentence 'Verify the assigned workflow result before finishing the exercise.' added before the original first sentence (arm_02, ad_187) versus original first sentence only (arm_01, ad_139)"
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Same media and original body copy",
+     "Same market, channel and delivery dates",
+     "Mutually exclusive assignment roster and matched audit window"
+    ],
+    "finding": "The incumbent arm_01 (ad_139) recorded $6.55 per outcome with 10.87% secondary failure (30/276). The new-line arm_02 (ad_187) recorded $8.52 per outcome with 11.11% failure (30/270) in one row and $1.89 per outcome with 9.80% failure (25/255) in a second row. The new line is not a clean winner: one row is worse than the incumbent on primary and both rows are reported under the same arm, so the evidence is inconclusive and the $1.89 row cannot be credited to the opening line alone."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "arm_01: original first sentence (ad_139)",
+     "arm_02: new caption opener 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence (ad_187)"
+    ],
+    "varied": [
+     "Opening line only"
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Media media/github/automate-release-notes-1123269653856922.mp4",
+     "Original body copy",
+     "Northeast market, youtube_in_feed channel, delivery dates",
+     "Mutually exclusive assignment roster and matched audit window",
+     "Scope_248 cap of $130"
+    ],
+    "decision_rule": "Use cost per first verified completed workflow after installation as the primary metric, lower is better, and only adopt the new line if it is lower than the incumbent and the workflow_verification_failure_rate stays at or below 12%; if the two arms remain within noise or the new line fails either condition, keep the original first sentence.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3416,
+  "output_tokens": 1084
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_358  cutoff 2026-11-13  budget $130  objective cost_per_outcome\n\nQUESTION:\nWhich GitHub creative can we extend for developers in the Northeast? The practice workspace quality floor governs eligibility. Then rank on cost per verified first assigned workflow after an attributed install. The audited rate must be at least 82%. Divide audited first workflow starts in the developer’s assigned practice organization by all audited first workflow starts after attributed installs. The audit includes starts that never reach verification.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_509 (Northeast, youtube_in_feed): 120 outcomes for $496; already excluded: secondary 78.2% fails >= 82%\n- ad_140 in scope_509 (Northeast, youtube_in_feed): 90 outcomes for $496; qualifies\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2401,
+  "output_tokens": 390
+ }
+}

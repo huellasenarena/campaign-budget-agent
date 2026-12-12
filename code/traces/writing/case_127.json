@@ -1,0 +1,68 @@
+{
+ "prompt": "CASE case_127  cutoff 2026-03-13  decision deadline 2026-03-17\nBudget $145. Objective: cost_per_outcome. Success event: four_distinct_lines_active_and_ports_complete. Secondary limit: number_transfer_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nAT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_196 in Dallas–Fort Worth (scope_1122, instagram_feed, scope cap $145): spent $599.76 (delivery_2018), 19 outcomes (outcome-report_5226), $31.57/outcome; secondary 7.35% (25/340, secondary-report_2080); ad cap $145 (ad-limit_795) -> EXCLUDED: written rule (ad-limit_795): Signed handoff allows only unpriced bring-your-own-phone creative with the \"Same phones\" proposition visible; the delivered copy for ad_196 does not show that proposition.\n- ad_197 in Dallas–Fort Worth (scope_1122, instagram_feed, scope cap $145): spent $599.76 (delivery_2019), 26 outcomes (outcome-report_5227), $23.07/outcome; secondary 6.45% (24/372, secondary-report_2081); ad cap $145 (ad-limit_796) -> EXCLUDED: written rule (ad-limit_796): Signed handoff allows only unpriced bring-your-own-phone creative with the \"Same phones\" proposition visible; the delivered copy for ad_197 does not show that proposition.\n- ad_151 in Houston (scope_1123, instagram_feed, scope cap none): spent $633.06 (delivery_2020), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $145\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_196\", \"scope_id\": \"scope_1122\", \"reason\": \"Signed handoff allows only unpriced bring-your-own-phone creative with the \\\"Same phones\\\" proposition visible; the delivered copy for ad_196 does not show that proposition.\", \"source\": \"ad-limit_795\"}, {\"ad_id\": \"ad_197\", \"scope_id\": \"scope_1122\", \"reason\": \"Signed handoff allows only unpriced bring-your-own-phone creative with the \\\"Same phones\\\" proposition visible; the delivered copy for ad_197 does not show that proposition.\", \"source\": \"ad-limit_796\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_151: copy \"Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_196: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n- ad_197: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Shop Now\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_791 ad_196 scope_1122 max $145.0 capacity None effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.\n- ad-limit_795 ad_196 scope_1122 max $145.0 capacity None effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_793 ad_197 scope_1122 max $145.0 capacity None effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.\n- ad-limit_796 ad_197 scope_1122 max $145.0 capacity None effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_127:\n  arm_01 ad_196 scope_1122: spend $599.76, 19 outcomes, primary 31.57, secondary 7.35%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_197 scope_1122: spend $599.76, 26 outcomes, primary 23.07, secondary 6.45%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_02 ad_197\n  better on secondary (number_transfer_failure_rate): arm_02 ad_197\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_531 delivery_2018 1.7-2.883s: viewers 11585->9152, 35 CTA clicks\n- video-segment_532 delivery_2018 2.883-4.326s: viewers 9152->7182, 59 CTA clicks\n- video-segment_533 delivery_2018 4.326-5.4s: viewers 7182->6371, 47 CTA clicks\n- video-segment_534 delivery_2019 7.2-8.607s: viewers 12526->9895, 40 CTA clicks\n- video-segment_535 delivery_2019 8.607-10.323s: viewers 9895->7766, 66 CTA clicks\n- video-segment_536 delivery_2019 10.323-11.6s: viewers 7766->6889, 53 CTA clicks",
+ "output": {
+  "rationale": "The client's goal is a four-line household outcome, and the primary breakdown that matters is cost per qualifying household, with the number transfer failure rate (10% or less) as the binding secondary limit. Nothing can be committed today: both Dallas-Fort Worth ads were excluded because the signed handoff (ad-limit_795 and ad-limit_796) allows only creative showing the \"Same phones\" proposition, and the delivered copy for ad_196 and ad_197 does not show it, while ad_151 is Houston and outside the eligible scope. The $145 scope cap therefore stays unallocated, so the amount that can be committed today is $0. The rate-card renewal is still pending, so no pending result can change today's booking before the 2026-03-17 decision deadline. Historically, ad_197 was the stronger arm at $23.07 per outcome versus $31.57 and 6.45% versus 7.35% transfer failure, but both arms were excluded by the written rule rather than by performance.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_127",
+    "varied": [
+     "Presentation of the creative (ad_196 vs ad_197)",
+     "CTA (Learn More on ad_196 vs Shop Now on ad_197)"
+    ],
+    "held_fixed": [
+     "Randomized eligible audience",
+     "Placement (instagram_feed, scope_1122)",
+     "Delivery dates and qualifying cohort",
+     "Offer",
+     "Destination"
+    ],
+    "finding": "Arm_02 (ad_197) was better on both metrics: cost per outcome $23.07 versus $31.57 for arm_01, and transfer failure rate 6.45% versus 7.35%, both under the 10% limit. Spend was equal at $599.76 each. Because presentation and CTA changed together, the result cannot credit either element alone."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_197",
+    "element": "video opening",
+    "proposed_change": "Make the \"Same phones\" proposition visible early in the video, since the rule requires it on screen, and test it against the current opening",
+    "reference": "00:08-00:10",
+    "reason": "Segment 8.607-10.323 of delivery_2019 had the most CTA clicks (66) and retained viewers from 9895 to 7766, so the proposition should appear before that drop-off window",
+    "source_id": "video-segment_535"
+   },
+   {
+    "ad_variant_id": "ad_197",
+    "element": "CTA",
+    "proposed_change": "Keep Shop Now as the CTA in any follow-up and do not switch to Learn More",
+    "reference": "Check which of your household's unlocked phones qualify before transferring four lines.",
+    "reason": "Arm_02 with Shop Now had lower cost per outcome and lower transfer failure, though the CTA was not isolated",
+    "source_id": "outcome-report_5227"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_197 current delivered cut (no visible Same phones proposition)",
+     "ad_197 edited cut with Same phones proposition visible in the opening seconds"
+    ],
+    "varied": [
+     "Visibility of the Same phones proposition in the video opening"
+    ],
+    "held_fixed": [
+     "Audience",
+     "Placement instagram_feed in scope_1122",
+     "Offer",
+     "Destination",
+     "CTA Shop Now",
+     "Copy",
+     "Delivery dates and cohort rules"
+    ],
+    "decision_rule": "Choose the arm with lower cost per qualifying household (primary) only if its number transfer failure rate is at or below 10% (secondary limit); otherwise keep neither arm live. Run only after the rate-card renewal clears and the edited creative meets the signed handoff.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4729,
+  "output_tokens": 2433
+ }
+}

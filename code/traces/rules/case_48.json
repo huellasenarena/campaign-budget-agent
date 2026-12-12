@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_48  cutoff 2026-01-16  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in attended qualified demos. What can we claim and where could we repeat it? Count one attended Token Spend Management demo per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_173 (Northeast, linkedin_feed): 44 outcomes for $342.36; qualifies\n- ad_160 in scope_173 (Northeast, linkedin_feed): 100 outcomes for $342.36; qualifies\n\nADS:\n- ad_160: copy \"See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2451,
+  "output_tokens": 180
+ }
+}

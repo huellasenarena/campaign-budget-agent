@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_307  cutoff 2026-03-26  budget $160  objective max_confirmed_outcomes\n\nQUESTION:\nThe California Fold8 client is measured on retained switcher households this time. Choose one of the two current fixed media bookings and estimate the number of kept orders it can deliver. Credit the first paid and fulfilled eligible Fold8 switcher order per household after its return window closes. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_41 in scope_480 (California, youtube_in_feed): 190 outcomes for $1041.5; qualifies\n- ad_42 in scope_480 (California, youtube_in_feed): 130 outcomes for $1041.5; qualifies\n\nADS:\n- ad_41: copy \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_42: copy \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_717 ad_41 scope_480 max $81.0 effective 2026-03-23: Earlier provisional booking quote. The signed quote supersedes it.\n- ad-limit_716 ad_41 scope_480 max $75.0 effective 2026-03-25: Signed indivisible booking for the next flight: $75 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n- ad-limit_718 ad_42 scope_480 max $151.0 effective 2026-03-25: Signed indivisible booking for the next flight: $151 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "most_outcomes",
+   "options": [
+    {
+     "ad_id": "ad_41",
+     "scope_id": "scope_480",
+     "limit_id": "ad-limit_716",
+     "amount_usd": 75.0
+    },
+    {
+     "ad_id": "ad_42",
+     "scope_id": "scope_480",
+     "limit_id": "ad-limit_718",
+     "amount_usd": 151.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2727,
+  "output_tokens": 588
+ }
+}

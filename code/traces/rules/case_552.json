@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_552  cutoff 2026-09-16  budget $140  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for eligible attributed first app opens. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one eligible first app open following a new install attributed to the ad.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_63 in scope_1013 (designated area A, facebook_feed): 210 outcomes for $1118.74; qualifies\n- ad_64 in scope_1013 (designated area A, facebook_feed): 126 outcomes for $1118.74; qualifies\n- ad_64 in scope_1014 (designated area B, facebook_feed): 84 outcomes for $1188.6; qualifies\n\nADS:\n- ad_63: copy \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_64: copy \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_424 ad_63 scope_1013 max $70.0 effective 2026-09-15: Placement approval for this variant and segment.\n- ad-limit_425 ad_64 scope_1013 max $70.0 effective 2026-09-15: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2511,
+  "output_tokens": 551
+ }
+}

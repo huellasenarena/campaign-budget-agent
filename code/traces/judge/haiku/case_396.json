@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_396 (cutoff 2026-08-20, decision deadline 2026-08-23)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: The latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_898: Northeast, linkedin_feed, Infrastructure teams pricing their first DGX deployment, cap $60\n  delivery_1693 ad_46 on 2026-08-05: $478.38, 40428 impressions, 1139 clicks\n    outcome-report_3557 guide_form_submitted: 462 (reported 2026-08-06)\n    outcome-report_3558 unique_confirmed_ai_factory_guide_download: 133 (reported 2026-08-08)\n    secondary-report_1762 failed_guide_delivery_rate: 28/462 (reported 2026-08-11)\n  delivery_1694 ad_47 on 2026-08-05: $478.38, 36084 impressions, 1760 clicks\n    outcome-report_3559 guide_form_submitted: 822 (reported 2026-08-06)\n    outcome-report_3560 unique_confirmed_ai_factory_guide_download: 91 (reported 2026-08-08)\n    outcome-report_3563 planning_deck_credited_outcomes: 133 (reported 2026-08-14)\n    secondary-report_1763 failed_guide_delivery_rate: 48/822 (reported 2026-08-09)\n  ad-limit_318 ad_46: max $60.0, capacity None, effective 2026-08-19: Placement approval for this variant and segment.\n  ad-limit_319 ad_47: max $60.0, capacity None, effective 2026-08-19: Placement approval for this variant and segment.\nScope scope_899: West Coast, linkedin_feed, Infrastructure teams pricing their first DGX deployment, cap $35\n  delivery_1695 ad_47 on 2026-08-05: $508.27, 30539 impressions, 1328 clicks\n    outcome-report_3561 guide_form_submitted: 434 (reported 2026-08-08)\n    outcome-report_3562 unique_confirmed_ai_factory_guide_download: 70 (reported 2026-08-08)\n    secondary-report_1764 failed_guide_delivery_rate: 21/434 (reported 2026-08-09)\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_898\"}, \"allocation_usd\": 60}, {\"ad_variant_id\": \"ad_47\", \"scope\": {\"scope_id\": \"scope_899\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 25\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and the plan funds ad_46 in the Northeast at $60, which is its approved cap, because it has the lowest cost per unique confirmed AI factory guide download at $3.60 and a secondary failed-delivery rate of 6.06%, under the 8% limit. ad_47 in the West Coast receives $35 because it passes the secondary limit at 4.84% and has a cost of $7.26 per outcome. ad_47 in the Northeast received nothing: NOT FUNDED: the scope_898 scope cap was used up by ads with a better primary metric. Of the $120 budget, $25 remains unallocated, and that remainder is unspent because no other approved market-ad pair had eligible room under the written scope and ad caps. The plan follows the written scope caps and per-ad placement approvals, and the account note's instruction to use available room in each approved market was applied only where delivery results supported it. The brief's $800 total budget and $400 testing allowance were not the controlling limits for this decision.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the version (ad_46 in the Northeast, ad_47 in the West Coast), the markets, and the dollar amounts the client asked for."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the version, location, and amount, and the answer gives all three with the cost and failure-rate figures behind them."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: ad_46 Northeast is $478.38/133 = $3.60, ad_47 Northeast is $5.26, ad_47 West Coast is $7.26, and the failure rates of 6.06% and 4.84% match the reports."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Spend stays within the scope caps ($60 and $35) and the per-ad placement limits, and the 8% failed-delivery limit is met by the funded pairs."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "Neither the request nor the answer proposes a test, so there is no test design to grade."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation is well supported and respects the written caps. The one gap is that the answer never addresses the planning deck's credit of 133 downloads to ad_47 Northeast, even though the client's question was prompted by that deck and the delivery data shows 91 confirmed downloads for that ad."
+ },
+ "usage": {
+  "input_tokens": 3331,
+  "output_tokens": 1897
+ }
+}

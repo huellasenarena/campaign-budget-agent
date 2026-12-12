@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_253 (cutoff 2026-12-16, decision deadline 2026-12-19)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nScope scope_453: Greater London, facebook_stories, Holiday hosts checking Red Bull multipack availability, cap $145\n  delivery_1003 ad_67 on 2026-12-05: $104.45, 12991 impressions, 343 clicks\n    outcome-report_2062 retailer_order_started: 96 (reported 2026-12-06)\n    outcome-report_2065 fulfilled_featured_multipack_order: pending, settles 2026-12-15 (reported 2026-12-13)\n    outcome-report_2066 fulfilled_featured_multipack_order: 22 (reported 2026-12-16)\n    secondary-report_1072 stock_related_cancellation_rate: 6/96 (reported 2026-12-10)\n  delivery_1004 ad_68 on 2026-12-05: $104.45, 9429 impressions, 215 clicks\n    outcome-report_2063 retailer_order_started: 74 (reported 2026-12-06)\n    outcome-report_2064 fulfilled_featured_multipack_order: 13 (reported 2026-12-10)\n    secondary-report_1073 stock_related_cancellation_rate: 4/74 (reported 2026-12-10)\n  ad-limit_96 ad_68: max $72.0, capacity None, effective 2026-12-15: Current approved ceiling for this delivery line.\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_67\", \"scope\": {\"scope_id\": \"scope_453\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, the full $145 can be committed today, and the deadline is 2026-12-19. All of it goes to ad_67 in Greater London on facebook_stories, which had the lowest cost per fulfilled featured multipack order at $4.75 across 22 confirmed outcomes, with each paid, fulfilled order counted once. Its stock-related cancellation rate of 6.25% (6 of 96) stays under your 8% limit. Both ads met your requirement of at least 11 confirmed outcomes, so the newer option was eligible, but ad_68 was not funded because the budget was used up by ads with a better primary metric; its $8.03 cost per outcome from 13 outcomes and its $72 approved ceiling for this delivery line (effective 2026-12-15) also limited it. No budget is left unspent, and no pending result was reported that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the full $145 can be committed today and compares the two ads on cost per fulfilled featured multipack order."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks for no extra deliverables beyond the allocation and the commit decision."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that no pending result could change today's booking is contradicted by outcome-report_2065, which is still pending for ad_67 (the arm receiving the full budget) and settles 2026-12-15."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $145 scope cap and does not exceed the $72 ad_68 ceiling, and the stock cancellation rate of 6.25% is under the 8% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation and arithmetic are sound, but the rationale wrongly states that no pending result exists, when ad_67's fulfilled-order report is still pending and could change the funding decision before the deadline."
+ },
+ "usage": {
+  "input_tokens": 2914,
+  "output_tokens": 1250
+ }
+}

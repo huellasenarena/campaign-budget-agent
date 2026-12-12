@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_424  cutoff 2026-08-22  decision deadline 2026-08-25\nBudget $120. Objective: cost_per_outcome. Success event: unique_confirmed_ai_factory_guide_download. Secondary limit: failed_guide_delivery_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in unique confirmed AI factory guide downloads. What can we claim and where could we repeat it? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCAMPAIGN BRIEF:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_46 in Northeast (scope_165, facebook_feed, scope cap $120): spent $544.24 (delivery_581), 52 outcomes (outcome-report_1218), $10.47/outcome; secondary 7.14% (24/336, secondary-report_672) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_157 in Northeast (scope_165, facebook_feed, scope cap $120): spent $544.24 (delivery_582), 108 outcomes (outcome-report_1220), $5.04/outcome; secondary 7.07% (28/396, secondary-report_673) -> FUNDED $120\n- ad_47 in West Coast (scope_166, facebook_feed, scope cap none): spent $462.6 (delivery_583), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_157: copy \"Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_424:\n  arm_01 ad_46 scope_165: spend $544.24, 52 outcomes, primary 10.47, secondary 7.14%. This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-28.\n  arm_02 ad_157 scope_165: spend $544.24, 108 outcomes, primary 5.04, secondary 7.07%. This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “Learn more”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-28.\n  better on primary (cost_per_outcome): arm_02 ad_157\n  better on secondary (failed_guide_delivery_rate): arm_02 ad_157",
+ "output": {
+  "rationale": "You asked what you can claim from the account team's creative edit and where it could be repeated. The A/B test supports a narrow claim: adding an opening line, \"Start here if you are planning AI factory infrastructure.\", to the Northeast Facebook feed ad lowered cost per unique confirmed guide download from $10.47 to $5.04 and also improved the failed delivery rate from 7.14% to 7.07%, while both arms had the same audience, placement, dates, media, CTA and spend. Because the test isolates that opening line, the improvement can be credited to it in Northeast, but it does not prove the same lift elsewhere. The plan funds ad_157 in Northeast with $120, which is the scope cap, and the remaining budget is unspent because no other ad was eligible to receive it. ad_46 received no money because the budget was used up by ads with a better primary metric. ad_47 received no money because its scope was not eligible. The West Coast result is not in the plan, so the edit cannot be repeated there on this evidence, and the decision must be made by August 25.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_424",
+    "varied": [
+     "Opening line added to ad copy: ad_157 begins with \"Start here if you are planning AI factory infrastructure.\" while ad_46 does not"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Facebook feed, Northeast)",
+     "Delivery dates (2026-03-28)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (Learn more)",
+     "Total arm spend ($544.24)"
+    ],
+    "finding": "ad_157 (treatment) was better on both metrics: cost per unique confirmed guide download fell from $10.47 (52 outcomes, arm_01 ad_46) to $5.04 (108 outcomes, arm_02 ad_157), and failed guide delivery rate moved from 7.14% (24/336) to 7.07% (28/396), both lower is better. The opening line is the only isolated change, so it can be credited for the improvement in Northeast only."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_157",
+    "element": "headline",
+    "proposed_change": "Keep the opening line as the lead for Northeast and test the same opening line in West Coast ads once that scope is eligible.",
+    "reference": "Start here if you are planning AI factory infrastructure.",
+    "reason": "The isolated test showed this opening line halved cost per outcome in Northeast while keeping the failed delivery rate under the 8% limit.",
+    "source_id": "ab-test_424"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3386,
+  "output_tokens": 857
+ }
+}

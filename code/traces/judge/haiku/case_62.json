@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_62 (cutoff 2026-10-07, decision deadline 2026-10-10)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nScope scope_674: Northeast, facebook_feed, Developers preparing their first tested agent change, cap $20\n  delivery_1345 ad_135 on 2026-09-19: $447.55, 40553 impressions, 1383 clicks\n    outcome-report_2832 starter_review_opened: 720 (reported 2026-09-20)\n    outcome-report_2833 first_submitted_review_of_passing_agent_change: 110 (reported 2026-09-23)\n    secondary-report_1414 first_exercise_test_failure_rate: 70/720 (reported 2026-09-22)\n  ad-limit_137 ad_135: max $125.0, capacity None, effective 2026-10-01: Provisional allocation before review of worker slots for the assigned tests and review exercise.\n  ad-limit_138 ad_135: max $0.0, capacity 0, effective 2026-10-06: Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.\n  ad-limit_139 ad_135: max $125.0, capacity None, effective 2026-10-11: Next release for worker slots for the assigned tests and review exercise.\nScope scope_675: West Coast, facebook_feed, Developers preparing their first tested agent change, cap $75\n  delivery_1346 ad_136 on 2026-09-19: $447.55, 43160 impressions, 1328 clicks\n    outcome-report_2834 starter_review_opened: 580 (reported 2026-09-20)\n    outcome-report_2835 first_submitted_review_of_passing_agent_change: 80 (reported 2026-09-23)\n    secondary-report_1415 first_exercise_test_failure_rate: 60/580 (reported 2026-09-22)\n  ad-limit_140 ad_136: max $62.0, capacity None, effective 2026-10-06: Approved local backup capacity.\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_136\", \"scope\": {\"scope_id\": \"scope_675\"}, \"allocation_usd\": 62}]\nunallocated_budget_usd: 63\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can actually be used for first submitted reviews of passing agent changes before the next operating cutoff, and the answer is $62 in the West Coast scope for ad_136, which is the only ad that can take money today. The Northeast ad_135 is excluded because its latest ad limit effective on or before the cutoff (ad-limit_138, 2026-10-06) sets availability to $0 and states it cannot be transferred, so the $63 unallocated balance cannot be moved there. The $63 left unspent is therefore unallocated: it has no eligible ad with capacity under the current limits, so it is not committed today. The pending ad-limit_139 for ad_135 is effective 2026-10-11, after the cutoff and after the 2026-10-10 decision deadline, so it cannot change today's booking. ad_136 cost $5.59 per outcome against 10.34% secondary failure, which is within the 12% limit, and this $62 funding is the approved local backup capacity from ad-limit_140.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which spend can be used before the cutoff: $62 in the West Coast scope for ad_136, with the Northeast ad excluded because of its current limit."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the usable spend amount and does not explicitly require a test, timestamp, or creative brief beyond the allocation."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $5.59 per outcome figure (447.55/80) and 10.34% failure rate (60/580) match the evidence, and the ad-limit_138 and ad-limit_139 dates and availability statements are accurately described."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the $62 allocation within the $75 cap and under the ad-limit_140 approved backup capacity, and it does not transfer Northeast availability that the limit says cannot move."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly identifies $62 for ad_136 as the only usable spend before the cutoff, with figures and limit dates that match the evidence and no written rules violated."
+ },
+ "usage": {
+  "input_tokens": 3139,
+  "output_tokens": 1140
+ }
+}

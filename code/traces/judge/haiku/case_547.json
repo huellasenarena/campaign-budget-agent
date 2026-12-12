@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_547 (cutoff 2026-06-20, decision deadline 2026-06-23)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%; value per outcome $42.0, incentive $0\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1012: Massachusetts, facebook_feed, Bose shoppers who saved a Coastal Collection color; ads that ran there: ad_123 (delivery_1856, $1795.52), ad_124 (delivery_1857, $1271.76)\nScope scope_1010: New York, facebook_feed, Bose shoppers who saved a Coastal Collection color, cap $0\n  delivery_1852 ad_123 on 2026-06-02: $673.28, 58981 impressions, 3252 clicks\n    outcome-report_3892 coastal_order_placed: 884 (reported 2026-06-03)\n    outcome-report_3893 retained_eligible_coastal_collection_order: 176 (reported 2026-06-10)\n    secondary-report_1921 coastal_collection_return_rate: 51/884 (reported 2026-06-10)\n  delivery_1853 ad_124 on 2026-06-02: $673.28, 53500 impressions, 2510 clicks\n    outcome-report_3894 coastal_order_placed: 544 (reported 2026-06-05)\n    outcome-report_3895 retained_eligible_coastal_collection_order: 112 (reported 2026-06-10)\n    secondary-report_1922 coastal_collection_return_rate: 24/544 (reported 2026-06-09)\nScope scope_1011: New York, facebook_feed, Bose shoppers who saved a Coastal Collection color, cap $155\n  delivery_1854 ad_123 on 2026-06-02: $673.28, 56946 impressions, 2866 clicks\n    outcome-report_3896 coastal_order_placed: 695 (reported 2026-06-04)\n    outcome-report_3897 retained_eligible_coastal_collection_order: 104 (reported 2026-06-10)\n    secondary-report_1923 coastal_collection_return_rate: 40/695 (reported 2026-06-10)\n  delivery_1855 ad_124 on 2026-06-02: $673.28, 50209 impressions, 1402 clicks\n    outcome-report_3898 coastal_order_placed: 320 (reported 2026-06-04)\n    outcome-report_3899 retained_eligible_coastal_collection_order: 208 (reported 2026-06-10)\n    secondary-report_1924 coastal_collection_return_rate: 16/320 (reported 2026-06-09)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_124\", \"scope\": {\"scope_id\": \"scope_1011\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is net contribution from retained, eligible Coastal Collection orders, and the plan puts the full $155 test-scope allocation behind ad_124 in New York (scope_1011), which produced 208 outcomes at $3.24 each with a 5.00% return rate, within your 8% limit. The explicit question asked which breakdown matters: the scope-level result matters most, because the ad-level totals mix scopes, and the funded line is the only New York scope that has a confirmed, eligible read. Ad_123 in New York (scope_1011) was not funded because the budget was used up by ads with a better primary metric, and the other New York rows were not funded for the same reason. Both Massachusetts rows were excluded because that scope is not eligible, so their spend cannot count toward this decision even though they show large delivered spend. The $155 is fully allocated today, so there is no unspent budget to explain. Because the plan was set by the written success event and the 8% return limit, the New York return-rate check decided which candidate could be funded.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale targets net contribution from retained eligible Coastal Collection orders and explains that scope-level results matter more than ad-level totals, as the question asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives a funding choice, the cost per retained outcome, the return rate, and an explanation of which breakdown matters, covering what was requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "It claims the funded line is the only New York scope with a confirmed eligible read, but ad_123 in scope_1011 also has a reported retained count (104), and it says the return-rate check decided the funding even though every New York row was within the 8% limit."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $155 allocation fits the scope_1011 cap of $155, nothing is placed in the $0-cap scope_1010, and the Massachusetts scopes are excluded as ineligible."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so there is nothing to grade here."
+  },
+  "overall": "fail",
+  "summary": "The funding recommendation of ad_124 in scope_1011 is numerically supported, but the rationale misstates the evidence by claiming that line is the only eligible New York read and that the return-rate check decided the funding, which would mislead the client about why it was chosen."
+ },
+ "usage": {
+  "input_tokens": 3383,
+  "output_tokens": 1467
+ }
+}

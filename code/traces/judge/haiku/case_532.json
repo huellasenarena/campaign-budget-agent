@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_532 (cutoff 2026-12-16, decision deadline 2026-12-19)\nBudget $125; objective net_value; success event net_fulfilled_featured_apple_unit; limit late_gift_fulfillment_rate <= 6%\nQuestion: We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nBrief:\n# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\nEVIDENCE AT CUTOFF:\nScope scope_1441: Twin Cities, instagram_feed, Holiday shoppers browsing Apple gifts at Target, cap $125\n  delivery_2449 ad_09 on 2026-12-01: $1261.56, 100093 impressions, 2542 clicks\n    outcome-report_5133 featured_units_ordered: 913 (reported 2026-12-03)\n    outcome-report_5134 net_fulfilled_featured_apple_unit: 240 (reported 2026-12-06)\n    secondary-report_2460 late_gift_fulfillment_rate: 33/913 (reported 2026-12-06)\n  delivery_2450 ad_11 on 2026-12-01: $1261.56, 65364 impressions, 1934 clicks\n    outcome-report_5135 featured_units_ordered: 624 (reported 2026-12-03)\n    outcome-report_5136 net_fulfilled_featured_apple_unit: 192 (reported 2026-12-06)\n    secondary-report_2461 late_gift_fulfillment_rate: 24/624 (reported 2026-12-05)\nAd ad_09: \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\nAd ad_11: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_09\", \"scope\": {\"scope_id\": \"scope_1441\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Lead with ad_09 (Apple Watch Series 12, Twin Cities) for the single $125 block, because it is the only option the plan could fund within its scope cap. Using the $18 signed contribution per qualifying unit and the plan's projected 23 outcomes, that block has an estimated net value of about $414. ad_11 (AirPods Max 2) carries a higher signed contribution of $25 per unit, but its fixed $125 block exceeds the scope cap, so it was EXCLUDED and cannot be committed today. Both ads are under the 6% late-gift limit (ad_09 at 3.61%, ad_11 at 3.85%), so the exclusion comes from the cap, not the service limit. The full $125 is committed, with $0 unallocated, so no budget is left unspent. The plan funds one block only, chosen by highest net value, and no pending result can change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The request asks which product should lead to maximize contribution, and the agent picks ad_09 by excluding ad_11 for a scope cap, but the rationale's own numbers ($18×23≈$414 vs $25 per unit for ad_11) were not compared on a per-unit basis to determine the leader, and the question's required net-value calculation from the evidence (net fulfilled units 240 vs 192) is not performed."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for net value calculated per product using signed contribution per qualifying unit, but the answer gives only an estimate for ad_09 using a projected 23 outcomes and no value for ad_11."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_11 was excluded because its fixed $125 block exceeds the scope cap contradicts the scope being cap $125 with a $125 block, and the claim that the plan 'could fund within its scope cap' rests on an unsupported cap rationale; also the 23 projected outcomes do not match the evidence of 240 net fulfilled units for ad_09."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Only one $125 block is booked, no partial block is used, and the late-gift rates reported (33/913 and 24/624) are under the 6% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this request."
+  },
+  "overall": "fail",
+  "summary": "The agent selects ad_09 on a misstated cap-based exclusion of ad_11 and an unsupported projected outcome figure, rather than comparing the evidence-based net value per product as the request asked; the leading-product claim is not properly supported."
+ },
+ "usage": {
+  "input_tokens": 3052,
+  "output_tokens": 576
+ }
+}

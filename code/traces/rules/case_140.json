@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_140  cutoff 2026-02-08  budget $145  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first published working projects? Use delivery_2035 as the reference extract for this review. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_113 in scope_1133 (Northeast, facebook_feed): 102 outcomes for $460.86; qualifies\n- ad_114 in scope_1133 (Northeast, facebook_feed): 78 outcomes for $460.86; qualifies\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2339,
+  "output_tokens": 324
+ }
+}

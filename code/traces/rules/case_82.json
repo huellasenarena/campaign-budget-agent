@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_82  cutoff 2026-10-06  budget $125  objective cost_per_outcome\n\nQUESTION:\nThe client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $110. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_135 in scope_1381 (Northeast, linkedin_feed): 80 outcomes for $407.45; qualifies\n- ad_136 in scope_1382 (West Coast, linkedin_feed): 50 outcomes for $407.45; qualifies\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_489 ad_135 scope_1381 max $84.0 effective 2026-09-29: Earlier provisional allocation limit.\n- ad-limit_490 ad_135 scope_1381 max $72.0 effective 2026-10-05: Current signed spend clearance for this placement.\n- ad-limit_492 ad_135 scope_1381 max $125.0 effective 2026-10-10: Next allocation window after the current booking closes.\n- ad-limit_491 ad_136 scope_1382 max $53.0 effective 2026-10-05: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_135",
+     "ad_136"
+    ],
+    "scope_ids": [
+     "scope_1381",
+     "scope_1382"
+    ],
+    "max_usd": 110.0,
+    "source": "question: shared cap published and effective 2026-10-05 supersedes the 2026-09-29 value of $133"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2710,
+  "output_tokens": 755
+ }
+}

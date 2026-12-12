@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_31  cutoff 2026-11-26  budget $151  objective cost_per_outcome\n\nQUESTION:\nThe GitHub Copilot install chart is being used to justify the next rollout. Rebuild the comparison around first verified workflow completions for the two funded cohorts. Give their cost per verified workflow and show which current booking could still expand if a small amount of new money became available. Count the first assigned workflow after an attributed new install if its output matches the expected result.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_141 in scope_61 (West Coast, facebook_feed): 20 outcomes for $74; already excluded: secondary 20.0% fails <= 6%\n- ad_139 in scope_61 (West Coast, facebook_feed): 16 outcomes for $60; qualifies\n- ad_140 in scope_61 (West Coast, facebook_feed): 13 outcomes for $69; already excluded: secondary pending or missing\n- ad_142 in scope_61 (West Coast, facebook_feed): 9 outcomes for $56; already excluded: secondary 10.0% fails <= 6%\n- ad_141 in scope_82 (Northeast, facebook_feed): 19 outcomes for $79; already excluded: secondary 17.4% fails <= 6%\n- ad_139 in scope_82 (Northeast, facebook_feed): 17 outcomes for $52; qualifies\n- ad_142 in scope_82 (Northeast, facebook_feed): 12 outcomes for $52; already excluded: secondary pending or missing\n- ad_140 in scope_82 (Northeast, facebook_feed): 10 outcomes for $74; already excluded: secondary 9.1% fails <= 6%\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n- ad_141: copy \"Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n- ad_142: copy \"Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2856,
+  "output_tokens": 375
+ }
+}

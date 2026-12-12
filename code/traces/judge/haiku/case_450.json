@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_450 (cutoff 2026-05-08, decision deadline 2026-05-12)\nBudget $160; objective cost_per_outcome; success event retained_order_with_featured_creme_bar; limit featured_bar_substitution_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nBrief:\n# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_934: Midwest, facebook_feed, Chocolate shoppers who used the Creme Bars store finder; ads that ran there: ad_127 (delivery_1743, $1396.8), ad_128 (delivery_1744, $989.4)\nScope scope_932: Northeast, facebook_feed, Chocolate shoppers who used the Creme Bars store finder, cap $0\n  delivery_1739 ad_127 on 2026-04-23: $523.8, 44667 impressions, 1922 clicks\n    outcome-report_3655 featured_bar_order_placed: 536 (reported 2026-04-25)\n    outcome-report_3656 retained_order_with_featured_creme_bar: 85 (reported 2026-04-28)\n    secondary-report_1808 featured_bar_substitution_rate: 44/536 (reported 2026-04-27)\n  delivery_1740 ad_128 on 2026-04-23: $523.8, 46768 impressions, 1493 clicks\n    outcome-report_3657 featured_bar_order_placed: 420 (reported 2026-04-25)\n    outcome-report_3658 retained_order_with_featured_creme_bar: 45 (reported 2026-04-28)\n    secondary-report_1809 featured_bar_substitution_rate: 30/420 (reported 2026-04-28)\nScope scope_933: Northeast, facebook_feed, Chocolate shoppers who used the Creme Bars store finder, cap $160\n  delivery_1741 ad_127 on 2026-04-23: $523.8, 45479 impressions, 1222 clicks\n    outcome-report_3659 featured_bar_order_placed: 360 (reported 2026-04-25)\n    outcome-report_3660 retained_order_with_featured_creme_bar: 40 (reported 2026-04-28)\n    secondary-report_1810 featured_bar_substitution_rate: 25/360 (reported 2026-04-28)\n  delivery_1742 ad_128 on 2026-04-23: $523.8, 41084 impressions, 1640 clicks\n    outcome-report_3661 featured_bar_order_placed: 420 (reported 2026-04-25)\n    outcome-report_3662 retained_order_with_featured_creme_bar: 105 (reported 2026-04-28)\n    secondary-report_1811 featured_bar_substitution_rate: 35/420 (reported 2026-04-29)\nAd ad_127: \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\nAd ad_128: \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_128\", \"scope\": {\"scope_id\": \"scope_933\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is the lowest cost per retained order containing a featured Creme Bar, within the $160 budget and a featured-bar substitution rate of 10% or less. The breakdown that matters most is the delivery scope: the Northeast scope_933 segment is where the funding went, and it is the only segment that met the eligibility and secondary-limit requirements. The full $160 is committed today, with nothing left unspent. The Midwest ads, ad_127 and ad_128, received no money because they were EXCLUDED for scope not eligible, and they also had no confirmed outcomes and no secondary figure. ad_127 in Northeast scope_932 was NOT FUNDED because the budget was used up by ads with a better primary metric, as was ad_128 in scope_932 and ad_127 in scope_933. ad_128 in scope_933 was funded at $4.99 per outcome with an 8.33% substitution rate, which is within the limit. No pending result was provided, so nothing is waiting on a result that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the lowest cost per retained featured-Creme-Bar order (ad_128 in scope_933 at $4.99) and explains the delivery-scope breakdown the client asked about."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a budget allocation and an explanation of the breakdown, with no extra items such as a test, timestamp, or creative brief."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_127 and ad_128 in scope_932 went unfunded because the budget ran out, but the evidence shows scope_932 has a $0 cap, so it was excluded by its cap, not by budget competition."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $160 is allocated to a single ad/scope block within the budget, the substitution rate of 8.33% is under the 10% limit, and the $0-cap scope receives no spend."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question, so test design does not apply."
+  },
+  "overall": "fail",
+  "summary": "The allocation is correct and within budget and the substitution limit, but the rationale misstates why scope_932 was unfunded: it had a $0 cap, not a budget shortfall. That misattribution could mislead the client into thinking more budget would unlock those ads, so claims_supported fails."
+ },
+ "usage": {
+  "input_tokens": 3403,
+  "output_tokens": 1606
+ }
+}

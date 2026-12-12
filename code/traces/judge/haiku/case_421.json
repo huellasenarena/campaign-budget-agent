@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_421 (cutoff 2026-02-18, decision deadline 2026-02-21)\nBudget $140; objective cost_per_outcome; success event unique_confirmed_intended_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\nBrief:\n# Postman · Get more platform engineering guide downloads\n\n- **Campaign ID** `campaign_05`\n\n## What the campaign is about\n\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_546: United States, instagram_feed, Platform leads building a shortlist for their API catalog, cap $140\n  delivery_1144 ad_24 on 2026-02-07: $107.67, 9596 impressions, 181 clicks\n    outcome-report_2384 guide_form_submitted: 120 (reported 2026-02-08)\n    outcome-report_2387 unique_confirmed_intended_guide_download: pending, settles 2026-02-17 (reported 2026-02-15)\n    outcome-report_2388 unique_confirmed_intended_guide_download: 20 (reported 2026-02-17)\n    secondary-report_1213 failed_guide_delivery_rate: 7/120 (reported 2026-02-10)\n  delivery_1145 ad_25 on 2026-02-07: $107.67, 9183 impressions, 310 clicks\n    outcome-report_2385 guide_form_submitted: 103 (reported 2026-02-10)\n    outcome-report_2386 unique_confirmed_intended_guide_download: 11 (reported 2026-02-10)\n    secondary-report_1214 failed_guide_delivery_rate: 6/103 (reported 2026-02-11)\n  ad-limit_110 ad_25: max $70.0, capacity None, effective 2026-02-17: Current approved ceiling for this delivery line.\nAd ad_24: \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\nAd ad_25: \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_24\", \"scope\": {\"scope_id\": \"scope_546\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, the full $140 can be committed today to ad_24 in the United States on instagram_feed, which is the only funded line and uses the whole $140 scope cap. Its cost per unique confirmed guide download is $5.38 from 20 confirmed outcomes, and its failed guide delivery rate is 5.83% (7 of 120), within the 8% limit. The client's requirement of at least 9 confirmed outcomes before funding an unproven option is met by ad_24, which has 20. Nothing in the plan is left unspent: all $140 goes to ad_24. ad_25 in the United States received no money because the budget was used up by ads with a better primary metric, and it also has an active $70 ad ceiling (ad-limit_110). Its $9.79 cost per outcome and 11 confirmed outcomes are not enough to displace ad_24, and the pending delivery result is not part of today's booking, so it cannot change today's commitment.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer directly addresses whether the last $140 can be committed today and gives a funding plan with the 9-outcome threshold applied."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a commit decision and plan, and both the allocation and the rationale for it are provided."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the pending delivery result cannot change today's commitment, but outcome-report_2387 is a pending result for ad_24 itself, which is the ad receiving the full $140, so it could alter its 20-outcome count and cost per download."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $140 allocation stays within the scope_546 cap, nothing goes to ad_25 under its $70 ceiling, and the plan is within the decision deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation and arithmetic are sound, but the rationale wrongly dismisses ad_24's own pending confirmation as irrelevant to today's commitment, which could mislead the client about how settled the recommended option is."
+ },
+ "usage": {
+  "input_tokens": 3064,
+  "output_tokens": 1834
+ }
+}

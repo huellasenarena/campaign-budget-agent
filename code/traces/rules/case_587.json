@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_587  cutoff 2026-04-11  budget $135  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_2335 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_1351 (US Eastern, workspace_prompt): 90 outcomes for $338.94; qualifies\n- ad_61 in scope_1351 (US Eastern, workspace_prompt): 66 outcomes for $338.94; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2297,
+  "output_tokens": 425
+ }
+}

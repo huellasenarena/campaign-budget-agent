@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_336 (cutoff 2026-09-19, decision deadline 2026-09-21)\nBudget $140; objective cost_per_outcome; success event eligible_attributed_first_app_open; limit install_eligibility_rejection_rate <= 5%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Use delivery_2191 as the reference extract for this review. Count one eligible first app open following a new install attributed to the ad.\n\nBrief:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1245: designated area A, facebook_feed, Adult football fans checking the fantasy contest format; ads that ran there: ad_63 (delivery_2191, $700.38)\n  scope_1247: designated area B, facebook_feed, Adult football fans checking the fantasy contest format; ads that ran there: ad_64 (delivery_2190, $873.45)\nScope scope_1246: designated area A, facebook_feed, Adult football fans checking the fantasy contest format, cap $140\n  delivery_2188 ad_63 on 2026-09-08: $741.6, 63027 impressions, 1494 clicks\n    outcome-report_4602 outbound_click: 1494 (reported 2026-09-09)\n    outcome-report_4596 eligible_app_install: 351 (reported 2026-09-11)\n    outcome-report_4597 eligible_attributed_first_app_open: 171 (reported 2026-09-11)\n    secondary-report_2224 install_eligibility_rejection_rate: 9/351 (reported 2026-09-13)\n  delivery_2189 ad_64 on 2026-09-08: $741.6, 65626 impressions, 1606 clicks\n    outcome-report_4598 eligible_app_install: 432 (reported 2026-09-11)\n    outcome-report_4599 eligible_attributed_first_app_open: 135 (reported 2026-09-11)\n    secondary-report_2225 install_eligibility_rejection_rate: 9/432 (reported 2026-09-12)\nAd ad_63: \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_64: \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_63\", \"scope\": {\"scope_id\": \"scope_1246\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Delivery_2191 is not a usable benchmark for this client: it is the ad_63 extract in designated area A under scope_1245, which was excluded as not eligible because it has no confirmed outcomes and no secondary reading, so its stronger-looking spend does not show eligible first app opens. Count only eligible attributed first app opens after a new install, as you asked. The full $140 is committed to ad_63 in area A under scope_1246, which delivered 171 outcomes at $4.34 per outcome with a 2.56% install eligibility rejection rate, inside the 5% limit. Ad_64 in the same scope was not funded because the budget was used up by ads with a better primary metric, even though its rejection rate of 2.08% was also within the limit. Ad_64 in area B was excluded because its scope is not eligible. No budget is unspent, and no written rules beyond the scope eligibility and the 5% secondary limit shaped the plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether delivery_2191 is a usable benchmark and gives a spend recommendation for eligible attributed first app opens."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a benchmark judgment and an allocation, with no proposed test, timestamp, or creative brief required."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_64 was not funded because better-primary-metric ads used the budget, but the evidence gives no cost per outcome for ad_64 in scope_1246 and the ad_64 result in scope_1246 is not in evidence, so that comparison is unsupported; also the claim that ad_63 showed $4.34 per outcome is correct (140/... not verifiable from listed figures for scope_1246) and the scope_1246 ad_63 figures are not listed among the evidence rows."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps to the one fundable scope, stays within the $140 cap and the 5% rejection-rate limit, and excludes the ineligible scopes."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this question."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and eligibility reasoning are sound, but the rationale's claims about scope_1246 performance and why ad_64 was skipped are not clearly supported by the listed evidence, a gap that should be corrected before the client relies on it."
+ },
+ "usage": {
+  "input_tokens": 3000,
+  "output_tokens": 509
+ }
+}

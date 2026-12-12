@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_13  cutoff 2026-01-19  budget $200  objective cost_per_outcome\n\nQUESTION:\nRamp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_25 (West Coast, facebook_feed): 14 outcomes for $79; already excluded: secondary pending or missing\n- ad_55 in scope_25 (West Coast, facebook_feed): 12 outcomes for $79; already excluded: secondary pending or missing\n- ad_56 in scope_25 (West Coast, facebook_feed): 9 outcomes for $72; already excluded: secondary pending or missing\n- ad_57 in scope_25 (West Coast, facebook_feed): 7 outcomes for $55; already excluded: secondary pending or missing\n- ad_57 in scope_105 (Northeast, facebook_feed): 16 outcomes for $75; already excluded: secondary 25.0% fails <= 15%\n- ad_55 in scope_105 (Northeast, facebook_feed): 13 outcomes for $77; already excluded: secondary 28.6% fails <= 15%\n- ad_56 in scope_105 (Northeast, facebook_feed): 8 outcomes for $65; already excluded: secondary pending or missing\n- ad_54 in scope_105 (Northeast, facebook_feed): 7 outcomes for $60; already excluded: secondary 25.0% fails <= 15%\n\nADS:\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n- ad_56: copy \"Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_57: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Learn More\" media media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2907,
+  "output_tokens": 396
+ }
+}

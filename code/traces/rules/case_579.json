@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_579  cutoff 2026-02-20  budget $140  objective cost_per_outcome\n\nQUESTION:\nPostman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test. Credit the first successful delivery of the exact guide advertised to each eligible person. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_211 in scope_1342 (United States, linkedin_feed): 68 outcomes for $558.46; qualifies\n- ad_210 in scope_1342 (United States, linkedin_feed): 92 outcomes for $558.46; qualifies\n\nADS:\n- ad_210: copy \"Download the assigned Postman guide to managing API sprawl.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n- ad_211: copy \"Download the assigned Postman guide to managing API sprawl.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_26: copy \"Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_883 ad_210 scope_1342 max $140.0 effective 2026-02-17: Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.\n- ad-limit_886 ad_210 scope_1342 max $140.0 effective 2026-02-19: Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n- ad-limit_881 ad_211 scope_1342 max $140.0 effective 2026-02-17: Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.\n- ad-limit_885 ad_211 scope_1342 max $140.0 effective 2026-02-19: Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_211",
+    "scope_id": "scope_1342",
+    "reason": "Signed handoff clears only the financial-services PDF and matching cover, but ad_211's media file is the general edition (api-platform-guide-908447204974668.jpg), so it cannot be funded as served.",
+    "source": "ad-limit_885"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3028,
+  "output_tokens": 967
+ }
+}

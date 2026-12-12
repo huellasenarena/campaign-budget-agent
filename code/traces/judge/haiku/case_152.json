@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_152 (cutoff 2026-05-17, decision deadline 2026-05-19)\nBudget $150; objective cost_per_outcome; success event retained_eligible_stack_case_order; limit eligible_case_return_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nBrief:\n# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1138: Mumbai, facebook_feed, Compatible iPhone owners checking delivery by PIN code; ads that ran there: ad_33 (delivery_2043, $310.3)\n  scope_1140: Delhi NCR, facebook_feed, Compatible iPhone owners checking delivery by PIN code; ads that ran there: ad_34 (delivery_2042, $386.95)\nScope scope_1139: Mumbai, facebook_feed, Compatible iPhone owners checking delivery by PIN code, cap $150\n  delivery_2040 ad_33 on 2026-05-06: $328.55, 67845 impressions, 1160 clicks\n    outcome-report_4292 outbound_click: 1160 (reported 2026-05-07)\n    outcome-report_4286 case_order_placed: 165 (reported 2026-05-08)\n    outcome-report_4287 retained_eligible_stack_case_order: 100 (reported 2026-05-13)\n    secondary-report_2098 eligible_case_return_rate: 10/165 (reported 2026-05-14)\n  delivery_2041 ad_34 on 2026-05-06: $328.55, 66086 impressions, 1670 clicks\n    outcome-report_4288 case_order_placed: 220 (reported 2026-05-07)\n    outcome-report_4289 retained_eligible_stack_case_order: 80 (reported 2026-05-13)\n    secondary-report_2099 eligible_case_return_rate: 15/220 (reported 2026-05-15)\nAd ad_33: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\nAd ad_34: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_33\", \"scope\": {\"scope_id\": \"scope_1139\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the past campaign report is a usable benchmark, where to spend for retained eligible case orders, and to use delivery_2043 as the reference extract. delivery_2043 belongs to scope_1138, which the plan excluded because that scope is not eligible, so its spend ($310.30) and lack of confirmed outcomes cannot serve as a benchmark for this review. The full $150 went to ad_33 in Mumbai (scope_1139), which has 100 outcomes at $3.29 per outcome and a 6.06% eligible return rate, within the 10% limit. ad_34 in Mumbai was not funded because the budget was used up by ads with a better primary metric, and its return rate was 6.82%. ad_34 in Delhi NCR was excluded because its scope is not eligible. Nothing is unspent, since the plan allocated the full $150. The request was to count retained eligible orders, and the outcome reports already reflect that count.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the past report is a usable benchmark (no, because delivery_2043 is from an ineligible scope) and where to spend for retained eligible orders (ad_33 in scope_1139)."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer covers the requested benchmark judgment on delivery_2043, the spend allocation, and the retained-order count per ad from the outcome reports."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated $3.29 versus $4.11 cost per outcome, the 6.06% and 6.82% return rates, and the ineligibility of scope_1138 all agree with the cited evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $150 goes to one scope with a cap of $150 and no partial blocks, and both funded-candidate return rates are under the 10% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so this criterion does not apply."
+  },
+  "overall": "pass",
+  "summary": "The plan correctly rejects delivery_2043 as a benchmark because it belongs to an ineligible scope, funds ad_33 in the eligible Mumbai scope within the cap and return-rate limit, and its figures match the evidence. The only imprecision is the plural wording 'ads' when describing why ad_34 went unfunded, which does not mislead."
+ },
+ "usage": {
+  "input_tokens": 3333,
+  "output_tokens": 1549
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_612  cutoff 2026-03-13  budget $145  objective cost_per_outcome\n\nQUESTION:\nAT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_196 in scope_1371 (Dallas–Fort Worth, instagram_feed): 19 outcomes for $599.76; qualifies\n- ad_197 in scope_1371 (Dallas–Fort Worth, instagram_feed): 26 outcomes for $599.76; qualifies\n\nADS:\n- ad_151: copy \"Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_196: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n- ad_197: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Shop Now\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_797 ad_196 scope_1371 max $145.0 effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.\n- ad-limit_801 ad_196 scope_1371 max $145.0 effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_799 ad_197 scope_1371 max $145.0 effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.\n- ad-limit_802 ad_197 scope_1371 max $145.0 effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_196",
+    "scope_id": "scope_1371",
+    "reason": "Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.",
+    "source": "ad-limit_801"
+   },
+   {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1371",
+    "reason": "Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.",
+    "source": "ad-limit_802"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3095,
+  "output_tokens": 1275
+ }
+}

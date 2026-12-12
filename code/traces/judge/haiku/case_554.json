@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_554 (cutoff 2026-02-06, decision deadline 2026-02-09)\nBudget $145; objective cost_per_outcome; success event verified_first_published_working_project; limit post_publish_verification_failure_rate <= 10%\nQuestion: The client asks why starter projects created and the final result disagree. Where should the next $145 go? Count one first published project per builder after its URL and prescribed workflow are verified.\n\nBrief:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_618: Singapore, instagram_feed, New Lovable users with a draft they have yet to publish; ads that ran there: ad_113 (delivery_1256, $689.76)\nScope scope_617: Northeast, instagram_feed, New Lovable users with a draft they have yet to publish, cap none\n  delivery_1254 ad_113 on 2025-05-31: $689.76, 52715 impressions, 1371 clicks\n    outcome-report_2629 starter_project_created: 864 (reported 2025-06-02)\n    outcome-report_2630 verified_first_published_working_project: 216 (reported 2025-06-04)\n    outcome-report_2633 verified_first_published_working_project: 96 (reported 2025-06-10)\n    secondary-report_1323 post_publish_verification_failure_rate: 63/864 (reported 2025-06-04)\n  delivery_1255 ad_114 on 2025-05-31: $689.76, 71553 impressions, 2128 clicks\n    outcome-report_2631 starter_project_created: 1200 (reported 2025-06-02)\n    outcome-report_2632 verified_first_published_working_project: 144 (reported 2025-06-04)\n    secondary-report_1324 post_publish_verification_failure_rate: 84/1200 (reported 2025-06-03)\nAd ad_113: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\nAd ad_114: \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_114\", \"scope\": {\"scope_id\": \"scope_617\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked why starter projects created and final results disagree, and where the next $145 should go. The plan funds ad_114 in the Northeast with the full $145, because it has the lower cost per verified first published project at $4.79 (144 outcomes) and a secondary failure rate of 7.00%, which is within the 10% limit. Counting only projects whose URL and prescribed workflow were verified is why the number of starter projects created does not match the final result. ad_113 in the Northeast was not funded because the budget was used up by ads with a better primary metric; its cost was $7.18 per outcome and its secondary rate was 7.29%. ad_113 in Singapore was excluded because its scope is not eligible, and it has no confirmed outcomes and no secondary figure. Nothing is left unspent: the full $145 is allocated to ad_114, and the plan's $0 unallocated amount reflects that. No test is proposed, so the spend is committed to the funded ad.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale explains why starter projects created and verified results diverge and states where the $145 goes, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for an explanation of the mismatch and an allocation, and both are present, with cost and failure-rate figures supporting the choice."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_113 went unfunded because the budget was used up by ads with a better primary metric is unsupported, since the plan allocates the full $145 to ad_114 and funds no other ad; ad_113's cost is also given as $7.18 when 689.76/96 is about $7.19."
+  },
+  "constraints_respected": {
+   "verdict": "na",
+   "note": "The request and ad notes contain no written booking or placement rules beyond the budget, which the plan spends in full."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_114 is supported by the cost-per-outcome and failure-rate figures, but the rationale gives a false reason for not funding ad_113 that could mislead the client about the decision."
+ },
+ "usage": {
+  "input_tokens": 2889,
+  "output_tokens": 1281
+ }
+}

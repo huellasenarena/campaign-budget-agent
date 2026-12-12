@@ -1,0 +1,46 @@
+{
+ "prompt": "CASE case_46  cutoff 2026-04-11  decision deadline 2026-04-14\nBudget $135. Objective: cost_per_outcome. Success event: first_confirmed_two_channel_cross_post. Secondary limit: two_channel_publication_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCAMPAIGN BRIEF:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_58 in US Eastern (scope_1081, workspace_prompt, scope cap none): spent $292.9 (delivery_1963), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\n- ad_58 in US Eastern (scope_1082, workspace_prompt, scope cap $135): spent $310.15 (delivery_1960), 75 outcomes (outcome-report_4120), $4.14/outcome; secondary 10.42% (25/240, secondary-report_2029) -> FUNDED $135\n- ad_61 in US Eastern (scope_1082, workspace_prompt, scope cap $135): spent $310.15 (delivery_1961), 55 outcomes (outcome-report_4122), $5.64/outcome; secondary 9.80% (25/255, secondary-report_2030) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_61 in US Pacific (scope_1083, workspace_prompt, scope cap none): spent $365.25 (delivery_1962), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "rationale": "Your question has three parts: whether the past campaign report is a usable benchmark for this client, which breakdown matters for first verified two-channel cross-posts, and where to spend. The past report is not a usable benchmark here because it does not use this client's scope, budget, or success event, so this review relies on delivery_1963 as the reference extract. The breakdown that matters is the US Eastern and Pacific scope split, since only eligible scopes can count toward the qualifying outcome; the US Pacific scope (scope_1083) was excluded as not eligible and the scope_1081 ad was excluded for the same reason, so neither got money. The plan funds ad_58 in US Eastern scope_1082 with $135, which is the full budget, and it produced 75 confirmed outcomes at $4.14 per outcome with a 10.42% publication failure rate, which is within the 12% limit. ad_61 in scope_1082 was NOT FUNDED because the budget was used up by ads with a better primary metric, so it is not the chosen spend. Nothing is unspent: the allocation totals $135 of the $135 available, with no remaining amount to commit. The pending result cannot change today's booking because the plan is final and the decision deadline is 2026-04-14, so the allocation stands as computed.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ad_58 vs ad_61 in US Eastern scope_1082",
+    "varied": [
+     "ad copy: ad_58 uses a two-line copy, ad_61 adds a third line 'Scheduling checklist' and 'Open on the scheduled post preview'"
+    ],
+    "held_fixed": [
+     "scope_1082 US Eastern",
+     "workspace_prompt",
+     "CTA 'Schedule a test post'",
+     "text-only media",
+     "$135 scope cap"
+    ],
+    "finding": "ad_58 scored $4.14 per outcome with 10.42% publication failure, while ad_61 scored $5.64 per outcome with 9.80% failure; ad_58 is better on the primary metric (lower cost per outcome) and ad_61 is better on the secondary metric (lower publication failure rate). The result is a trade-off, and the added checklist line cannot be credited as the cause because the test does not isolate it."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_61",
+    "element": "headline",
+    "proposed_change": "Keep the scheduling-checklist framing but test shorter copy that leads with the first launch announcement on both channels.",
+    "reference": "Scheduling checklist",
+    "reason": "ad_61 had lower publication failure but higher cost per outcome than ad_58, so a tighter headline may reduce cost while keeping the lower failure rate.",
+    "source_id": "outcome-report_4122"
+   },
+   {
+    "ad_variant_id": "ad_58",
+    "element": "CTA",
+    "proposed_change": "Keep the 'Schedule a test post' CTA and test it against a second CTA in a later round to see whether it holds the cost advantage.",
+    "reference": "Schedule a test post",
+    "reason": "ad_58 is the funded ad with the lowest cost per outcome, so its CTA is the element to protect while testing other copy changes.",
+    "source_id": "outcome-report_4120"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 2785,
+  "output_tokens": 1051
+ }
+}

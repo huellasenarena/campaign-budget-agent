@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_112  cutoff 2026-11-20  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_85 in scope_204 (Hyderabad, google_display): 112 outcomes for $863.12; qualifies\n- ad_172 in scope_204 (Hyderabad, google_display): 224 outcomes for $863.12; qualifies\n\nADS:\n- ad_172: copy \"Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Learn More\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2442,
+  "output_tokens": 200
+ }
+}

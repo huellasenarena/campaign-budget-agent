@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_576  cutoff 2026-04-08  budget $135  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_1031 (US Eastern, composer_setup_prompt): 95 outcomes for $465.85; qualifies\n- ad_61 in scope_1032 (US Pacific, composer_setup_prompt): 65 outcomes for $465.85; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_452 ad_58 scope_1031 max $135.0 effective 2026-04-02: Provisional allocation before review of workspaces that can connect both assigned test channels.\n- ad-limit_453 ad_58 scope_1031 max $0.0 effective 2026-04-07: Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.\n- ad-limit_454 ad_58 scope_1031 max $135.0 effective 2026-04-12: Next release for workspaces that can connect both assigned test channels.\n- ad-limit_455 ad_61 scope_1032 max $67.0 effective 2026-04-07: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1031",
+    "reason": "Ad limit ad-limit_453 (effective 2026-04-07, before the cutoff) sets availability to $0 for this ad and scope, and the availability cannot be transferred.",
+    "source": "ad-limit_453"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2532,
+  "output_tokens": 609
+ }
+}

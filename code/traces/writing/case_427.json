@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_427  cutoff 2026-10-09  decision deadline 2026-10-12\nBudget $125. Objective: cost_per_outcome. Success event: first_submitted_review_of_passing_agent_change. Secondary limit: first_exercise_test_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in first submitted reviews of passing agent changes. What can we claim and where could we repeat it? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCAMPAIGN BRIEF:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_135 in Northeast (scope_244, linkedin_feed, scope cap $125): spent $212.49 (delivery_701), 36 outcomes (outcome-report_1458), $5.90/outcome; secondary 10.68% (33/309, secondary-report_799) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_185 in Northeast (scope_244, linkedin_feed, scope cap $125): spent $212.49 (delivery_702), 78 outcomes (outcome-report_1460), $2.72/outcome; secondary 10.87% (30/276, secondary-report_800) -> FUNDED $125\n- ad_136 in West Coast (scope_245, linkedin_feed, scope cap none): spent $180.63 (delivery_703), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n- ad_185: copy \"Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_427:\n  arm_01 ad_135 scope_244: spend $212.49, 36 outcomes, primary 5.9, secondary 10.68%. This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-07-30.\n  arm_02 ad_185 scope_244: spend $212.49, 78 outcomes, primary 2.72, secondary 10.87%. This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Open the starter exercise”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor treatment ran on LinkedIn feed in Northeast on 2026-07-30.\n  better on primary (cost_per_outcome): arm_02 ad_185\n  better on secondary (first_exercise_test_failure_rate): arm_01 ad_135",
+ "output": {
+  "rationale": "You asked what can be claimed from the single creative edit, where it could be repeated, what breakdown matters, what blocks the West Coast ad, how much can be committed today, and why the pending result cannot change today's booking. The plan funds ad_185 in Northeast at $125 of the $660 total, because it had the lower cost per verified review ($2.72 against $5.90) and a secondary failure rate of 10.87%, which is within the 12% limit. Only the Northeast breakdown has usable results, so that is the breakdown that matters. The Northeast result is an A/B test where the opening line \"Run the starter tests before submitting your first agent-change review.\" was added to the existing copy and everything else was held fixed, so the improvement can be credited to that line in Northeast only. ad_135 was not funded because the budget was used up by ads with a better primary metric, even though its own spend was $212.49. ad_136 in West Coast was excluded because its scope is not eligible, so no West Coast claim or repeat is supported. Only $125 of the budget is committed today, and the remaining $535 stays unspent because no other ad passed both the scope and secondary limit.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_427",
+    "varied": [
+     "Opening line of ad copy: arm_01 opens with \"Run one prompt across multiple models...\"; arm_02 opens with \"Run the starter tests before submitting your first agent-change review.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (LinkedIn feed, Northeast)",
+     "Delivery dates (2026-07-30)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label \"Open the starter exercise\"",
+     "Total arm spend ($212.49 each)"
+    ],
+    "finding": "arm_02 (ad_185) had the better primary cost per outcome at $2.72 against $5.90 for arm_01 (ad_135), with 78 outcomes against 36. arm_01 had the better secondary first-exercise test failure rate at 10.68% against 10.87% for arm_02. Both arms stayed within the 12% limit. The test isolates the opening line, so that line can be credited, but only for Northeast on that date."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_185",
+    "element": "headline",
+    "proposed_change": "Keep the opening line that tells developers to run the starter tests before submitting, and test it as the lead in other eligible scopes before adding further copy changes.",
+    "reference": "Run the starter tests before submitting your first agent-change review.",
+    "reason": "This line is the isolated element that produced the cost-per-outcome gain in Northeast.",
+    "source_id": "ab-test_427"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3360,
+  "output_tokens": 898
+ }
+}

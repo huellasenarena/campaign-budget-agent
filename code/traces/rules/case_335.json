@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_335  cutoff 2026-05-14  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_33 in scope_852 (Mumbai, facebook_feed): 119 outcomes for $530.74; qualifies\n- ad_34 in scope_853 (Delhi NCR, facebook_feed): 77 outcomes for $530.74; qualifies\n\nADS:\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_282 ad_33 scope_852 max $150.0 effective 2026-05-08: Provisional allocation before review of compatible case models in serviceable pin codes.\n- ad-limit_283 ad_33 scope_852 max $0.0 effective 2026-05-13: Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred.\n- ad-limit_284 ad_33 scope_852 max $150.0 effective 2026-05-17: Next release for compatible case models in serviceable pin codes.\n- ad-limit_285 ad_34 scope_853 max $75.0 effective 2026-05-13: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_852",
+    "reason": "Latest effective ad limit (effective 2026-05-13, before the cutoff) sets max to $0.0; availability is local and cannot be transferred.",
+    "source": "ad-limit_283"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2853,
+  "output_tokens": 664
+ }
+}

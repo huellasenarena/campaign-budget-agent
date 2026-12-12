@@ -1,0 +1,60 @@
+{
+ "prompt": "CASE case_388  cutoff 2026-11-19  decision deadline 2026-11-22\nBudget $120. Objective: cost_per_outcome. Success event: first_paid_delivered_eligible_app_order. Secondary limit: first_order_delivery_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_216 in Hyderabad (scope_1273, facebook_feed, scope cap $120): spent $509.04 (delivery_2226), 93 outcomes (outcome-report_5266), $5.47/outcome; secondary 7.46% (35/469, secondary-report_2254); ad cap $120 (ad-limit_915) -> FUNDED $120\n- ad_217 in Hyderabad (scope_1273, facebook_feed, scope cap $120): spent $509.04 (delivery_2227), 69 outcomes (outcome-report_5267), $7.38/outcome; secondary 7.81% (35/448, secondary-report_2255); ad cap $120 (ad-limit_916) -> EXCLUDED: written rule (ad-limit_916): Signed trafficking handoff allows only English body copy for this placement; ad_217 body copy is Telugu.\n- ad_90 in Pune (scope_1274, facebook_feed, scope cap none): spent $549.57 (delivery_2228), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_217\", \"scope_id\": \"scope_1273\", \"reason\": \"Signed trafficking handoff allows only English body copy for this placement; ad_217 body copy is Telugu.\", \"source\": \"ad-limit_916\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_216: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_217: copy \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_90: copy \"Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_911 ad_216 scope_1273 max $120.0 capacity None effective 2026-11-16: Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.\n- ad-limit_915 ad_216 scope_1273 max $120.0 capacity None effective 2026-11-18: Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n- ad-limit_913 ad_217 scope_1273 max $120.0 capacity None effective 2026-11-16: Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.\n- ad-limit_916 ad_217 scope_1273 max $120.0 capacity None effective 2026-11-18: Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n\nCOMPLETED A/B TESTS:\n- ab-test_388:\n  arm_01 ad_217 scope_1273: spend $509.04, 69 outcomes, primary 7.38, secondary 7.81%. The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_216 scope_1273: spend $509.04, 93 outcomes, primary 5.47, secondary 7.46%. The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_02 ad_216\n  better on secondary (first_order_delivery_failure_rate): arm_02 ad_216",
+ "output": {
+  "rationale": "You asked which breakdown matters, what blocks the Hyderabad Telugu ad, what can be committed today, and why the pending result cannot change today's booking; the answer is that the cost-per-first-app-order and delivery-failure figures are what count, and the Telugu ad is blocked. ad_216 is funded $120 today because it is the only Hyderabad ad that passed both the primary and secondary checks, at $5.47 per outcome and 7.46% delivery failure against the 10% limit. ad_217 received no money because EXCLUDED: written rule (ad-limit_916): Signed trafficking handoff allows only English body copy for this placement; ad_217 body copy is Telugu. ad_90 received no money because EXCLUDED: scope not eligible. The remaining $0 is unallocated because the scope and ad caps were used up, and no further eligible ad was available to fund. The pending result cannot change today's booking because no outcome data after the cutoff can be used and the ad_217 exclusion is a signed written rule.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_388",
+    "varied": [
+     "Caption language: ad_217 Telugu caption versus ad_216 English caption"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "Placement",
+     "Delivery dates",
+     "Qualifying cohort",
+     "Offer",
+     "Destination"
+    ],
+    "finding": "arm_02 (ad_216, English) produced 93 outcomes at $5.47 per outcome and 7.46% delivery failure; arm_01 (ad_217, Telugu) produced 69 outcomes at $7.38 per outcome and 7.81% delivery failure, each on $509.04 spend. Better on primary (cost_per_outcome): arm_02 ad_216; better on secondary (first_order_delivery_failure_rate): arm_02 ad_216. The test changed the caption language only; it does not isolate any specific element beyond that."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_216",
+    "element": "headline",
+    "proposed_change": "Keep the English first-order offer caption as the rollout creative and test a shorter opening line that names the first-order offer before the PIN-code delivery promise.",
+    "reference": "New to Flipkart? Check the first-order offer in the app",
+    "reason": "Keeps the approved English body copy and offer language fixed while testing whether a more direct offer opening improves outcome cost, using the delivered ad only as served.",
+    "source_id": "ad-limit_915"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_216 as served (English caption)",
+     "ad_216 with shorter offer-first opening line"
+    ],
+    "varied": [
+     "Opening line of the English body copy"
+    ],
+    "held_fixed": [
+     "Image media/flipkart/apparel-first-order-2747340085716616.jpg",
+     "CTA Shop Now",
+     "Offer",
+     "Destination",
+     "Placement facebook_feed",
+     "Hyderabad audience",
+     "Delivery window"
+    ],
+    "decision_rule": "Prefer the arm with lower cost per paid, delivered, eligible first app order; keep it only if first_order_delivery_failure_rate stays at or below 10%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4116,
+  "output_tokens": 1039
+ }
+}

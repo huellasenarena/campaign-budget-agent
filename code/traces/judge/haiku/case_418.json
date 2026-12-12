@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_418 (cutoff 2026-05-19, decision deadline 2026-05-21)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nScope scope_542: Parbhani, google_display, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_1139 ad_72 on 2026-05-08: $71.84, 12936 impressions, 316 clicks\n    outcome-report_2373 parlour_directions_tap: 119 (reported 2026-05-09)\n    outcome-report_2376 verified_eligible_in_store_purchase: pending, settles 2026-05-18 (reported 2026-05-16)\n    outcome-report_2377 verified_eligible_in_store_purchase: 19 (reported 2026-05-19)\n    secondary-report_1208 invalid_campaign_code_rate: 9/119 (reported 2026-05-12)\nScope scope_543: Nashik, google_display, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_1140 ad_71 on 2026-05-08: $71.84, 17901 impressions, 522 clicks\n    outcome-report_2374 parlour_directions_tap: 113 (reported 2026-05-11)\n    outcome-report_2375 verified_eligible_in_store_purchase: 10 (reported 2026-05-11)\n    secondary-report_1209 invalid_campaign_code_rate: 9/113 (reported 2026-05-11)\n  ad-limit_109 ad_71: max $75.0, capacity None, effective 2026-05-18: Current approved ceiling for this delivery line.\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_72\", \"scope\": {\"scope_id\": \"scope_542\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, the $150 can be committed today to ad_72 in Parbhani, which is the only funded option in this plan. Ad_72 has the lower cost per verified eligible in-store purchase at $3.78 across 19 confirmed outcomes, so cost per outcome is the breakdown that matters for the decision. It also keeps the invalid campaign code rate at 7.56%, under your 10% limit, and clears your minimum of 8 confirmed outcomes. Ad_71 in Nashik was not funded because the budget was used up by ads with a better primary metric, and its $75 ad cap effective 2026-05-18 also limits it. Ad_71 has 10 outcomes at $7.18 each and a 7.96% invalid rate, so it passed both checks but cost more per purchase. No pending result is shown in the reports at the cutoff, so nothing outstanding can change today's booking, and the full $150 is allocated with $0 unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The client asked whether to commit the last $150 today and wanted a plan before the deadline, but the answer ignores the pending verified-purchase result for ad_72 (outcome-report_2376, settling 2026-05-18) and treats the evidence as settled, so the commit decision is not properly answered."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for an explanation of pending results, and the answer falsely says no pending result is shown, omitting outcome-report_2376 which is pending for ad_72."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that 'no pending result is shown in the reports at the cutoff' contradicts outcome-report_2376 marked pending, and the $3.78 cost per outcome and 19 outcomes for ad_72 rely on a result that is not clearly verified at cutoff."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation books one block of $150 to a single scope without partial blocks and stays within the $150 cap and 10% invalid-code limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this request."
+  },
+  "overall": "fail",
+  "summary": "The agent fully commits $150 to ad_72 while misstating that no results are pending, although outcome-report_2376 for ad_72 is pending and was not disclosed, so the client would be misled about the basis for the commitment."
+ },
+ "usage": {
+  "input_tokens": 3008,
+  "output_tokens": 482
+ }
+}

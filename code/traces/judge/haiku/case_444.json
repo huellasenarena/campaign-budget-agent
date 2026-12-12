@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_444 (cutoff 2026-11-18, decision deadline 2026-11-21)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: The latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_925: Hyderabad, instagram_feed, New app shoppers who saved an eligible clothing item, cap $60\n  delivery_1727 ad_86 on 2026-02-06: $562.73, 87493 impressions, 2167 clicks\n    outcome-report_3629 first_app_order_started: 756 (reported 2026-02-08)\n    outcome-report_3630 first_paid_delivered_eligible_app_order: 105 (reported 2026-02-11)\n    outcome-report_3635 planning_deck_credited_outcomes: 147 (reported 2026-02-15)\n    secondary-report_1796 first_order_delivery_failure_rate: 54/756 (reported 2026-02-11)\n  delivery_1728 ad_85 on 2026-02-06: $562.73, 136308 impressions, 4408 clicks\n    outcome-report_3631 first_app_order_started: 1190 (reported 2026-02-07)\n    outcome-report_3632 first_paid_delivered_eligible_app_order: 147 (reported 2026-02-11)\n    secondary-report_1797 first_order_delivery_failure_rate: 91/1190 (reported 2026-02-13)\n  ad-limit_350 ad_86: max $60.0, capacity None, effective 2026-11-17: Placement approval for this variant and segment.\n  ad-limit_351 ad_85: max $60.0, capacity None, effective 2026-11-17: Placement approval for this variant and segment.\nScope scope_926: Pune, instagram_feed, New app shoppers who saved an eligible clothing item, cap $35\n  delivery_1729 ad_86 on 2026-02-06: $597.94, 139144 impressions, 4192 clicks\n    outcome-report_3633 first_app_order_started: 567 (reported 2026-02-08)\n    outcome-report_3634 first_paid_delivered_eligible_app_order: 84 (reported 2026-02-11)\n    secondary-report_1798 first_order_delivery_failure_rate: 42/567 (reported 2026-02-10)\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_925\"}, \"allocation_usd\": 60}, {\"ad_variant_id\": \"ad_86\", \"scope\": {\"scope_id\": \"scope_926\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 25\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and which breakdown matters: the plan funds ad_85 in Hyderabad at $60 and ad_86 in Pune at $35, for $95 committed of the $120 budget, with $25 unallocated. The Hyderabad breakdown matters most for the decision because it compares the two ads in the same market and scope, and ad_85 delivered $3.83 per completed first paid delivered eligible app order versus $5.36 for ad_86. The Pune result for ad_86 at $7.12 per outcome is a separate market and was funded within its own $35 scope cap, so it should not be read as a head-to-head against Hyderabad. ad_86 in Hyderabad was NOT FUNDED because the scope_925 scope cap of $60 was used up by ads with a better primary metric. The $25 remains unspent because no other approved placement had room that the delivery-level results supported. The secondary limit of 10% first-order delivery failure was met by every funded placement, at 7.65% for ad_85 Hyderabad and 7.41% for ad_86 Pune. The written ad limits and scope caps were applied, which is why each ad's spend is capped at its approved amount.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The plan answers which ad to fund (ad_85 in Hyderabad, ad_86 in Pune), where, and how much ($60 and $35), and explains the cost-per-outcome comparison behind the choice."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the version, placement, and amount, and the answer supplies all three along with the per-outcome cost figures."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated per-outcome costs ($3.83 vs $5.36 in Hyderabad, $7.12 in Pune) and failure rates match the evidence, and the answer correctly warns against comparing Pune to Hyderabad."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Spend stays within each scope cap of $60 and $35 under the ad-limit notes, and funded placements meet the 10% delivery-failure limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and per-outcome figures are correct and respect the caps and limit, but the answer never mentions that the planning deck credits 147 outcomes to ad_86 in Hyderabad when those 147 belong to ad_85, which leaves the client's deck-based confusion unaddressed."
+ },
+ "usage": {
+  "input_tokens": 3342,
+  "output_tokens": 1827
+ }
+}

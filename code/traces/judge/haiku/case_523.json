@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_523 (cutoff 2026-11-17, decision deadline 2026-11-20)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $105. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_1439: Hyderabad, facebook_feed, First-time Flipkart customers checking the offer against their postcode, cap $120\n  delivery_2447 ad_85 on 2026-03-26: $591.4, 169257 impressions, 6849 clicks\n    outcome-report_5129 first_app_order_started: 1757 (reported 2026-03-27)\n    outcome-report_5130 first_paid_delivered_eligible_app_order: 270 (reported 2026-03-31)\n    secondary-report_2458 first_order_delivery_failure_rate: 140/1757 (reported 2026-03-31)\n  ad-limit_601 ad_85: max $82.0, capacity None, effective 2026-11-10: Earlier provisional allocation limit.\n  ad-limit_602 ad_85: max $70.0, capacity None, effective 2026-11-16: Current signed spend clearance for this placement.\n  ad-limit_604 ad_85: max $120.0, capacity None, effective 2026-11-21: Next allocation window after the current booking closes.\nScope scope_1440: Pune, facebook_feed, First-time Flipkart customers checking the offer against their postcode, cap $120\n  delivery_2448 ad_86 on 2026-03-26: $591.4, 117791 impressions, 4771 clicks\n    outcome-report_5131 first_app_order_started: 770 (reported 2026-03-27)\n    outcome-report_5132 first_paid_delivered_eligible_app_order: 210 (reported 2026-03-31)\n    secondary-report_2459 first_order_delivery_failure_rate: 60/770 (reported 2026-04-01)\n  ad-limit_603 ad_86: max $50.0, capacity None, effective 2026-11-16: Current signed spend clearance for this placement.\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_1439\"}, \"allocation_usd\": 70}, {\"ad_variant_id\": \"ad_86\", \"scope\": {\"scope_id\": \"scope_1440\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 15\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked how many dollars can go into next week's budget for first paid delivered eligible app orders: the plan commits $105 in total, which is the shared cap effective 2026-11-16 that supersedes the earlier $128 cap. ad_85 in Hyderabad is funded $70 because its current signed clearance caps it there, and ad_86 in Pune is funded $35 because its current signed clearance is $50 but the shared cap leaves only $35 after ad_85. The remaining $15 of your $120 is unspent because the shared $105 cap, not the budget, is the binding limit, and the $120 scope cap and the later $120 clearance dated 2026-11-21 are not usable on today's cutoff. ad_85 has the lower cost per outcome at $2.19 versus $2.82 for ad_86, and both are within the 10% first-order delivery failure limit at 7.97% and 7.79%. No written exclusions or blocks applied; the shared cap was the only written rule that shaped the plan. The question of whether PIN-code eligibility wording reduces mismatched clicks is awaiting approval, so no test is recommended until it is approved.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers the dollar question by committing $105 under the shared cap effective 2026-11-16 and gives the current allocation."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The client explicitly asked how the second variant would be tested later, and the answer gives no test design, only a note that approval is pending."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($2.19 vs $2.82), delivery failure rates (7.97% and 7.79%), and the $105 shared cap effective 2026-11-16 all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the combined spend within the $105 shared cap, and it correctly excludes the $120 clearance that takes effect 2026-11-21."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "No test with two arms, one varied element, and a decision rule is proposed, even though the client asked for one to be designed for later."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation, figures, and constraint handling are correct and supported by the evidence. The main gap is that the requested later test design for the PIN-code wording question is omitted, deferred only because approval is pending."
+ },
+ "usage": {
+  "input_tokens": 3353,
+  "output_tokens": 1323
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_171 (cutoff 2026-12-18, decision deadline 2026-12-21)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use weekend retailer availability multipack video. Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1152: West Midlands, facebook_feed, Adults planning drinks for a holiday gathering; ads that ran there: ad_70 (delivery_2060, $649.53)\nScope scope_1151: Greater London, facebook_feed, Adults planning drinks for a holiday gathering, cap $145\n  delivery_2058 ad_67 on 2026-12-04: $546.98, 41100 impressions, 1745 clicks\n    outcome-report_4324 retailer_order_started: 420 (reported 2026-12-06)\n    outcome-report_4325 fulfilled_featured_multipack_order: 119 (reported 2026-12-09)\n    secondary-report_2113 stock_related_cancellation_rate: 21/420 (reported 2026-12-07)\n  delivery_2059 ad_68 on 2026-12-04: $546.98, 40784 impressions, 1469 clicks\n    outcome-report_4326 retailer_order_started: 350 (reported 2026-12-06)\n    outcome-report_4327 fulfilled_featured_multipack_order: 119 (reported 2026-12-09)\n    secondary-report_2114 stock_related_cancellation_rate: 21/350 (reported 2026-12-08)\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\nAd ad_70: \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_68\", \"scope\": {\"scope_id\": \"scope_1151\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We recommend funding ad_68 in Greater London with the full $145 scope cap, because it is the only ad that meets the placement rule that the shipped creative must use weekend retailer availability multipack video. Its copy reads \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" with the festive-plans-2 video, so keep that weekend availability message and the multipack video visible. The reports show ad_68 at $4.60 per fulfilled featured multipack order across 119 outcomes and a 6.00% stock-related cancellation rate, which is within the 8% limit. The reports do not include segment timing, so I cannot confirm from the evidence whether retailer availability should appear before the festive montage; the approved copy already leads with the availability message. ad_67 was excluded because its copy has no weekend or retailer availability message, and ad_70 was excluded because its West Midlands scope is not eligible and its copy also lacks that message. The $0 unallocated balance means no budget is left unspent in this plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the fundable ad under the placement rule, says what copy and video to keep visible, and addresses the montage-ordering question by stating the evidence cannot confirm it."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for a proposed test-type item only implicitly, but the explicit request for whether availability should appear before the festive montage gets only a partial answer, and no cost-per-order or shortfall explanation of the pending result is given beyond the figures stated."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_68 is the only ad meeting the weekend availability rule, yet it also says the copy leads with availability before the montage, which the evidence cannot show since no segment timing exists, so the claim that the approved copy leads with availability is unsupported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation uses scope_1151, which is eligible, stays at the $145 cap, and funds the weekend availability multipack video creative required by placement approval."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested and none is proposed, so this criterion does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan funds the eligible Greater London scope with ad_68, which fits the placement rule and cap, but the rationale overstates that the copy leads with availability before the montage and does not fully answer the montage-ordering question as asked."
+ },
+ "usage": {
+  "input_tokens": 3047,
+  "output_tokens": 490
+ }
+}

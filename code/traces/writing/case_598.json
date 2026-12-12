@@ -1,0 +1,36 @@
+{
+ "prompt": "CASE case_598  cutoff 2026-05-13  decision deadline 2026-05-15\nBudget $207. Objective: cost_per_outcome. Success event: retained_eligible_stack_case_order. Secondary limit: eligible_case_return_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nDailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nCAMPAIGN BRIEF:\n# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n\nPLAN AND METRICS (computed by code, final):\n- ad_33 in Mumbai (scope_303, facebook_feed, scope cap $106): spent $100 (delivery_774), 20 outcomes (outcome-report_1547), $5.00/outcome; secondary 6.38% (3/47, secondary-report_843); ad cap $60 (ad-limit_34) -> FUNDED $60 (funded only up to its cap ($60))\n- ad_34 in Mumbai (scope_303, facebook_feed, scope cap $106): spent $100 (delivery_776), 27 outcomes (outcome-report_1551), $3.70/outcome; secondary 12.73% (7/55, secondary-report_845) -> EXCLUDED: secondary 12.7% fails <= 10%\n- ad_34 in Delhi NCR (scope_304, facebook_feed, scope cap $82): spent $100 (delivery_775), 14 outcomes (outcome-report_1549), $7.14/outcome; secondary 6.82% (3/44, secondary-report_844) -> FUNDED $82\nUnallocated: $65\n\nADS:\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_33 ad_33 scope_303 max $98.0 capacity None effective 2026-05-08: Provisional clearance before the placement review.\n- ad-limit_34 ad_33 scope_303 max $60.0 capacity None effective 2026-05-12: Signed placement clearance for the current rollout.",
+ "output": {
+  "rationale": "To test whether leading with compatibility helps, run a Mumbai A/B test of ad_33 with its current copy against a version whose first line asks shoppers to check their phone model before choosing a colour, keeping the image fixed. The mature evidence funds ad_33 in Mumbai at $60, the signed placement cap that replaces the provisional $98 cap, and ad_34 in Delhi NCR at $82, which is its full scope cap. ad_34 in Mumbai got no money because its secondary return rate of 12.7% fails the 10% limit. The remaining $65 is unspent because it is held for the test, which needs $56 in total ($20 per arm plus the $16 setup fee) and fits within that balance. The decision deadline of 2026-05-15 is within 48 hours of the 2026-05-13 cutoff, so the budget and timing support running the test now. Switch to the compatibility-led version only if it has the lower cost per retained eligible Stack Leatherette order while its eligible case return rate stays at or below 10%.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_33 current copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+     "ad_33 compatibility-first copy that asks shoppers to confirm their phone model before choosing a colour"
+    ],
+    "varied": [
+     "opening copy that leads with phone-model compatibility"
+    ],
+    "held_fixed": [
+     "Mumbai scope_303",
+     "facebook_feed placement",
+     "ad_33 media set",
+     "CTA none",
+     "audience",
+     "budget per arm at least $20",
+     "outcome definition retained_eligible_stack_case_order",
+     "cutoff 2026-05-13 and decision deadline 2026-05-15"
+    ],
+    "decision_rule": "Switch to the compatibility-first arm only if it has a lower cost per retained eligible Stack Leatherette order than the current copy and its eligible case return rate is at or below 10%; otherwise keep the current copy.",
+    "estimated_cost_usd": 56.0
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3317,
+  "output_tokens": 2164
+ }
+}

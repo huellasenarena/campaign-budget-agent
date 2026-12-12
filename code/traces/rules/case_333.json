@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_333  cutoff 2026-05-19  budget $150  objective cost_per_outcome\n\nQUESTION:\nThe client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $135. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_72 in scope_1413 (Parbhani, google_display): 130 outcomes for $677.65; qualifies\n- ad_71 in scope_1414 (Nashik, google_display): 100 outcomes for $677.65; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_549 ad_72 scope_1413 max $97.0 effective 2026-05-12: Earlier provisional allocation limit.\n- ad-limit_550 ad_72 scope_1413 max $85.0 effective 2026-05-18: Current signed spend clearance for this placement.\n- ad-limit_552 ad_72 scope_1413 max $150.0 effective 2026-05-22: Next allocation window after the current booking closes.\n- ad-limit_551 ad_71 scope_1414 max $65.0 effective 2026-05-18: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_72",
+     "ad_71"
+    ],
+    "scope_ids": [
+     "scope_1413",
+     "scope_1414"
+    ],
+    "max_usd": 135.0,
+    "source": "question: shared cap published and effective 2026-05-18 is $135 (latest effective on or before cutoff 2026-05-19)"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2694,
+  "output_tokens": 624
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_225  cutoff 2026-05-19  budget $150  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_72 in scope_431 (Parbhani, google_display): None outcomes for $67.94; already excluded: no confirmed outcome by cutoff\n- ad_71 in scope_432 (Nashik, google_display): 10 outcomes for $67.94; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_91 ad_71 scope_432 max $75.0 effective 2026-05-18: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 8,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2440,
+  "output_tokens": 341
+ }
+}

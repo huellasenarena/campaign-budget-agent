@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_235  cutoff 2026-01-13  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for attended qualified demos. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_54 only if the current cohort has a settled count of zero. Count one attended Token Spend Management demo per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_442 (Northeast, facebook_feed): None outcomes for $415.25; already excluded: no confirmed outcome by cutoff\n- ad_55 in scope_442 (Northeast, facebook_feed): 50 outcomes for $493.1; qualifies\n\nADS:\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_94 ad_55 scope_442 max $65.0 effective 2026-01-12: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2469,
+  "output_tokens": 390
+ }
+}

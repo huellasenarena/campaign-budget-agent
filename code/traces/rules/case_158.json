@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_158  cutoff 2026-06-17  budget $155  objective net_value\n\nQUESTION:\nWe can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_1387 (New York, instagram_stories): 220 outcomes for $996.93; qualifies\n- ad_124 in scope_1387 (New York, instagram_stories): 176 outcomes for $996.93; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "highest_net_value",
+   "options": [
+    {
+     "ad_id": "ad_123",
+     "scope_id": "scope_1387",
+     "limit_id": null,
+     "amount_usd": 155
+    },
+    {
+     "ad_id": "ad_124",
+     "scope_id": "scope_1387",
+     "limit_id": null,
+     "amount_usd": 155
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2442,
+  "output_tokens": 740
+ }
+}

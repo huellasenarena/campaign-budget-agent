@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_201 (cutoff 2026-03-25, decision deadline 2026-03-28)\nBudget $160; objective cost_per_outcome; success event retained_eligible_fold8_switcher_order; limit eligible_fold8_return_rate <= 10%\nQuestion: The latest performance deck credits one creative for retained Fold8 switcher orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nBrief:\n# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_760: California, instagram_feed, Fold8 shoppers who opened the Smart Switch guide, cap $80\n  delivery_1476 ad_41 on 2026-03-11: $1242.56, 82882 impressions, 4467 clicks\n    outcome-report_3104 featured_fold8_order_placed: 1190 (reported 2026-03-14)\n    outcome-report_3105 retained_eligible_fold8_switcher_order: 224 (reported 2026-03-19)\n    secondary-report_1545 eligible_fold8_return_rate: 84/1190 (reported 2026-03-20)\n  delivery_1477 ad_42 on 2026-03-11: $1242.56, 102656 impressions, 4525 clicks\n    outcome-report_3106 featured_fold8_order_placed: 1024 (reported 2026-03-12)\n    outcome-report_3107 retained_eligible_fold8_switcher_order: 128 (reported 2026-03-19)\n    outcome-report_3110 planning_deck_credited_outcomes: 224 (reported 2026-03-20)\n    secondary-report_1546 eligible_fold8_return_rate: 64/1024 (reported 2026-03-18)\n  ad-limit_208 ad_41: max $80.0, capacity None, effective 2026-03-24: Placement approval for this variant and segment.\n  ad-limit_209 ad_42: max $80.0, capacity None, effective 2026-03-24: Placement approval for this variant and segment.\nScope scope_761: Texas, instagram_feed, Fold8 shoppers who opened the Smart Switch guide, cap $35\n  delivery_1478 ad_42 on 2026-03-11: $1320.16, 89092 impressions, 3432 clicks\n    outcome-report_3108 featured_fold8_order_placed: 1035 (reported 2026-03-12)\n    outcome-report_3109 retained_eligible_fold8_switcher_order: 80 (reported 2026-03-19)\n    secondary-report_1547 eligible_fold8_return_rate: 75/1035 (reported 2026-03-20)\nAd ad_41: \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\nAd ad_42: \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_41\", \"scope\": {\"scope_id\": \"scope_760\"}, \"allocation_usd\": 80}, {\"ad_variant_id\": \"ad_42\", \"scope\": {\"scope_id\": \"scope_761\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 45\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We recommend funding ad_41, the group-chat video, on Instagram feed in California at $80, since it has the lowest cost per retained Fold8 switcher order at $5.55 and a 7.06% return rate, under the 10% limit. We also recommend ad_42, the Quick Share video, on Instagram feed in Texas at $35; it costs more per retained order at $16.50, but it stays within the return limit at 7.25% and is funded in its own approved market. Ad_42 in California received no money because the California scope cap of $80 was used up by ads with a better cost per retained order, so that placement is not funded. The remaining $45 is unallocated because, as of the cutoff, no other approved placement has room under the scope and ad limits, and the decision must be made by 2026-03-28. The approval limits took effect 2026-03-24 and the figures reflect reports through the 2026-03-25 cutoff, so the plan commits $115 of the $160 budget today.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names which creative to fund (ad_41 in California at $80), where (Instagram feed in California and Texas), and how much ($115 total), which answers the question as asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for a funding decision, the allocation is given, and the request does not ask for a test, creative brief, or timestamp beyond the decision deadline already addressed."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per retained order ($5.55, $9.71 implied, $16.50), return rates (7.06%, 7.25%), and the claim that ad_41 is cheapest all match the delivery and secondary reports, though the rationale never notes that planning_deck_credited_outcomes wrongly gives ad_42 the 224 retained orders that belong to ad_41."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the $80 California and $35 Texas scope caps and the $80 ad limits, and the response uses the available room in each approved market as the account note requires."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation is arithmetically and rule-compliant, but the answer does not flag that the latest performance deck misattributes 224 retained orders to ad_42 when those belong to ad_41, which is the premise of the client's question and could mislead them about the deck; the rationale's wording that 'ads' (plural) used up the California cap is also slightly loose."
+ },
+ "usage": {
+  "input_tokens": 3315,
+  "output_tokens": 2338
+ }
+}

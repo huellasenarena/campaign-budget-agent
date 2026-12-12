@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_597 (cutoff 2026-12-16, decision deadline 2026-12-19)\nBudget $125; objective max_confirmed_outcomes; success event net_fulfilled_featured_apple_unit; limit late_gift_fulfillment_rate <= 6%\nQuestion: Can we commit the last $125 today? The client needs net fulfilled featured Apple units and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nBrief:\n# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\nEVIDENCE AT CUTOFF:\nScope scope_642: Twin Cities, instagram_feed, Target Circle members who saved an Apple item for later, cap $125\n  delivery_1293 ad_09 on 2026-12-05: $87.76, 8019 impressions, 314 clicks\n    outcome-report_2717 featured_units_ordered: 135 (reported 2026-12-06)\n    outcome-report_2720 net_fulfilled_featured_apple_unit: pending, settles 2026-12-20 (reported 2026-12-13)\n    secondary-report_1362 late_gift_fulfillment_rate: 4/135 (reported 2026-12-10)\n  delivery_1294 ad_11 on 2026-12-05: $87.76, 7336 impressions, 304 clicks\n    outcome-report_2718 featured_units_ordered: 113 (reported 2026-12-06)\n    outcome-report_2719 net_fulfilled_featured_apple_unit: 12 (reported 2026-12-10)\n    secondary-report_1363 late_gift_fulfillment_rate: 4/113 (reported 2026-12-12)\n  ad-limit_125 ad_11: max $62.0, capacity None, effective 2026-12-15: Current approved ceiling for this delivery line.\nAd ad_09: \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\nAd ad_11: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_11\", \"scope\": {\"scope_id\": \"scope_642\"}, \"allocation_usd\": 62}]\nunallocated_budget_usd: 63\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether we can commit the full $125 today, so the answer is no: the plan commits $62 to ad_11 in Twin Cities, and the remaining $63 stays unspent. The $62 is the current approved ceiling for that ad line, and the rest cannot be booked there. Ad_11 is the only option that cleared your 10-confirmed-outcome requirement, with 12 outcomes at $7.31 each and a late gift fulfillment rate of 3.54%, which is inside your 6% limit. Ad_09 received no money because it was EXCLUDED for no confirmed outcome by cutoff, even though its late gift fulfillment rate of 2.96% was within the limit. No other ad passed, so ad_11 is the sole funded ad, not merely the only one that passed. The pending result for ad_09 cannot change today's booking because it has no confirmed outcomes by cutoff and the plan is final as computed.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers that the full $125 cannot be committed today and explains the $62 Twin Cities allocation to ad_11."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The response gives the plan, the outcome counts and cost per unit, the late-gift rate check, and an explanation of why the pending ad_09 result does not change the booking."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures match the evidence: $87.76/12 is about $7.31, 4/113 is 3.54%, 4/135 is 2.96%, and the $62 ceiling is effective 2026-12-15, before the cutoff."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $62 allocation respects the ad_11 ceiling and the $125 budget cap, and no other written rule is violated."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "pass",
+  "summary": "The agent's plan answers the client's question, its numbers and claims match the evidence, and it respects the ad ceiling and budget. No test was requested, and the response does not mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3053,
+  "output_tokens": 1213
+ }
+}

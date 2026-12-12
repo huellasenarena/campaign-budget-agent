@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_267  cutoff 2026-08-21  budget $120  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use cost and capacity sizing guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_46 in scope_1194 (Northeast, facebook_feed): 45 outcomes for $174.39; qualifies\n- ad_47 in scope_1194 (Northeast, facebook_feed): 45 outcomes for $174.39; qualifies\n\nADS:\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n- ad_49: copy \"Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1194",
+    "reason": "Placement approval requires the shipped creative to use the cost and capacity sizing guide message; ad_46 copy does not carry that message.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": null,
+    "reason": "Placement approval requires the shipped creative to use the cost and capacity sizing guide message; ad_49 copy does not carry that message.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2495,
+  "output_tokens": 808
+ }
+}

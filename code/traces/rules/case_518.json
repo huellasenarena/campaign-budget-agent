@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_518  cutoff 2026-05-07  budget $160  objective net_value\n\nQUESTION:\nWhich Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_594 (Northeast, youtube_in_feed): 126 outcomes for $630.14; qualifies\n- ad_128 in scope_594 (Northeast, youtube_in_feed): 154 outcomes for $630.14; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_764 ad_127 scope_594 max $160.0 effective 2026-05-06: Signed account finance terms for this full $160 booking. Contribution is $8.15 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n- ad-limit_766 ad_128 scope_594 max $160.0 effective 2026-05-06: Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "highest_net_value",
+   "options": [
+    {
+     "ad_id": "ad_127",
+     "scope_id": "scope_594",
+     "limit_id": "ad-limit_764",
+     "amount_usd": 160.0
+    },
+    {
+     "ad_id": "ad_128",
+     "scope_id": "scope_594",
+     "limit_id": "ad-limit_766",
+     "amount_usd": 160.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2771,
+  "output_tokens": 637
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_429  cutoff 2026-10-23  budget $140  objective cost_per_outcome\n\nQUESTION:\nBefore releasing the US Eastern Stripe budget, confirm whether either ad clears the first-attempt routing requirement. Spend only if both safety checks pass. Among approved ads, prefer lower cost per merchant’s first completed checkout on the assigned test-mode link. The audited rate must be at least 94%. Divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check. Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_107 in scope_548 (US Eastern, facebook_feed): 115 outcomes for $479.85; already excluded: secondary 93.0% fails >= 94%\n- ad_108 in scope_548 (US Eastern, facebook_feed): 85 outcomes for $479.85; already excluded: secondary 92.0% fails >= 94%\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2525,
+  "output_tokens": 436
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_139 (cutoff 2026-03-24, decision deadline 2026-03-27)\nBudget $160; objective cost_per_outcome; success event retained_eligible_fold8_switcher_order; limit eligible_fold8_return_rate <= 10%\nQuestion: Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nBrief:\n# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_386: California, instagram_feed, Fold8 shoppers who opened the Smart Switch guide, cap $160\n  delivery_901 ad_41 on 2026-03-13: $72.82, 4712 impressions, 126 clicks\n    outcome-report_1829 featured_fold8_order_placed: 28 (reported 2026-03-15)\n    outcome-report_1832 retained_eligible_fold8_switcher_order: pending, settles 2026-03-28 (reported 2026-03-21)\n    secondary-report_970 eligible_fold8_return_rate: 2/28 (reported 2026-03-24)\n  delivery_902 ad_42 on 2026-03-13: $72.82, 7598 impressions, 187 clicks\n    outcome-report_1830 featured_fold8_order_placed: 27 (reported 2026-03-15)\n    outcome-report_1831 retained_eligible_fold8_switcher_order: 11 (reported 2026-03-21)\n    secondary-report_971 eligible_fold8_return_rate: 2/27 (reported 2026-03-22)\n  ad-limit_85 ad_42: max $80.0, capacity None, effective 2026-03-23: Current approved ceiling for this delivery line.\nAd ad_41: \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\nAd ad_42: \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_42\", \"scope\": {\"scope_id\": \"scope_386\"}, \"allocation_usd\": 80}]\nunallocated_budget_usd: 80\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $160 can be committed today, which breakdown matters, what blocks the rest, how much can be committed today, and why the pending result cannot change today's booking. The plan commits $80 today to ad_42 in California, the only ad with a confirmed retained Fold8 switcher order by the cutoff, with 11 outcomes at $6.62 per outcome and a secondary return rate of 7.41%, which is within the 10% limit. The breakdown that matters is cost per retained Fold8 switcher order, since that is the success event and the primary metric. ad_41 received no money because it was EXCLUDED: no confirmed outcome by cutoff, even though its secondary return rate of 7.14% (2/28) is within the limit. The remaining $80 is unspent because ad_42 is capped at $80 by its current approved ceiling (ad-limit_85, effective 2026-03-23), and no other ad has passed the 9-outcome minimum. The pending result on ad_41 cannot change today's booking because it has no confirmed outcome yet and the decision deadline is 2026-03-27.",
+ "model": "claude-sonnet-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "It directly answers whether $160 can be committed today: only $80 can, with the rest blocked by the ad_42 cap and ad_41 having no confirmed outcomes."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for a plan to explain the pending result, but the rationale wrongly says the pending result cannot change the booking because it settles 2026-03-28, after the 2026-03-27 deadline, without stating that timing and uses the wrong reasoning."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "It says ad_42 is the only ad with a confirmed outcome and implies 11 outcomes meets the 9 minimum, but the $6.62 per outcome is 72.82/11 and fine; the 'deadline is 2026-03-27' reasoning for why pending can't change is weak, and the claim that ad_41 has 'no confirmed outcome yet' is acceptable, yet it omits that the pending result settles 2026-03-28, after the deadline, which is the real reason."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocation of $80 respects the ad_42 max $80 ceiling effective 2026-03-23, and the 9-outcome rule is applied."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly commits $80 to ad_42 within its cap and explains the shortfall, but the pending-result explanation fails to cite the 2026-03-28 settlement date falling after the 2026-03-27 deadline, which is the actual reason it cannot change the booking."
+ },
+ "usage": {
+  "input_tokens": 3017,
+  "output_tokens": 562
+ }
+}

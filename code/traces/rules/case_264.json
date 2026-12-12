@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_264  cutoff 2026-02-18  budget $140  objective cost_per_outcome\n\nQUESTION:\nThe client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $140. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_24 in scope_1400 (United States, linkedin_feed): 60 outcomes for $336.12; qualifies\n- ad_25 in scope_1401 (Canada, linkedin_feed): 42 outcomes for $336.12; qualifies\n\nADS:\n- ad_24: copy \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_25: copy \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_525 ad_24 scope_1400 max $92.0 effective 2026-02-11: Earlier provisional allocation limit.\n- ad-limit_526 ad_24 scope_1400 max $80.0 effective 2026-02-17: Current signed spend clearance for this placement.\n- ad-limit_528 ad_24 scope_1400 max $140.0 effective 2026-02-22: Next allocation window after the current booking closes.\n- ad-limit_527 ad_25 scope_1401 max $60.0 effective 2026-02-17: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_24",
+     "ad_25"
+    ],
+    "scope_ids": [
+     "scope_1400",
+     "scope_1401"
+    ],
+    "max_usd": 140.0,
+    "source": "question: shared cap published and effective on 2026-02-17 is $140, the latest effective on or before the 2026-02-18 cutoff"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2698,
+  "output_tokens": 507
+ }
+}

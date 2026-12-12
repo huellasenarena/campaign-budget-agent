@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_419  cutoff 2026-01-28  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_01 in scope_906 (New York City, google_display): 63 outcomes for $224.19; qualifies\n- ad_05 in scope_906 (New York City, google_display): 45 outcomes for $224.19; qualifies\n- ad_05 in scope_907 (Chicago, google_display): 36 outcomes for $238.2; qualifies\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_332 ad_01 scope_906 max $60.0 effective 2026-01-27: Placement approval for this variant and segment.\n- ad-limit_333 ad_05 scope_906 max $60.0 effective 2026-01-27: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2509,
+  "output_tokens": 575
+ }
+}

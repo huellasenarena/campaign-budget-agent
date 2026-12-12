@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_318  cutoff 2026-11-07  decision deadline 2026-11-11\nBudget $155. Objective: cost_per_outcome. Success event: first_completed_eligible_trade_in_estimate. Secondary limit: invalid_estimate_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in first completed eligible trade-in estimates. What can we claim and where could we repeat it? Count the first completed trade-in estimate for a supported device and condition.\n\nCAMPAIGN BRIEF:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nPLAN AND METRICS (computed by code, final):\n- ad_37 in California (scope_156, google_display, scope cap $155): spent $574.98 (delivery_567), 66 outcomes (outcome-report_1190), $8.71/outcome; secondary 7.02% (32/456, secondary-report_658) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_154 in California (scope_156, google_display, scope cap $155): spent $574.98 (delivery_568), 150 outcomes (outcome-report_1192), $3.83/outcome; secondary 6.90% (48/696, secondary-report_659) -> FUNDED $155\n- ad_38 in New York (scope_157, google_display, scope cap none): spent $488.7 (delivery_569), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_154: copy \"Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_318:\n  arm_01 ad_37 scope_156: spend $574.98, 66 outcomes, primary 8.71, secondary 7.02%. This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple control ran on Google display in California on 2026-10-23.\n  arm_02 ad_154 scope_156: spend $574.98, 150 outcomes, primary 3.83, secondary 6.9%. This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Check trade-in value”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-23.\n  better on primary (cost_per_outcome): arm_02 ad_154\n  better on secondary (invalid_estimate_rate): arm_02 ad_154",
+ "output": {
+  "rationale": "You asked what can be claimed from the trade-in edit and where it can be repeated, and the answer is that the test supports a claim about California Google display only. The ad_154 version, which opens with an eligibility check line, produced $3.83 per completed estimate against $8.71 for the control, and its invalid-estimate rate of 6.90% stayed under the 8% limit, so it received the full $155 scope cap. The plan does not credit the edit for any New York result: ad_38 was excluded because its scope is not eligible and it has no confirmed outcomes or secondary reading. ad_37 was not funded because the budget was used up by ads with a better primary metric, and it passes the secondary limit at 7.02% but costs more per outcome. The $155 is the full amount for this decision, with nothing unspent, and it sits within the testing allowance. The pending result cannot change today's booking because the decision deadline is 2026-11-11 and the plan is already fixed on the reports through the 2026-11-07 cutoff.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_318",
+    "varied": [
+     "Opening line of ad copy: arm_02 ad_154 opens with 'Check whether your Android model qualifies before starting an estimate.' while arm_01 ad_37 opens with 'Save on a new iPhone 18 Pro by trading in your Android phone.'"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Google display)",
+     "Delivery dates (2026-10-23)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label 'Check trade-in value'",
+     "Total arm spend ($574.98)",
+     "Scope California"
+    ],
+    "finding": "Arm ad_154 reached $3.83 per completed eligible estimate on 150 outcomes, against $8.71 on 66 outcomes for ad_37, and its invalid-estimate rate was 6.90% against 7.02%. Both metrics were lower for arm ad_154, so it is better on both primary and secondary. Because only the opening line changed, the gain can be credited to that opening eligibility-check line in California Google display."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_154",
+    "element": "headline",
+    "proposed_change": "Keep the eligibility-check opening line as the lead line on Android-owner placements and reuse it in other eligible-device creatives before the trade-in values change.",
+    "reference": "Check whether your Android model qualifies before starting an estimate.",
+    "reason": "The one isolated change in ab-test_318 lowered cost per completed estimate from $8.71 to $3.83 while keeping the invalid rate under 8%.",
+    "source_id": "ab-test_318"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3265,
+  "output_tokens": 890
+ }
+}

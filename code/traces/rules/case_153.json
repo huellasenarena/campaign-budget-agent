@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_153  cutoff 2026-01-13  budget $196  objective cost_per_outcome\n\nQUESTION:\nRamp wants more qualified demo attendees from finance teams. Design a comparison that tests whether a concrete cost-ownership example makes the offer clearer. Use the mature evidence to fund the approved rollout placements in Northeast and West Coast up to their applicable caps. Assess a separate test slot in Northeast using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Token Spend Management demo per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_309 (Northeast, facebook_feed): 25 outcomes for $102; qualifies\n- ad_55 in scope_309 (Northeast, facebook_feed): 32 outcomes for $102; already excluded: secondary 23.3% fails <= 20%\n- ad_55 in scope_310 (West Coast, facebook_feed): 20 outcomes for $102; qualifies\n\nADS:\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_42 ad_54 scope_309 max $90.0 effective 2026-01-08: Provisional clearance before the placement review.\n- ad-limit_43 ad_54 scope_309 max $80.0 effective 2026-01-12: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2654,
+  "output_tokens": 508
+ }
+}

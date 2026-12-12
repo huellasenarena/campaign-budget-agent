@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_27  cutoff 2026-06-27  budget $197  objective net_value\n\nQUESTION:\nBose finance wants the Coastal Collection reservations justified after returns. Pick the funded New York and Massachusetts variants and give the observed net contribution for each at the stated unit value. Show the dollar impact if one credited order were reversed in each selected historical cohort. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_124 in scope_07 (Massachusetts, facebook_feed): 18 outcomes for $68; already excluded: secondary 18.2% fails <= 7%\n- ad_123 in scope_07 (Massachusetts, facebook_feed): 14 outcomes for $52; qualifies\n- ad_125 in scope_07 (Massachusetts, facebook_feed): 11 outcomes for $78; already excluded: secondary pending or missing\n- ad_126 in scope_07 (Massachusetts, facebook_feed): 9 outcomes for $74; already excluded: secondary 10.0% fails <= 7%\n- ad_126 in scope_26 (New York, facebook_feed): 19 outcomes for $71; already excluded: secondary 17.4% fails <= 7%\n- ad_124 in scope_26 (New York, facebook_feed): 16 outcomes for $52; qualifies\n- ad_123 in scope_26 (New York, facebook_feed): 12 outcomes for $70; already excluded: secondary pending or missing\n- ad_125 in scope_26 (New York, facebook_feed): 10 outcomes for $75; already excluded: secondary 9.1% fails <= 7%\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n- ad_125: copy \"Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_126: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Shop Now\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2909,
+  "output_tokens": 271
+ }
+}

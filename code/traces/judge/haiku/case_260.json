@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_260 (cutoff 2026-08-19, decision deadline 2026-08-22)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for unique confirmed AI factory guide downloads. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_458: West Coast, facebook_feed, Infrastructure teams pricing their first DGX deployment; ads that ran there: ad_46 (delivery_1012, $80.16)\nScope scope_457: Northeast, facebook_feed, Infrastructure teams pricing their first DGX deployment, cap $120\n  delivery_1010 ad_46 on 2026-08-06: $160.35, 16150 impressions, 821 clicks\n    outcome-report_2079 guide_form_submitted: 290 (reported 2026-08-09)\n    outcome-report_2082 unique_confirmed_ai_factory_guide_download: pending, settles 2026-08-23 (reported 2026-08-16)\n    outcome-report_2086 dashboard_display_count: 0 (reported 2026-08-19)\n    secondary-report_1079 failed_guide_delivery_rate: 16/290 (reported 2026-08-11)\n  delivery_1011 ad_47 on 2026-08-06: $190.41, 15498 impressions, 547 clicks\n    outcome-report_2080 guide_form_submitted: 226 (reported 2026-08-09)\n    outcome-report_2081 unique_confirmed_ai_factory_guide_download: 36 (reported 2026-08-11)\n    secondary-report_1080 failed_guide_delivery_rate: 12/226 (reported 2026-08-11)\n  ad-limit_98 ad_47: max $60.0, capacity None, effective 2026-08-18: Current approved ceiling for this delivery line.\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_47\", \"scope\": {\"scope_id\": \"scope_457\"}, \"allocation_usd\": 60}]\nunallocated_budget_usd: 60\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit $60 today, all to ad_47 in the Northeast, which is the only ad with confirmed downloads at $5.29 per outcome and a 5.31% failed-delivery rate that passes the 8% limit. That $60 is the approved ceiling for ad_47's delivery line, so it is the most the plan can fund there, and the remaining $60 of the $120 cap stays unspent. The Northeast scope is the breakdown that matters here because it is the only scope with usable results. ad_46 in the Northeast was excluded because it has no confirmed download by the cutoff, so its pending spend cannot change today's booking. ad_46 on the West Coast was excluded because that scope is not eligible, and its secondary metric is missing. No follow-up creative test is recommended for ad_46, because the reports do not show a settled count of zero for that cohort.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses what to commit now ($60 to ad_47 in scope_457) and what happens to the test (no follow-up for ad_46), which are the two parts of the client's question."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives a committed amount, a cost-per-outcome figure, the failed-delivery rate, and an explanation of why ad_46's pending result cannot yet support a decision."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $5.29 cost per outcome (190.41/36), the 5.31% failure rate (12/226), the pending ad_46 status, and the $60 ceiling effective 2026-08-18 all match the evidence at the 2026-08-19 cutoff."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $60 booking stays within the $60 ad-limit ceiling, the $120 scope cap, and the failure-rate limit of 8%, and it avoids the ineligible West Coast scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test is proposed, which is correct because ad_46's unique-download count is pending (settles 2026-08-23), not a settled zero, so the account note's condition is not met."
+  },
+  "overall": "pass",
+  "summary": "The agent's plan commits $60 to ad_47 in the Northeast, correctly declines a follow-up test for ad_46 because its settled count is not zero, and its figures and constraints check out against the evidence."
+ },
+ "usage": {
+  "input_tokens": 3081,
+  "output_tokens": 1219
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_80  cutoff 2026-10-24  budget $140  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in first completed assigned test-mode checkouts. What can we claim and where could we repeat it? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_107 in scope_221 (US Eastern, linkedin_feed): 42 outcomes for $369.9; qualifies\n- ad_178 in scope_221 (US Eastern, linkedin_feed): 84 outcomes for $369.9; qualifies\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n- ad_178: copy \"Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Learn More\" media media/stripe/share-a-payment-link-1683921193299585.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2449,
+  "output_tokens": 632
+ }
+}

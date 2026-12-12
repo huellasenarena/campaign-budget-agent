@@ -1,0 +1,33 @@
+{
+ "prompt": "CASE case_501  cutoff 2026-09-18  decision deadline 2026-09-20\nBudget $140. Objective: cost_per_outcome. Success event: eligible_attributed_first_app_open. Secondary limit: install_eligibility_rejection_rate <= 5%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in eligible attributed first app opens. What can we claim and where could we repeat it? Count one eligible first app open following a new install attributed to the ad.\n\nCAMPAIGN BRIEF:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_63 in designated area A (scope_181, facebook_feed, scope cap $140): spent $516.84 (delivery_605), 78 outcomes (outcome-report_1266), $6.63/outcome; secondary 3.66% (12/328, secondary-report_697) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_164 in designated area A (scope_181, facebook_feed, scope cap $140): spent $516.84 (delivery_606), 162 outcomes (outcome-report_1268), $3.19/outcome; secondary 3.74% (12/321, secondary-report_698) -> FUNDED $140\n- ad_64 in designated area B (scope_182, facebook_feed, scope cap none): spent $439.32 (delivery_607), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_164: copy \"Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_63: copy \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_64: copy \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_501:\n  arm_01 ad_63 scope_181: spend $516.84, 78 outcomes, primary 6.63, secondary 3.66%. This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-08-30.\n  arm_02 ad_164 scope_181: spend $516.84, 162 outcomes, primary 3.19, secondary 3.74%. This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Install Now”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-08-30.\n  better on primary (cost_per_outcome): arm_02 ad_164\n  better on secondary (install_eligibility_rejection_rate): arm_01 ad_63",
+ "output": {
+  "rationale": "You asked what can be claimed from the single creative edit and where it could be repeated, and the answer is that the test supports a claim only within designated area A on Facebook feed. In that setting, the arm that added the opening line (ad_164) produced cost per eligible first app open of $3.19 against $6.63 for the control, while its install eligibility rejection rate was 3.74% against 3.66%, still under the 5% limit, so it was funded with the full $140 scope cap. ad_63 was not funded because the budget was used up by ads with a better primary metric, and ad_64 was excluded because its scope in designated area B is not eligible, so it cannot be repeated there from this evidence. The remaining $0 is unallocated because the plan spent the full $140 scope cap on ad_164 and no other eligible scope had budget left to fund. Nothing in this plan requires a pending result, so no booking has to wait on one before the 2026-09-20 deadline.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_501",
+    "varied": [
+     "Opening line added to the ad copy (arm_02 ad_164 opens with 'Eligible adults can open the fantasy app to see the Battle Royale format.')"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Facebook feed)",
+     "Delivery dates (2026-08-30)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label 'Install Now'",
+     "Total arm spend ($516.84)",
+     "Designated area A"
+    ],
+    "finding": "The added opening line in arm_02 is associated with a lower cost per eligible first app open ($3.19 vs $6.63; 162 vs 78 outcomes), better on primary (cost_per_outcome): arm_02 ad_164. The control arm_01 had the lower install eligibility rejection rate (3.66% vs 3.74%), better on secondary (install_eligibility_rejection_rate): arm_01 ad_63. Because the test changed only the opening line, the primary improvement can be credited to that edit only within this setting; it does not isolate the edit from other copy or creative differences."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3312,
+  "output_tokens": 713
+ }
+}

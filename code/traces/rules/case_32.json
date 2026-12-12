@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_32  cutoff 2026-07-12  budget $40  objective cost_per_outcome\n\nQUESTION:\nCHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_123 (Los Angeles, facebook_feed): 18 outcomes for $36; qualifies\n- ad_101 in scope_123 (Los Angeles, facebook_feed): 12 outcomes for $36; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2405,
+  "output_tokens": 315
+ }
+}

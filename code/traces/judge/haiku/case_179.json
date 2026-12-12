@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_179 (cutoff 2026-12-20, decision deadline 2026-12-23)\nBudget $125; objective max_confirmed_outcomes; success event net_fulfilled_featured_apple_unit; limit late_gift_fulfillment_rate <= 6%\nQuestion: Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nBrief:\n# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_410: Chicago, google_display, Gift shoppers checking stock for same-day Apple pickup; ads that ran there: ad_09 (delivery_939, $1088.01)\nScope scope_409: Twin Cities, google_display, Gift shoppers checking stock for same-day Apple pickup, cap none\n  delivery_937 ad_09 on 2026-12-09: $870.39, 90464 impressions, 1318 clicks\n    outcome-report_1912 featured_units_ordered: 606 (reported 2026-12-10)\n    outcome-report_1913 net_fulfilled_featured_apple_unit: 198 (reported 2026-12-14)\n    secondary-report_1006 late_gift_fulfillment_rate: 36/600 (reported 2026-12-15)\n  delivery_938 ad_11 on 2026-12-09: $870.39, 86673 impressions, 2998 clicks\n    outcome-report_1914 featured_units_ordered: 774 (reported 2026-12-12)\n    outcome-report_1915 net_fulfilled_featured_apple_unit: 153 (reported 2026-12-14)\n    secondary-report_1007 late_gift_fulfillment_rate: 30/750 (reported 2026-12-15)\nAd ad_09: \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\nAd ad_11: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_09\", \"scope\": {\"scope_id\": \"scope_409\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asked which creative earns the next $125 for net fulfilled featured Apple units while keeping late gift fulfillment at or below 6%, so the plan commits the full $125 to ad_09 in Twin Cities, which recorded 198 confirmed outcomes at $4.40 each and a 6.00% late fulfillment rate that sits right at your limit. ad_11 in Twin Cities was excluded because only one placement is allowed under the written rule, which applied here, even though it recorded 153 outcomes at $5.69 each with a 4.00% late rate. ad_09 in Chicago was excluded because that scope is not eligible, and it has no confirmed outcomes and no secondary reading yet. The full budget is committed, so nothing is left unspent, and the Chicago result cannot change today's booking because it has no outcomes or secondary data to act on before the December 23 deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The plan picks ad_09 in the eligible Twin Cities scope, which has the most net fulfilled featured units (198) and the lower cost per unit, and it addresses the 6% late-fulfillment cap."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the allocation of the next $125 and does not ask for a test, timestamp, or creative brief."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_11 was excluded under a 'only one placement is allowed' written rule, but no such rule appears in the request or ad limit notes, so this exclusion reason is unsupported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $125 goes to one eligible scope, and ad_09's 6.00% late rate (36/600) sits at, not above, the 6% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_09 in Twin Cities is well supported by the outcome and late-rate figures, but the rationale invents a written one-placement rule to justify excluding ad_11, which misstates the basis for the decision to the client."
+ },
+ "usage": {
+  "input_tokens": 3050,
+  "output_tokens": 1415
+ }
+}

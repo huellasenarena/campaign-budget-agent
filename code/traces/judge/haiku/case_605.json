@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_605 (cutoff 2026-12-17, decision deadline 2026-12-20)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: The latest performance deck credits one creative for fulfilled featured multipack orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nScope scope_1053: Greater London, facebook_stories, Holiday hosts checking Red Bull multipack availability, cap $72\n  delivery_1917 ad_67 on 2026-11-27: $1060.36, 92185 impressions, 3713 clicks\n    outcome-report_4029 retailer_order_started: 602 (reported 2026-11-28)\n    outcome-report_4030 fulfilled_featured_multipack_order: 140 (reported 2026-12-02)\n    outcome-report_4035 planning_deck_credited_outcomes: 224 (reported 2026-12-06)\n    secondary-report_1986 stock_related_cancellation_rate: 28/602 (reported 2026-11-30)\n  delivery_1918 ad_68 on 2026-11-27: $1060.36, 127522 impressions, 3141 clicks\n    outcome-report_4031 retailer_order_started: 770 (reported 2026-11-28)\n    outcome-report_4032 fulfilled_featured_multipack_order: 224 (reported 2026-12-02)\n    secondary-report_1987 stock_related_cancellation_rate: 42/770 (reported 2026-12-01)\n  ad-limit_466 ad_67: max $72.0, capacity None, effective 2026-12-16: Placement approval for this variant and segment.\n  ad-limit_467 ad_68: max $72.0, capacity None, effective 2026-12-16: Placement approval for this variant and segment.\nScope scope_1054: West Midlands, facebook_stories, Holiday hosts checking Red Bull multipack availability, cap $35\n  delivery_1919 ad_68 on 2026-11-27: $1126.58, 98528 impressions, 3719 clicks\n    outcome-report_4033 retailer_order_started: 952 (reported 2026-11-30)\n    outcome-report_4034 fulfilled_featured_multipack_order: 98 (reported 2026-12-02)\n    secondary-report_1988 stock_related_cancellation_rate: 56/952 (reported 2026-12-01)\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_68\", \"scope\": {\"scope_id\": \"scope_1053\"}, \"allocation_usd\": 72}, {\"ad_variant_id\": \"ad_68\", \"scope\": {\"scope_id\": \"scope_1054\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 38\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and the plan funds ad_68 in two places: Greater London at $72 and West Midlands at $35, leaving $38 unspent. ad_68 in Greater London has the best cost per fulfilled featured multipack order at $4.73, and the secondary stock-related cancellation rate of 5.45% is within the 8% limit. ad_68 in West Midlands also passes the secondary limit at 5.88% but costs $11.50 per order, so it receives the remaining room under its scope cap. ad_67 in Greater London was not funded because the Greater London scope cap was used up by ads with a better primary metric, even though its cost was $7.57 per order. The $38 remains unspent because the approved placement caps for the eligible scopes were reached and no other approved ad or market had room under the plan. Written ad limits and the scope caps shaped the split, and the plan follows the rule to count each paid order once it is fulfilled.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the version (ad_68), the markets (Greater London and West Midlands), and the amounts ($72 and $35, with $38 unspent), which addresses the question directly."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation, so no additional items such as a test, timestamp, or creative brief were required."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures match the evidence: ad_68 London is $4.73 per fulfilled order (1060.36/224), ad_67 London is $7.57 (1060.36/140), and the cancellation rates of 5.45% and 5.88% are correct."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocations stay within the scope caps of $72 and $35, the ad limits take effect before the cutoff, and the plan counts fulfilled orders as the rules require."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "pass",
+  "summary": "The plan funds ad_68 in both approved scopes within the caps, and its rationale and figures agree with the fulfilled-order and cancellation evidence. The only weakness is the vague explanation for not funding ad_67, which does not mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3237,
+  "output_tokens": 1594
+ }
+}

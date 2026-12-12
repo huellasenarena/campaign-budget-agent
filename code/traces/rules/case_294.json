@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_294  cutoff 2026-03-14  budget $145  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_28 in scope_150 (Dallas–Fort Worth, instagram_feed): 78 outcomes for $621.54; qualifies\n- ad_152 in scope_150 (Dallas–Fort Worth, instagram_feed): 162 outcomes for $621.54; qualifies\n\nADS:\n- ad_152: copy \"Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Learn More\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_28: copy \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_29: copy \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2471,
+  "output_tokens": 233
+ }
+}

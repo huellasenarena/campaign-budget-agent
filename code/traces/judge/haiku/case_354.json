@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_354 (cutoff 2026-01-17, decision deadline 2026-01-21)\nBudget $130; objective cost_per_outcome; success event attended_qualified_token_spend_demo; limit qualified_demo_no_show_rate <= 20%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2199 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.\n\nBrief:\n# Ramp · Get finance teams to attend a Ramp AI-spend demo\n\n- **Campaign ID** `campaign_12`\n\n## What the campaign is about\n\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\n\n## Success criteria\n\n- **Primary metric** Cost per attended qualified demo.\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\n\n## Budget\n\n- **Total budget** USD 770.\n- **Testing allowance** Up to USD 380 of the total.\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1251: Northeast, facebook_feed, Operations teams reviewing bills from supported AI providers; ads that ran there: ad_54 (delivery_2199, $372.48)\n  scope_1253: West Coast, facebook_feed, Operations teams reviewing bills from supported AI providers; ads that ran there: ad_55 (delivery_2198, $464.52)\nScope scope_1252: Northeast, facebook_feed, Operations teams reviewing bills from supported AI providers, cap $130\n  delivery_2196 ad_54 on 2026-01-06: $394.4, 24364 impressions, 328 clicks\n    outcome-report_4619 outbound_click: 328 (reported 2026-01-07)\n    outcome-report_4613 demo_booked: 152 (reported 2026-01-09)\n    outcome-report_4614 attended_qualified_token_spend_demo: 80 (reported 2026-01-11)\n    secondary-report_2230 qualified_demo_no_show_rate: 28/152 (reported 2026-01-10)\n  delivery_2197 ad_55 on 2026-01-06: $394.4, 27849 impressions, 746 clicks\n    outcome-report_4615 demo_booked: 204 (reported 2026-01-09)\n    outcome-report_4616 attended_qualified_token_spend_demo: 64 (reported 2026-01-11)\n    secondary-report_2231 qualified_demo_no_show_rate: 32/204 (reported 2026-01-11)\nAd ad_54: \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\nAd ad_55: \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_54\", \"scope\": {\"scope_id\": \"scope_1252\"}, \"allocation_usd\": 130}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_55\", \"element\": \"headline\", \"proposed_change\": \"Lead with the ad_54 framing about tracing AI spend to the teams and projects behind it, in place of the generic connected-spend opener.\", \"reference\": \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\", \"reason\": \"ad_54 delivered $4.93 per outcome versus $6.16 for ad_55 within the same Northeast scope, and its specific ownership hook is the likely difference; this is an idea to test, not a proven cause.\", \"source_id\": \"outcome-report_4616\"}]\ncomparisons_json: []\nrationale: The past campaign report is not a usable benchmark here, and delivery_2199 cannot serve as the reference: it is the Northeast scope_1251 extract for ad_54, which had no confirmed attended qualified demos and is excluded as scope not eligible. Your goal is the lowest cost per attended qualified demo within a $130 budget, with qualified demo no-show rate at or below 20%. The plan commits all $130 to ad_54 in Northeast scope_1252, which has 80 confirmed outcomes at $4.93 per outcome and an 18.42% no-show rate (28 of 152), so it passes the secondary limit. ad_55 in Northeast scope_1252 also passed the limit at 15.69% no-show but was NOT FUNDED because the budget was used up by ads with a better primary metric, at $6.16 per outcome. ad_54 in Northeast scope_1251 was EXCLUDED for scope not eligible, and ad_55 in West Coast was EXCLUDED for scope not eligible, both with no confirmed outcomes. No budget is unspent, since $0 remains unallocated after the $130 funding.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the past report is a usable benchmark, explains why delivery_2199 is ineligible, and gives a funded spend recommendation for attended qualified demos."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer covers the requested reference-extract review, the cost per attended qualified demo, the no-show limit check, and the allocation of the $130 budget."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost figures ($4.93 vs $6.16) and no-show rates (18.42%, 15.69%) match the evidence, and the creative idea is hedged as untested rather than a proven cause."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the qualified demo no-show rate at or below 20%, spends only within the $130 budget, and uses only eligible scope_1252."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and numbers are correct and respect the limit, but the rationale says scope_1251 had 'no confirmed attended qualified demos' when the evidence lists no results for that ineligible scope, and it attributes the performance gap to the ownership headline without a test isolating that element."
+ },
+ "usage": {
+  "input_tokens": 3348,
+  "output_tokens": 1402
+ }
+}

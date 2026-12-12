@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_03  cutoff 2026-12-11  budget $185  objective max_confirmed_outcomes\n\nQUESTION:\nTarget has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_08 in scope_76 (Chicago, facebook_feed): 19 outcomes for $64; already excluded: secondary 17.4% fails <= 6%\n- ad_06 in scope_76 (Chicago, facebook_feed): 15 outcomes for $64; qualifies\n- ad_11 in scope_76 (Chicago, facebook_feed): 13 outcomes for $64; already excluded: secondary pending or missing\n- ad_09 in scope_76 (Chicago, facebook_feed): 9 outcomes for $64; already excluded: secondary 10.0% fails <= 6%\n- ad_07 in scope_76 (Chicago, facebook_feed): 5 outcomes for $64; already excluded: secondary 16.7% fails <= 6%\n- ad_08 in scope_115 (Twin Cities, facebook_feed): 17 outcomes for $64; already excluded: secondary 19.0% fails <= 6%\n- ad_06 in scope_115 (Twin Cities, facebook_feed): 14 outcomes for $64; already excluded: secondary 6.7% fails <= 6%\n- ad_11 in scope_115 (Twin Cities, facebook_feed): 11 outcomes for $64; already excluded: secondary pending or missing\n- ad_09 in scope_115 (Twin Cities, facebook_feed): 8 outcomes for $64; already excluded: secondary 11.1% fails <= 6%\n- ad_07 in scope_115 (Twin Cities, facebook_feed): 6 outcomes for $64; already excluded: secondary 14.3% fails <= 6%\n\nADS:\n- ad_06: copy \"Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.\" CTA \"Shop Now\" media media/target/apple-holiday-assortment-1332346628909092.jpg\n- ad_07: copy \"Shop the latest at Target. Apple AirPods Max - Blue\" CTA \"Shop Now\" media media/target/airpods-max-product-still-1136690552479592.jpg\n- ad_08: copy \"Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.\" CTA \"Shop Now\" media media/target/apple-holiday-assortment-1332346628909092.jpg\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3150,
+  "output_tokens": 422
+ }
+}

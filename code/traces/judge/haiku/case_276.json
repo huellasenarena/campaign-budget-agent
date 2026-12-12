@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_276 (cutoff 2026-08-21, decision deadline 2026-08-24)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use AI factory build and infrastructure guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1205: West Coast, facebook_feed, Engineering teams comparing enterprise AI infrastructure; ads that ran there: ad_49 (delivery_2135, $453)\nScope scope_1204: Northeast, facebook_feed, Engineering teams comparing enterprise AI infrastructure, cap $120\n  delivery_2133 ad_46 on 2026-04-07: $400.56, 32734 impressions, 1046 clicks\n    outcome-report_4479 guide_form_submitted: 360 (reported 2026-04-08)\n    outcome-report_4480 unique_confirmed_ai_factory_guide_download: 90 (reported 2026-04-10)\n    secondary-report_2179 failed_guide_delivery_rate: 18/360 (reported 2026-04-11)\n  delivery_2134 ad_47 on 2026-04-07: $400.56, 37507 impressions, 790 clicks\n    outcome-report_4481 guide_form_submitted: 294 (reported 2026-04-08)\n    outcome-report_4482 unique_confirmed_ai_factory_guide_download: 90 (reported 2026-04-10)\n    secondary-report_2180 failed_guide_delivery_rate: 18/294 (reported 2026-04-10)\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\nAd ad_49: \"Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_1204\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which existing ad you can fund under the placement review and what to keep visible: ad_46 is the only ad that qualifies, so it receives the full $120 Northeast scope cap, and its copy about planning an AI factory and the NVIDIA DGX guide's systems and infrastructure choices should stay visible because it carries the build and infrastructure message the review requires. ad_47 was excluded under the written placement rule because its copy is about sizing, cost and capacity and its media file name does not carry the build message, so you should not rely on its sizing framing for this placement. ad_49 received no money because its West Coast scope is not eligible for funding under this plan. The $0 unallocated balance is unspent because the only eligible funded scope has reached its $120 cap, and the rest of the $120 plan budget cannot be placed without breaking a scope rule. On whether the sizing guide should show its audience more explicitly, the evidence does not support changing ad_47 because it is excluded from this placement, and the plan does not test that change. Your ad_46 result is $4.45 per outcome with a 5.00% failed guide delivery rate, which is within the 8% limit; the pending result cannot change today's booking because the decision deadline is 2026-08-24 and the plan is final.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which ad to fund, what copy to keep visible, and whether the sizing guide should show its audience more explicitly."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the funded ad, the visible copy to keep, a view on the sizing-guide audience question, and the $4.45 cost per outcome and 5.00% failed delivery rate figures."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $4.45 per outcome (400.56/90) and 5.00% failed delivery (18/360) figures match the evidence, and ad_49 is correctly excluded as ineligible."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books only one eligible scope at the $120 cap, excludes the ineligible West Coast scope, and applies the placement message requirement."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "minor_issues",
+  "summary": "The answer is responsive and its numbers are correct, but it excludes ad_47 partly on the media filename even though its copy mentions infrastructure, and its reference to a 'pending result' is unclear since the cited reports were all delivered before cutoff."
+ },
+ "usage": {
+  "input_tokens": 3211,
+  "output_tokens": 1722
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_209  cutoff 2026-01-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nRamp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_425 (Northeast, linkedin_feed): 150 outcomes for $425.46; already excluded: secondary 77.5% fails >= 80%\n- ad_55 in scope_425 (Northeast, linkedin_feed): 114 outcomes for $425.46; qualifies\n\nADS:\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2450,
+  "output_tokens": 391
+ }
+}

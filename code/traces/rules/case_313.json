@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_313  cutoff 2026-07-01  budget $160  objective cost_per_outcome\n\nQUESTION:\nHow should we split $160 across the two approved markets for fulfilled first grocery orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should the ZIP availability check appear before the basket example?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled first grocery order per eligible customer.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_81 in scope_1403 (Atlanta, instagram_feed): 322 outcomes for $1321.46; qualifies\n- ad_84 in scope_1403 (Atlanta, instagram_feed): 434 outcomes for $1321.46; already excluded: secondary 15.0% fails <= 10%\n- ad_82 in scope_1404 (Chicago, instagram_feed): 224 outcomes for $1321.46; qualifies\n\nADS:\n- ad_81: copy \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_82: copy \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n- ad_84: copy \"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_529 ad_81 scope_1403 max $75.0 effective 2026-06-24: Earlier provisional allocation limit.\n- ad-limit_530 ad_81 scope_1403 max $95.0 effective 2026-06-30: Current signed spend clearance for this placement.\n- ad-limit_532 ad_81 scope_1403 max $160.0 effective 2026-07-06: Next allocation window after the current booking closes.\n- ad-limit_531 ad_82 scope_1404 max $90.0 effective 2026-06-30: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2824,
+  "output_tokens": 478
+ }
+}

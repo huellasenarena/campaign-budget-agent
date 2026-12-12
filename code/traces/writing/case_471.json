@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_471  cutoff 2026-05-16  decision deadline 2026-05-18\nBudget $150. Objective: cost_per_outcome. Success event: retained_eligible_stack_case_order. Secondary limit: eligible_case_return_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for retained eligible case orders. Can the team apply the proposed creative edit in Mumbai before the next flight? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nCAMPAIGN BRIEF:\n# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n\nPLAN AND METRICS (computed by code, final):\n- ad_33 in Mumbai (scope_152, instagram_feed, scope cap $150): spent $981.6 (delivery_561), 112 outcomes (outcome-report_1178), $8.76/outcome; secondary 8.74% (72/824, secondary-report_651) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_153 in Mumbai (scope_152, instagram_feed, scope cap $150): spent $981.6 (delivery_562), 184 outcomes (outcome-report_1180), $5.33/outcome; secondary 9.20% (64/696, secondary-report_652) -> FUNDED $150\n- ad_34 in Delhi NCR (scope_153, instagram_feed, scope cap none): spent $834.4 (delivery_563), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_153: copy \"Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_471:\n  arm_01 ad_33 scope_152: spend $981.6, 112 outcomes, primary 8.76, secondary 8.74%. This is the DailyObjects control in Mumbai. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2025-12-14.\n  arm_02 ad_153 scope_152: spend $981.6, 184 outcomes, primary 5.33, secondary 9.2%. This is the DailyObjects treatment in Mumbai. Added an opening line to the existing ad copy. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2025-12-14.\n  better on primary (cost_per_outcome): arm_02 ad_153\n  better on secondary (eligible_case_return_rate): arm_01 ad_33",
+ "output": {
+  "rationale": "You asked whether the proposed creative edit can go into Mumbai before the next flight, and the answer from this test is yes, with the caveat that the return rate rose. The treatment ad (ad_153, opening line \"Check your iPhone model before choosing a Stack Leatherette color.\") delivered retained eligible case orders at $5.33 each versus $8.76 for the control, so it wins on the primary metric, but its return rate of 9.20% is worse than the control's 8.74% and sits close to the 10% limit, so it still passes the limit. The full $150 is committed today to ad_153 in Mumbai, since it is the only ad that passed both the primary comparison and the secondary limit within that scope. ad_33 was not funded because the budget was used up by ads with a better primary metric, even though its return rate was lower and it stayed within the limit. ad_34 in Delhi NCR was excluded because its scope is not eligible for this plan, and it has no confirmed outcomes or secondary result. The budget is fully allocated with nothing unspent. The pending result cannot change today's booking because no later data was available by the cutoff, so the decision rests on the reports as they stand.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_471",
+    "varied": [
+     "Opening line added to the caption: control opens with \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" and treatment opens with \"Check your iPhone model before choosing a Stack Leatherette color.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, Mumbai)",
+     "Delivery dates (2025-12-14)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (none)",
+     "Total arm spend ($981.6)"
+    ],
+    "finding": "The treatment (ad_153) lowered cost per retained eligible case order from $8.76 to $5.33 (112 to 184 outcomes), so it is better on the primary metric. Eligible case return rate rose from 8.74% to 9.20%, so the control is better on the secondary metric. Because the change was an opening line to the caption, the result credits the opening line overall and cannot isolate which part of the wording drove the gain."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_153",
+    "element": "headline",
+    "proposed_change": "Keep the opening line \"Check your iPhone model before choosing a Stack Leatherette color.\" as the lead of the caption in Mumbai.",
+    "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+    "reason": "This opening line produced the lower cost per retained eligible case order in the A/B test, so it should lead the Mumbai creative for the next flight.",
+    "source_id": "ab-test_471"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3897,
+  "output_tokens": 925
+ }
+}

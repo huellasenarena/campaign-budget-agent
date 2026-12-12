@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_553  cutoff 2026-11-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_615 (Northeast, youtube_in_feed): 84 outcomes for $386.16; qualifies\n- ad_140 in scope_615 (Northeast, youtube_in_feed): 64 outcomes for $386.16; qualifies\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2334,
+  "output_tokens": 367
+ }
+}

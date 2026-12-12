@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_253  cutoff 2026-12-16  budget $145  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_453 (Greater London, facebook_stories): 22 outcomes for $104.45; qualifies\n- ad_68 in scope_453 (Greater London, facebook_stories): 13 outcomes for $104.45; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_96 ad_68 scope_453 max $72.0 effective 2026-12-15: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2416,
+  "output_tokens": 312
+ }
+}

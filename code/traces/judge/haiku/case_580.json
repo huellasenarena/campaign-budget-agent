@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_580 (cutoff 2026-07-05, decision deadline 2026-07-09)\nBudget $160; objective cost_per_outcome; success event fulfilled_eligible_first_grocery_order; limit substitution_rate <= 10%\nQuestion: Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.\n\nBrief:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_635: Chicago, instagram_reels, First-order shoppers comparing evening delivery slots; ads that ran there: ad_81 (delivery_1283, $1498.32)\nScope scope_634: Atlanta, instagram_reels, First-order shoppers comparing evening delivery slots, cap $160\n  delivery_1281 ad_81 on 2026-06-22: $1198.68, 87215 impressions, 2227 clicks\n    outcome-report_2692 first_grocery_cart_started: 1173 (reported 2026-06-24)\n    outcome-report_2693 fulfilled_eligible_first_grocery_order: 204 (reported 2026-06-26)\n    secondary-report_1350 substitution_rate: 121/1100 (reported 2026-06-28)\n  delivery_1282 ad_82 on 2026-06-22: $1198.68, 95409 impressions, 2945 clicks\n    outcome-report_2694 first_grocery_cart_started: 1368 (reported 2026-06-23)\n    outcome-report_2695 fulfilled_eligible_first_grocery_order: 144 (reported 2026-06-26)\n    secondary-report_1351 substitution_rate: 96/1200 (reported 2026-06-27)\nAd ad_81: \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\nAd ad_82: \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_82\", \"scope\": {\"scope_id\": \"scope_634\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_82\", \"element\": \"headline\", \"proposed_change\": \"Keep the restock-the-pantry framing and the staples-availability message, since this ad met the substitution limit.\", \"reference\": \"Restock the pantry with your first Amazon Grocery order.\", \"reason\": \"ad_82 was the only Atlanta ad that passed the 10% substitution limit, at 8.00%, and it delivered $8.32 per fulfilled first order.\", \"source_id\": \"secondary-report_1351\"}, {\"ad_variant_id\": \"ad_81\", \"element\": \"video opening\", \"proposed_change\": \"Test a version whose opening shows delivery-ZIP availability earlier, to reduce substitutions while keeping the dinner-planning hook.\", \"reference\": \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\", \"reason\": \"ad_81 had the lower cost per outcome but failed the substitution limit at 11.0%, so the creative needs to set expectations about in-stock items.\", \"source_id\": \"secondary-report_1350\"}]\ncomparisons_json: []\nrationale: Your question asked which creative earns the next $160 while optimizing for fulfilled first grocery orders with substitution rate capped at 10%. ad_82 in Atlanta receives the full $160 because it delivered $8.32 per fulfilled first order with an 8.00% substitution rate, which passes your cap. ad_81 in Atlanta was excluded because its substitution rate was 11.0%, which fails the 10% limit, even though its cost per outcome was lower at $5.88. ad_81 in Chicago was excluded because that scope is not eligible for this plan, and it has no confirmed outcomes or substitution data. No budget is left unspent, since the $160 scope cap was fully used by ad_82. Because the plan was built from settled orders within the decision window, the pending results cannot change today's booking; any later settlement would only affect the next decision.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which creative gets the $160 under the 10% substitution cap, selecting ad_82 in scope_634 with the cap respected."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the allocation of the next $160 and no test, timestamp, or other extra item."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The headline recommendation says to keep the restock framing 'since this ad met the substitution limit', crediting the headline for a low substitution rate that the data never isolated to that element."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books exactly $160 to one eligible scope within the budget and avoids the ineligible Chicago scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so no test design is evaluated."
+  },
+  "overall": "fail",
+  "summary": "The allocation is correct and the arithmetic matches the evidence, but the creative recommendation attributes ad_82's low substitution rate to its headline wording, which the data does not isolate and could mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3257,
+  "output_tokens": 953
+ }
+}

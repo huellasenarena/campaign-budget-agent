@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_580  cutoff 2026-07-05  budget $160  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_81 in scope_634 (Atlanta, instagram_reels): 204 outcomes for $1198.68; already excluded: secondary 11.0% fails <= 10%\n- ad_82 in scope_634 (Atlanta, instagram_reels): 144 outcomes for $1198.68; qualifies\n\nADS:\n- ad_81: copy \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_82: copy \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2356,
+  "output_tokens": 500
+ }
+}

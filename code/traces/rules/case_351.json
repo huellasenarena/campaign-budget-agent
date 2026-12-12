@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_351  cutoff 2026-11-07  budget $155  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for first completed eligible trade-in estimates? Explain which breakdown matters. Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_865 (California, facebook_feed): 60 outcomes for $743.3; qualifies\n- ad_38 in scope_865 (California, facebook_feed): 190 outcomes for $743.3; qualifies\n\nADS:\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2312,
+  "output_tokens": 417
+ }
+}

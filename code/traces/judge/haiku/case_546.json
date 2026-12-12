@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_546 (cutoff 2026-03-12, decision deadline 2026-03-16)\nBudget $145; objective cost_per_outcome; success event four_distinct_lines_active_and_ports_complete; limit number_transfer_failure_rate <= 10%\nQuestion: The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nBrief:\n# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_1008: Dallas–Fort Worth, instagram_feed, Households that priced four lines on the plan calculator, cap $72\n  delivery_1849 ad_28 on 2025-05-15: $362.88, 36768 impressions, 1736 clicks\n    outcome-report_3885 household_switch_started: 496 (reported 2025-05-16)\n    outcome-report_3886 four_distinct_lines_active_and_ports_complete: 64 (reported 2025-05-23)\n    outcome-report_3891 planning_deck_credited_outcomes: 88 (reported 2025-05-24)\n    secondary-report_1918 number_transfer_failure_rate: 40/496 (reported 2025-05-20)\n  delivery_1850 ad_29 on 2025-05-15: $362.88, 22368 impressions, 858 clicks\n    outcome-report_3887 household_switch_started: 188 (reported 2025-05-16)\n    outcome-report_3888 four_distinct_lines_active_and_ports_complete: 88 (reported 2025-05-23)\n    secondary-report_1919 number_transfer_failure_rate: 16/188 (reported 2025-05-18)\n  ad-limit_422 ad_28: max $72.0, capacity None, effective 2026-03-11: Placement approval for this variant and segment.\n  ad-limit_423 ad_29: max $72.0, capacity None, effective 2026-03-11: Placement approval for this variant and segment.\nScope scope_1009: Houston, instagram_feed, Households that priced four lines on the plan calculator, cap $35\n  delivery_1851 ad_29 on 2025-05-15: $385.6, 21432 impressions, 1107 clicks\n    outcome-report_3889 household_switch_started: 204 (reported 2025-05-17)\n    outcome-report_3890 four_distinct_lines_active_and_ports_complete: 52 (reported 2025-05-23)\n    secondary-report_1920 number_transfer_failure_rate: 12/204 (reported 2025-05-18)\nAd ad_28: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\nAd ad_29: \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_29\", \"scope\": {\"scope_id\": \"scope_1008\"}, \"allocation_usd\": 72}, {\"ad_variant_id\": \"ad_29\", \"scope\": {\"scope_id\": \"scope_1009\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 38\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We recommend funding ad_29 (the video creative, 'Moving four lines to AT&T?') at $72 in Dallas–Fort Worth and $35 in Houston, for $107 committed of the $145 budget. Ad_29 had the lowest cost per household with four active lines in both markets ($4.12 in Dallas–Fort Worth and $7.42 in Houston), and both secondary transfer-failure rates (8.51% and 5.88%) are within the 10% limit. Ad_28 was not funded in Dallas–Fort Worth because the scope_1008 scope cap was used up by ads with a better primary metric, and it was not funded in any other market because it had no separate allocation. The $38 remaining is unspent because the Dallas–Fort Worth scope cap of $72 and the Houston scope cap of $35 are both fully used, and the plan has no other approved market with delivery results to support more spend.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names one version (ad_29), the markets (Dallas–Fort Worth and Houston), and the amounts ($72 and $35), though it never explains why the deck's 88 credited outcomes for ad_28 differ from the verified 64."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The version, locations, and per-market allocation amounts requested in the question are all present."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_29 had the lowest cost per household in both markets is unsupported for Houston, where only ad_29 has delivery results and no comparison arm exists."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocations stay within the scope caps of $72 and $35 that were effective before the cutoff, and the unspent remainder is explained."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "The plan picks the supported creative and stays within caps with correct cost and failure-rate arithmetic, but the Houston 'lowest cost in both markets' comparison claim has no supporting second arm, which could mislead the client about the strength of the evidence."
+ },
+ "usage": {
+  "input_tokens": 3370,
+  "output_tokens": 1786
+ }
+}

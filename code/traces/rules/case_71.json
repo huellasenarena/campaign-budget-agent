@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_71  cutoff 2026-07-16  budget $150  objective cost_per_outcome\n\nQUESTION:\nJBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we buy, what did the completed trial establish, and how would you test a single creative edit next? Count an eligible Soundgear Clips order once it is paid, fulfilled, and kept through the return window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_200 in scope_1094 (California, instagram_feed): 51 outcomes for $685.71; qualifies\n- ad_201 in scope_1094 (California, instagram_feed): 69 outcomes for $685.71; qualifies\n\nADS:\n- ad_181: copy \"See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_200: copy \"See how JBL Soundgear Clips sit on the ear during an everyday workout.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n- ad_201: copy \"See how JBL Soundgear Clips sit on the ear during an everyday workout.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_815 ad_200 scope_1094 max $150.0 effective 2026-07-13: Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.\n- ad-limit_819 ad_200 scope_1094 max $150.0 effective 2026-07-15: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_817 ad_201 scope_1094 max $150.0 effective 2026-07-13: Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.\n- ad-limit_820 ad_201 scope_1094 max $150.0 effective 2026-07-15: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_181",
+    "scope_id": "scope_1094",
+    "reason": "Placement requires forward-facing outdoor running footage with the training caption; a fit-only side profile does not satisfy it, and ad_181's copy and clip are fit-focused.",
+    "source": "ad-limit_819"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3066,
+  "output_tokens": 1378
+ }
+}

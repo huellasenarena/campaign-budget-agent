@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_492 (cutoff 2026-06-18, decision deadline 2026-06-21)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%; value per outcome $42.0, incentive $0\nQuestion: Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nScope scope_966: New York, instagram_stories, Audio shoppers checking whether the Coastal finish can ship locally, cap $155\n  delivery_1787 ad_123 on 2026-06-06: $943.32, 66192 impressions, 1848 clicks\n    outcome-report_3753 coastal_order_placed: 504 (reported 2026-06-07)\n    outcome-report_3754 retained_eligible_coastal_collection_order: 276 (reported 2026-06-14)\n    secondary-report_1856 coastal_collection_return_rate: 24/504 (reported 2026-06-14)\n  ad-limit_386 ad_123: max $155.0, capacity None, effective 2026-06-12: Provisional allocation before review of stock and contribution by Coastal Collection SKU.\n  ad-limit_387 ad_123: max $0.0, capacity 0, effective 2026-06-17: Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.\n  ad-limit_388 ad_123: max $155.0, capacity None, effective 2026-06-22: Next release for stock and contribution by Coastal Collection SKU.\nScope scope_967: Massachusetts, instagram_stories, Audio shoppers checking whether the Coastal finish can ship locally, cap $125\n  delivery_1788 ad_124 on 2026-06-06: $943.32, 87770 impressions, 1848 clicks\n    outcome-report_3755 coastal_order_placed: 276 (reported 2026-06-08)\n    outcome-report_3756 retained_eligible_coastal_collection_order: 204 (reported 2026-06-14)\n    secondary-report_1857 coastal_collection_return_rate: 12/276 (reported 2026-06-14)\n  ad-limit_389 ad_124: max $77.0, capacity None, effective 2026-06-17: Approved local backup capacity.\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_124\", \"scope\": {\"scope_id\": \"scope_967\"}, \"allocation_usd\": 77}]\nunallocated_budget_usd: 78\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks which additional spend can be used for net contribution from retained Coastal Collection orders before the next operating cutoff, counting paid, fulfilled orders after returns. Only the Massachusetts ad (ad_124) can take money now: it is funded $77 of its approved local backup capacity, which is the amount that can be committed today. The New York ad (ad_123) is excluded under the written rule that set its ad limit to $0 with no transfer of availability, because its availability is local and cannot be moved to Massachusetts, so the remaining $78 of the $155 scope budget stays unspent for that reason. Ad_123's later limit change to $155 takes effect on 2026-06-22, after the 2026-06-21 decision deadline, so it cannot change today's booking. The Massachusetts ad delivered 204 outcomes at $4.62 each with a 4.35% return rate, which is within the 8% limit, so it is the only funded ad and its spend is capped by that approved backup capacity.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses which spend can be used for net contribution from retained orders before the cutoff, and it allocates the only ad that can take funds now."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation answer and includes no test, timestamp, or creative brief requirement beyond the allocation."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: $943.32/204 is about $4.62 per retained order, 12/276 is 4.35% return rate, and the ad_123 limit change is dated 2026-06-22."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan respects the written rule that ad_123 is capped at $0 with non-transferable local availability and keeps ad_124 at the approved $77 backup capacity."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly allocates $77 to the Massachusetts ad under its approved backup capacity, excludes the New York ad per the zero-limit rule, and its cited numbers and claims match the evidence."
+ },
+ "usage": {
+  "input_tokens": 3197,
+  "output_tokens": 1157
+ }
+}

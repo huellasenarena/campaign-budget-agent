@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_609  cutoff 2026-11-11  budget $130  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $130 today? The client needs first verified assigned workflows after install and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count the first assigned workflow after an attributed new install if its output matches the expected result.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_646 (Northeast, linkedin_feed): None outcomes for $106.09; already excluded: no confirmed outcome by cutoff\n- ad_140 in scope_646 (Northeast, linkedin_feed): 12 outcomes for $106.09; qualifies\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_126 ad_140 scope_646 max $65.0 effective 2026-11-10: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 10,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2433,
+  "output_tokens": 309
+ }
+}

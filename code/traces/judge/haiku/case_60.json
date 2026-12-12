@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_60 (cutoff 2026-05-23, decision deadline 2026-05-25)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_344: Nashik, facebook_feed, People searching for directions to a participating parlour; ads that ran there: ad_72 (delivery_836, $466.84)\nScope scope_342: Parbhani, facebook_feed, People searching for directions to a participating parlour, cap none\n  delivery_834 ad_72 on 2026-03-30: $373.48, 82166 impressions, 2089 clicks\n    outcome-report_1672 parlour_directions_tap: 576 (reported 2026-04-02)\n    outcome-report_1673 verified_eligible_in_store_purchase: 60 (reported 2026-04-02)\n    secondary-report_903 invalid_campaign_code_rate: 44/400 (reported 2026-04-04)\nScope scope_343: Nashik, facebook_feed, People searching for directions to a participating parlour, cap $150\n  delivery_835 ad_71 on 2026-03-30: $373.48, 91348 impressions, 1737 clicks\n    outcome-report_1674 parlour_directions_tap: 440 (reported 2026-04-01)\n    outcome-report_1675 verified_eligible_in_store_purchase: 40 (reported 2026-04-02)\n    secondary-report_904 invalid_campaign_code_rate: 32/400 (reported 2026-04-03)\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_71\", \"scope\": {\"scope_id\": \"scope_343\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is the lowest cost per receipt-verified eligible in-store purchase while keeping the invalid campaign-code rate at or below 10%. The $150 goes to ad_71 in Nashik, which produced 40 verified outcomes at $9.34 each and an 8.00% invalid-code rate, so it passes your limit. ad_72 in Parbhani was cheaper per outcome at $6.22 but ran at 11.00% invalid codes, which fails your cap, so it received no money. ad_72 in Nashik had no confirmed outcomes and no usable secondary data, so it is not eligible for funding. The plan allocates the full $150, leaving nothing unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the creative that meets the 10% invalid-code cap with the lowest cost per verified eligible purchase among fundable options and allocates the full $150 to it."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the creative allocation of the $150 and does not ask for a test, timestamp, or other extra items."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale states ad_72 in Nashik had no confirmed outcomes, but the evidence only says its results are not listed (the scope is ineligible), so the claim of zero outcomes is unsupported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation totals exactly $150, does not exceed the scope_343 $150 cap, and funds only an eligible scope with a valid invalid-code rate."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent picked ad_71 in Nashik, which correctly passes the 10% cap at $9.34 per verified purchase, and its arithmetic matches the evidence. The only problem is the wording that ad_72 in Nashik had 'no confirmed outcomes', when the evidence simply omits its results because the scope is ineligible."
+ },
+ "usage": {
+  "input_tokens": 2876,
+  "output_tokens": 1073
+ }
+}

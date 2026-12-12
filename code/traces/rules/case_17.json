@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_17  cutoff 2026-05-10  budget $128  objective cost_per_outcome\n\nQUESTION:\nOne Amul market wants to lift the local creative straight into the other parlour's ad slot. Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop. Give both city bookings using receipt-verified purchases. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_72 in scope_63 (Nashik, facebook_feed): 23 outcomes for $69; already excluded: secondary 17.9% fails <= 12%\n- ad_71 in scope_63 (Nashik, facebook_feed): 20 outcomes for $68; qualifies\n- ad_74 in scope_63 (Nashik, facebook_feed): 16 outcomes for $63; already excluded: secondary pending or missing\n- ad_73 in scope_63 (Nashik, facebook_feed): 13 outcomes for $52; qualifies\n- ad_72 in scope_114 (Parbhani, facebook_feed): 22 outcomes for $73; already excluded: secondary 18.5% fails <= 12%\n- ad_73 in scope_114 (Parbhani, facebook_feed): 18 outcomes for $56; qualifies\n- ad_71 in scope_114 (Parbhani, facebook_feed): 17 outcomes for $62; already excluded: secondary pending or missing\n- ad_74 in scope_114 (Parbhani, facebook_feed): 13 outcomes for $66; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n- ad_73: copy \"Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n- ad_74: copy \"A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_02 ad_71 scope_114 max $0.0 effective 2026-05-10: The creative names the other market's parlour.\n- ad-limit_03 ad_74 scope_114 max $0.0 effective 2026-05-10: The creative names the other market's parlour.\n- ad-limit_04 ad_72 scope_63 max $0.0 effective 2026-05-10: The creative names the other market's parlour.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3030,
+  "output_tokens": 732
+ }
+}

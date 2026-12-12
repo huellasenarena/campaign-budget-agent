@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_468  cutoff 2026-06-18  budget $155  objective net_value\n\nQUESTION:\nWhich additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_947 (New York, instagram_stories): 253 outcomes for $804.1; qualifies\n- ad_124 in scope_948 (Massachusetts, instagram_stories): 187 outcomes for $804.1; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_364 ad_123 scope_947 max $155.0 effective 2026-06-12: Provisional allocation before review of stock and contribution by Coastal Collection SKU.\n- ad-limit_365 ad_123 scope_947 max $155.0 effective 2026-06-17: Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.\n- ad-limit_366 ad_123 scope_947 max $155.0 effective 2026-06-22: Next release for stock and contribution by Coastal Collection SKU.\n- ad-limit_367 ad_124 scope_948 max $77.0 effective 2026-06-17: Approved local backup capacity.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2613,
+  "output_tokens": 382
+ }
+}

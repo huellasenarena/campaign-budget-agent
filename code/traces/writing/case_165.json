@@ -1,0 +1,33 @@
+{
+ "prompt": "CASE case_165  cutoff 2026-10-06  decision deadline 2026-10-09\nBudget $125. Objective: cost_per_outcome. Success event: first_submitted_review_of_passing_agent_change. Secondary limit: first_exercise_test_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCAMPAIGN BRIEF:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_135 in Northeast (scope_1388, linkedin_feed, scope cap $125): spent $438.06 (delivery_2385), 96 outcomes (outcome-report_5006), $4.56/outcome; secondary 9.09% (46/506, secondary-report_2396); ad cap $72 (ad-limit_502) -> FUNDED $72 (funded only up to its cap ($72))\n- ad_136 in West Coast (scope_1389, linkedin_feed, scope cap $125): spent $438.06 (delivery_2386), 60 outcomes (outcome-report_5008), $7.30/outcome; secondary 10.47% (27/258, secondary-report_2397); ad cap $53 (ad-limit_503) -> FUNDED $53\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [{\"ad_ids\": [\"ad_135\", \"ad_136\"], \"scope_ids\": [\"scope_1388\", \"scope_1389\"], \"max_usd\": 125.0, \"source\": \"question: shared cap published and effective 2026-10-05\"}], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_501 ad_135 scope_1388 max $84.0 capacity None effective 2026-09-29: Earlier provisional allocation limit.\n- ad-limit_502 ad_135 scope_1388 max $72.0 capacity None effective 2026-10-05: Current signed spend clearance for this placement.\n- ad-limit_504 ad_135 scope_1388 max $125.0 capacity None effective 2026-10-10: Next allocation window after the current booking closes.\n- ad-limit_503 ad_136 scope_1389 max $53.0 capacity None effective 2026-10-05: Current signed spend clearance for this placement.",
+ "output": {
+  "rationale": "You asked how many dollars can go into next week's budget for first submitted reviews of passing agent changes, and the plan commits $125 in total: $72 to ad_135 in the Northeast and $53 to ad_136 on the West Coast, leaving nothing unspent. The $72 and $53 are the current signed spend clearances effective 2026-10-05, and together they sit within the shared $125 cap that took effect that day, which replaces the earlier $133 cap from 2026-09-29. ad_135 cost $4.56 per outcome with a 9.09% secondary failure rate, while ad_136 cost $7.30 per outcome at 10.47%, and both are within the 12% secondary limit, so both are funded; the cost gap is the main reason the larger share goes to ad_135. No ad was excluded, and the $125 cap was the only written rule that shaped the split. The $84 and $125 limits are not used because the $84 was superseded and the $125 window only opens on 2026-10-10, after the decision deadline of 2026-10-09. On the second question, the draft creative test about showing a passing result before the demo preview is still awaiting approval, so there is no completed result yet, and the proposed test is held until approval.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_135 current copy with demo preview first",
+     "ad_135 variant showing a passing test result before the demo preview"
+    ],
+    "varied": [
+     "whether a passing test result appears before the demo preview"
+    ],
+    "held_fixed": [
+     "Northeast scope_1388",
+     "linkedin_feed placement",
+     "$72 ad cap",
+     "CTA Open the starter exercise",
+     "media media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "decision_rule": "Prefer the arm with lower cost per first submitted review of passing agent change, provided its first_exercise_test_failure_rate stays at or below 12%; if the variant fails the secondary limit it cannot be chosen.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3213,
+  "output_tokens": 669
+ }
+}

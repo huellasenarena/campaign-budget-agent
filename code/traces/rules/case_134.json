@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_134  cutoff 2026-12-12  budget $135  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in confirmed free-gift claims. What can we claim and where could we repeat it? A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_142 (Greater London, facebook_feed): 66 outcomes for $506.16; qualifies\n- ad_148 in scope_142 (Greater London, facebook_feed): 150 outcomes for $506.16; qualifies\n\nADS:\n- ad_148: copy \"Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"See Details\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2432,
+  "output_tokens": 245
+ }
+}

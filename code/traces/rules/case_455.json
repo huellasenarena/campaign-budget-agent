@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_455  cutoff 2026-11-19  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_216 in scope_1301 (Hyderabad, facebook_feed): 93 outcomes for $509.04; qualifies\n- ad_217 in scope_1301 (Hyderabad, facebook_feed): 69 outcomes for $509.04; qualifies\n\nADS:\n- ad_216: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_217: copy \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_90: copy \"Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_917 ad_216 scope_1301 max $120.0 effective 2026-11-16: Preliminary slot spec superseded by the signed handoff. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.\n- ad-limit_921 ad_216 scope_1301 max $120.0 effective 2026-11-18: Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n- ad-limit_919 ad_217 scope_1301 max $120.0 effective 2026-11-16: Preliminary slot spec superseded by the signed handoff. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.\n- ad-limit_922 ad_217 scope_1301 max $120.0 effective 2026-11-18: Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_216",
+    "scope_id": "scope_1301",
+    "reason": "Signed trafficking handoff requires the offer explanation in Telugu body copy; ad_216 copy is English only, so it cannot be funded as served.",
+    "source": "ad-limit_921"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3129,
+  "output_tokens": 590
+ }
+}

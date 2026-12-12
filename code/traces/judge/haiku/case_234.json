@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_234 (cutoff 2026-02-07, decision deadline 2026-02-10)\nBudget $145; objective cost_per_outcome; success event verified_first_published_working_project; limit post_publish_verification_failure_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nBrief:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_789: West Coast, facebook_feed, First-time Lovable users checking whether their starter project works; ads that ran there: ad_113 (delivery_1526, $3220.4), ad_114 (delivery_1527, $2281.1)\nScope scope_787: Northeast, facebook_feed, First-time Lovable users checking whether their starter project works, cap $0\n  delivery_1522 ad_113 on 2025-11-26: $1207.7, 86035 impressions, 1840 clicks\n    outcome-report_3200 starter_project_created: 620 (reported 2025-11-29)\n    outcome-report_3201 verified_first_published_working_project: 190 (reported 2025-11-30)\n    secondary-report_1591 post_publish_verification_failure_rate: 40/620 (reported 2025-12-02)\n  delivery_1523 ad_114 on 2025-11-26: $1207.7, 92535 impressions, 2430 clicks\n    outcome-report_3202 starter_project_created: 945 (reported 2025-11-27)\n    outcome-report_3203 verified_first_published_working_project: 110 (reported 2025-11-30)\n    secondary-report_1592 post_publish_verification_failure_rate: 72/945 (reported 2025-12-01)\nScope scope_788: Northeast, facebook_feed, First-time Lovable users checking whether their starter project works, cap $145\n  delivery_1524 ad_113 on 2025-11-26: $1207.7, 86467 impressions, 2380 clicks\n    outcome-report_3204 starter_project_created: 890 (reported 2025-11-27)\n    outcome-report_3205 verified_first_published_working_project: 100 (reported 2025-11-30)\n    secondary-report_1593 post_publish_verification_failure_rate: 70/890 (reported 2025-12-03)\n  delivery_1525 ad_114 on 2025-11-26: $1207.7, 84370 impressions, 2740 clicks\n    outcome-report_3206 starter_project_created: 450 (reported 2025-11-27)\n    outcome-report_3207 verified_first_published_working_project: 230 (reported 2025-11-30)\n    secondary-report_1594 post_publish_verification_failure_rate: 30/450 (reported 2025-11-29)\nAd ad_113: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\nAd ad_114: \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_114\", \"scope\": {\"scope_id\": \"scope_788\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient qualified delivery for verified first published projects, and which breakdown matters; the answer is the Northeast scope at its $145 cap, because the plan counts cost per verified first published project as the primary measure. Ad_114 in the Northeast capped scope (scope_788) is the only ad funded, at $145 with 230 outcomes and $5.25 per outcome, and its 6.67% post-publish verification failure rate is within the 10% secondary limit. The Northeast breakdown matters because it is where the qualified results sit; the West Coast scope was excluded because it is not an eligible scope, so its spend cannot be backed. Ad_113 in the capped Northeast scope was not funded at $12.08 per outcome because the budget was used up by ads with a better primary metric. Ad_113 and ad_114 in the uncapped Northeast scope (scope_787) were also not funded for the same reason, with ad_113 at $6.36 per outcome and ad_114 at $10.98 per outcome. Ad_114 in the West Coast scope was excluded because that scope is not eligible. The full $145 is committed, so no budget is unspent. I cannot say what is blocking any further commitment beyond this, and no pending result is shown that would change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the Northeast capped scope as the place for the next spend and explains that the Northeast breakdown is where the qualified results sit, which is what was asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the funded scope and ad, the cost per verified first published project, and the breakdown that matters, as the request asked."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the uncapped Northeast ads (scope_787) were not funded because the budget went to better ads, but that scope has a $0 cap, which is the actual reason and is never mentioned."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one block at $145 in the capped Northeast scope, leaves nothing partial, uses only eligible scopes, and its 6.67% failure rate is within the 10% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_114 in scope_788 is correct and within the cap and failure limit, but the rationale misstates why the scope_787 ads were not funded by omitting their $0 cap, which could mislead the client about eligibility."
+ },
+ "usage": {
+  "input_tokens": 3351,
+  "output_tokens": 1666
+ }
+}

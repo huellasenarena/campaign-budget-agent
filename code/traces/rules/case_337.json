@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_337  cutoff 2026-02-21  budget $140  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in unique intended PDF downloads. What can we claim and where could we repeat it? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_24 in scope_144 (United States, linkedin_feed): 72 outcomes for $525.42; qualifies\n- ad_149 in scope_144 (United States, linkedin_feed): 156 outcomes for $525.42; qualifies\n\nADS:\n- ad_149: copy \"Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_24: copy \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_25: copy \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2427,
+  "output_tokens": 207
+ }
+}

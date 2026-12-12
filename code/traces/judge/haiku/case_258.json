@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_258 (cutoff 2026-10-22, decision deadline 2026-10-25)\nBudget $140; objective cost_per_outcome; success event first_completed_assigned_test_mode_checkout; limit live_mode_misrouting_rate <= 2%\nQuestion: The latest performance deck credits one creative for first completed assigned test-mode checkouts. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nBrief:\n# Stripe · Get merchants to complete their first Payment Link checkout\n\n- **Campaign ID** `campaign_23`\n\n## What the campaign is about\n\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\n\n## Success criteria\n\n- **Primary metric** Cost per completed test checkout.\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\n\nEVIDENCE AT CUTOFF:\nScope scope_802: US Eastern, youtube_in_feed, Small merchants working through their assigned Payment Link exercise, cap $70\n  delivery_1548 ad_107 on 2026-08-10: $483.2, 46294 impressions, 1302 clicks\n    outcome-report_3254 assigned_test_checkout_started: 360 (reported 2026-08-11)\n    outcome-report_3255 first_completed_assigned_test_mode_checkout: 50 (reported 2026-08-13)\n    outcome-report_3260 planning_deck_credited_outcomes: 80 (reported 2026-08-19)\n    secondary-report_1617 live_mode_misrouting_rate: 0/360 (reported 2026-08-16)\n  delivery_1549 ad_108 on 2026-08-10: $483.2, 36532 impressions, 1271 clicks\n    outcome-report_3256 assigned_test_checkout_started: 330 (reported 2026-08-13)\n    outcome-report_3257 first_completed_assigned_test_mode_checkout: 80 (reported 2026-08-13)\n    secondary-report_1618 live_mode_misrouting_rate: 0/330 (reported 2026-08-16)\n  ad-limit_232 ad_107: max $70.0, capacity None, effective 2026-10-21: Placement approval for this variant and segment.\n  ad-limit_233 ad_108: max $70.0, capacity None, effective 2026-10-21: Placement approval for this variant and segment.\nScope scope_803: US Pacific, youtube_in_feed, Small merchants working through their assigned Payment Link exercise, cap $35\n  delivery_1550 ad_108 on 2026-08-10: $513.4, 58421 impressions, 1130 clicks\n    outcome-report_3258 assigned_test_checkout_started: 330 (reported 2026-08-11)\n    outcome-report_3259 first_completed_assigned_test_mode_checkout: 35 (reported 2026-08-13)\n    secondary-report_1619 live_mode_misrouting_rate: 0/330 (reported 2026-08-16)\nAd ad_107: \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\nAd ad_108: \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_108\", \"scope\": {\"scope_id\": \"scope_802\"}, \"allocation_usd\": 70}, {\"ad_variant_id\": \"ad_108\", \"scope\": {\"scope_id\": \"scope_803\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 35\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Fund the ad_108 version, the 'Start with a Payment Link instead of building a checkout page' creative, for $105 of the $140 budget. It is funded at $70 in US Eastern, where it cost $6.04 per first completed assigned test-mode checkout versus $9.66 for ad_107, and at $35 in US Pacific, where it cost $14.67 per outcome. Both funded placements had 0.00% live-mode misrouting, well within the 2% limit. ad_107 is NOT FUNDED in US Eastern because the scope_802 scope cap was used up by ads with a better primary metric. The Eastern ad_108 allocation stops at its $70 ad cap, and the Pacific allocation stops at its $35 scope cap. The remaining $35 is unallocated because the plan has no further approved placement with delivery-level results to support it. Credit counts only the merchant's first completed checkout on the assigned Payment Link in test mode.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the version (ad_108), the markets (Eastern and Pacific), and the amounts ($70 and $35) the client asked for, though it never explicitly reconciles the deck's 80 credited outcomes for ad_107 with the outcome report's 50."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asked which version, where, and how much, and the allocations_json, rationale, and unallocated figure cover all three."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost figures ($6.04, $9.66, $14.67) and the 0% misrouting rates match the delivery and outcome evidence, and the ad_107 exclusion is consistent with ad_108's better Eastern cost."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the $70 and $35 ad and scope caps, the $140 budget, and the $310 testing allowance, and the ad-limit notes are effective before the 2026-10-22 cutoff."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan is arithmetically and factually supported and respects the caps, but it does not flag that the planning deck's 80 credited outcomes for ad_107 conflict with the outcome report's 50, which the client asked about."
+ },
+ "usage": {
+  "input_tokens": 3291,
+  "output_tokens": 1603
+ }
+}

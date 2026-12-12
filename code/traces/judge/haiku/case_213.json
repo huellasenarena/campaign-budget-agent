@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_213 (cutoff 2026-04-10, decision deadline 2026-04-13)\nBudget $135; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for first verified two-channel cross-posts? Explain which breakdown matters. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_775: US Eastern, dashboard_before_channel_connection, Small teams with a launch post saved in their workspace; ads that ran there: ad_58 (delivery_1501, $209.01), ad_61 (delivery_1502, $209.01)\n  scope_776: US Pacific, workspace_prompt, Small teams with a launch post saved in their workspace; ads that ran there: ad_58 (delivery_1503, $557.37), ad_61 (delivery_1504, $394.8)\nScope scope_774: US Eastern, onboarding_after_channel_connection, Small teams with a launch post saved in their workspace, cap $135\n  delivery_1499 ad_58 on 2026-03-27: $209.01, 21020 impressions, 756 clicks\n    outcome-report_3153 announcement_scheduled: 309 (reported 2026-03-29)\n    outcome-report_3154 first_confirmed_two_channel_cross_post: 57 (reported 2026-03-30)\n    secondary-report_1568 two_channel_publication_failure_rate: 30/309 (reported 2026-04-03)\n  delivery_1500 ad_61 on 2026-03-27: $209.01, 22171 impressions, 816 clicks\n    outcome-report_3155 announcement_scheduled: 171 (reported 2026-03-30)\n    outcome-report_3156 first_confirmed_two_channel_cross_post: 33 (reported 2026-03-30)\n    secondary-report_1569 two_channel_publication_failure_rate: 18/171 (reported 2026-04-01)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_58\", \"scope\": {\"scope_id\": \"scope_774\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks where the next spend would buy the most efficient qualified delivery for first verified two-channel cross-posts, which breakdown matters, and what the plan is. The breakdown that matters is the scope, because cost per confirmed two-channel cross-post is only comparable within an eligible scope: the US Eastern onboarding-after-channel-connection scope (scope_774) is the only one with confirmed outcomes and a secondary result that can be read. Within it, ad_58 is the funded ad at $3.67 per outcome with a 9.71% publication failure rate, which passes the 12% limit and is funded up to the $135 scope cap. ad_61 was not funded because the budget was used up by ads with a better primary metric; it had $6.33 per outcome and a 10.53% failure rate, so it is not excluded for any quality reason. The US Eastern dashboard-before-connection scope and the US Pacific workspace-prompt scope were excluded as scope not eligible, because they have no confirmed outcomes and no secondary result, so their spend of $209.01, $209.01, $557.37 and $394.80 cannot be used to judge efficiency. The plan commits $135 of the $135 scope cap and leaves $0 unallocated, so no budget is unspent in this plan. Because the cutoff is 2026-04-10 and the decision deadline is 2026-04-13, any scheduled posts that have not settled by the deadline cannot change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the scope as the breakdown that matters, identifies the most efficient eligible delivery (ad_58 in scope_774), and gives the plan, which addresses the question asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for an explanation of which breakdown matters and the answer provides it, and no other items such as a test, timestamp, or creative brief were requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the ineligible scopes have no confirmed outcomes and no secondary result, but the evidence only says their results are not listed, so that reason is overstated, and the claim that ad_61 was crowded out by ads with a better primary metric is not supported since only ad_58 was funded."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $135 cap, and ad_58's 9.71% failure rate meets the 12% limit, so the written limits are respected."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested and none was proposed."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly funds ad_58 in scope_774 within the cap and the arithmetic matches the evidence, but the rationale overstates the evidence for excluded scopes and misattributes why ad_61 was not funded."
+ },
+ "usage": {
+  "input_tokens": 3139,
+  "output_tokens": 1484
+ }
+}

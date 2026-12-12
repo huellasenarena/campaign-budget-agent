@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_544 (cutoff 2026-07-15, decision deadline 2026-07-18)\nBudget $150; objective cost_per_outcome; success event retained_eligible_soundgear_clips_order; limit eligible_soundgear_clips_return_rate <= 10%\nQuestion: Which additional spend can we actually use for retained Soundgear Clips orders before the next operating cutoff? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nBrief:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_1006: California, instagram_reels, Open-ear shoppers comparing earbuds for work calls, cap none\n  delivery_1847 ad_117 on 2026-06-27: $689.5, 65457 impressions, 1223 clicks\n    outcome-report_3881 soundgear_order_placed: 486 (reported 2026-06-29)\n    outcome-report_3882 retained_eligible_soundgear_clips_order: 147 (reported 2026-07-04)\n    secondary-report_1916 eligible_soundgear_clips_return_rate: 36/486 (reported 2026-07-05)\n  ad-limit_418 ad_117: max $150.0, capacity None, effective 2026-07-09: Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.\n  ad-limit_419 ad_117: max $150.0, capacity None, effective 2026-07-14: Updated operations approval for Soundgear Clips stock in the eligible delivery zone. Availability is local and cannot be transferred.\n  ad-limit_420 ad_117: max $150.0, capacity None, effective 2026-07-19: Next release for Soundgear Clips stock in the eligible delivery zone.\nScope scope_1007: Florida, instagram_reels, Open-ear shoppers comparing earbuds for work calls, cap none\n  delivery_1848 ad_118 on 2026-06-27: $689.5, 51449 impressions, 862 clicks\n    outcome-report_3883 soundgear_order_placed: 294 (reported 2026-06-28)\n    outcome-report_3884 retained_eligible_soundgear_clips_order: 105 (reported 2026-07-04)\n    secondary-report_1917 eligible_soundgear_clips_return_rate: 14/294 (reported 2026-07-08)\n  ad-limit_421 ad_118: max $75.0, capacity None, effective 2026-07-14: Approved local backup capacity.\nAd ad_117: \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\nAd ad_118: \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_117\", \"scope\": {\"scope_id\": \"scope_1006\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks which additional spend can be used for retained Soundgear Clips orders before the next operating cutoff, so the plan commits the full $150 to ad_117 in California, which delivers $4.69 per retained order against $6.57 for ad_118 in Florida, and its 7.41% return rate is within the 10% limit. The breakdown that matters is cost per retained order by ad and state, because that comparison decided funding. Ad_118 in Florida received no money because the budget was used up by ads with a better primary metric, even though its 4.76% return rate also passed the limit and its $75 local backup cap was approved. Spend that can be committed today is $150, since ad-limit_419 caps ad_117 at that amount, and the $0 unallocated balance means there is no further room in this plan. The next release, ad-limit_420, takes effect on 2026-07-19, after the 2026-07-18 decision deadline, so it cannot change today's booking, and availability in the local zone cannot be transferred.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which spend is usable before the cutoff ($150 from ad-limit_419, with the 2026-07-19 release excluded) and addresses retained-order cost as asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for the usable spend before cutoff, and the answer states the $150 figure and explains the later release, so nothing explicit is missing."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "Cost per retained order ($4.69 vs $6.57) and return rates (7.41%, 4.76%) match the evidence (689.5/147 and 689.5/105, 36/486 and 14/294), and the stated caps match the ad-limit notes."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books only $150 on ad_117, within the ad-limit_419 cap, does not use the 2026-07-19 release, and respects the non-transferable local availability note."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "pass",
+  "summary": "The plan commits the usable $150 to the California ad with the lower cost per retained order and a passing return rate, and it correctly excludes the post-deadline release and the non-transferable local availability; all claims agree with the evidence."
+ },
+ "usage": {
+  "input_tokens": 3170,
+  "output_tokens": 449
+ }
+}

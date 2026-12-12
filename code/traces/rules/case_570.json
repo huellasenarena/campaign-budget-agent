@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_570  cutoff 2026-06-04  budget $130  objective cost_per_outcome\n\nQUESTION:\nCan we fill Seattle’s pickup placement without commissioning a new asset? Confirm which current version meets the signed placement note, even if the other version has more creative evidence. Suggest one wording change if we test this placement later. Count one first fulfilled paid app order per attributed new install.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_1335 (Seattle, facebook_feed): 104 outcomes for $732.08; qualifies\n- ad_12 in scope_1335 (Seattle, facebook_feed): 104 outcomes for $732.08; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n- ad_146: copy \"Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_631 ad_12 scope_1335 max $130.0 effective 2026-05-31: The preliminary quote assumed a motion placement that would show the app selector.\n- ad-limit_632 ad_12 scope_1335 max $130.0 effective 2026-06-03: Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.\n- ad-limit_634 ad_13 scope_1335 max $130.0 effective 2026-05-31: The preliminary quote assumed a motion placement that would show the app selector.\n- ad-limit_635 ad_13 scope_1335 max $130.0 effective 2026-06-03: Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_1335",
+    "reason": "Placement is caption-only and the sign-off says to send no attached image or video; ad_13 has a video file.",
+    "source": "ad-limit_635"
+   },
+   {
+    "ad_id": "ad_146",
+    "scope_id": "scope_1335",
+    "reason": "Placement is caption-only and the sign-off says to send no attached image or video; ad_146 has a video file.",
+    "source": "ad-limit_632"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2739,
+  "output_tokens": 811
+ }
+}

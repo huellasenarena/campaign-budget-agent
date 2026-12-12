@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_395  cutoff 2026-11-21  budget $120  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_85 in scope_530 (Hyderabad, facebook_feed): 221 outcomes for $826.54; already excluded: secondary 11.0% fails <= 10%\n- ad_86 in scope_530 (Hyderabad, facebook_feed): 156 outcomes for $826.54; qualifies\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2366,
+  "output_tokens": 249
+ }
+}

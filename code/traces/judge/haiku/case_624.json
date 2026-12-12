@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_624 (cutoff 2026-07-17, decision deadline 2026-07-20)\nBudget $150; objective cost_per_outcome; success event retained_eligible_soundgear_clips_order; limit eligible_soundgear_clips_return_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nBrief:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1075: California, facebook_feed, JBL shoppers who opened the clips fit guide; ads that ran there: ad_117 (delivery_1951, $1059.12), ad_118 (delivery_1952, $1059.12)\n  scope_1076: Florida, facebook_feed, JBL shoppers who opened the clips fit guide; ads that ran there: ad_117 (delivery_1953, $2824.44), ad_118 (delivery_1954, $2000.64)\nScope scope_1074: California, facebook_feed, JBL shoppers who opened the clips fit guide, cap $150\n  delivery_1949 ad_117 on 2026-02-01: $1059.12, 76533 impressions, 2569 clicks\n    outcome-report_4096 soundgear_order_placed: 945 (reported 2026-02-02)\n    outcome-report_4097 retained_eligible_soundgear_clips_order: 180 (reported 2026-02-08)\n    secondary-report_2018 eligible_soundgear_clips_return_rate: 72/945 (reported 2026-02-09)\n  delivery_1950 ad_118 on 2026-02-01: $1059.12, 94254 impressions, 2871 clicks\n    outcome-report_4098 soundgear_order_placed: 1020 (reported 2026-02-03)\n    outcome-report_4099 retained_eligible_soundgear_clips_order: 84 (reported 2026-02-08)\n    secondary-report_2019 eligible_soundgear_clips_return_rate: 84/1020 (reported 2026-02-08)\nAd ad_117: \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\nAd ad_118: \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_117\", \"scope\": {\"scope_id\": \"scope_1074\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The breakdown that matters is geography and scope: only the California scope_1074 delivery is eligible for funding, and Florida and scope_1075 were excluded as not eligible. Within that scope, ad_117 produced 180 confirmed retained Soundgear Clips orders at $5.88 each, with a 7.62% return rate that stays under your 10% limit, so it receives the full $150 budget. Ad_118 in the same scope had 84 confirmed retained orders at $12.61 each with an 8.24% return rate, which passes the limit but has a worse cost per order, so it was not funded because the budget was used up by ads with a better primary metric. The full $150 is committed today, so nothing is left unspent. The Florida and scope_1075 ads received no money because their scopes are not eligible under the plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The agent answers where to spend for the most efficient qualified retained Soundgear Clips orders by comparing ads within the eligible California scope and explains the geography/scope breakdown that matters."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation answer, an explanation of the breakdown that matters, and the retained-order count definition, and the answer covers these without requesting extra items like a test or creative brief."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "Figures match evidence: ad_117 180 retained orders at $1059.12 gives about $5.88, ad_118 84 orders gives about $12.61, return rates 72/945=7.62% and 84/1020=8.24%, and the Florida and scope_1075 exclusions are correct."
+  },
+  "constraints_respected": {
+   "verdict": "na",
+   "note": "No explicit written rules beyond the budget, eligibility and 10% return-rate limit, which the allocation respects."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation of the full $150 to ad_117 in the eligible California scope is well supported by the retained-order cost and return-rate evidence, with only a minor gap in the rationale's wording about why ad_118 lost."
+ },
+ "usage": {
+  "input_tokens": 3009,
+  "output_tokens": 453
+ }
+}

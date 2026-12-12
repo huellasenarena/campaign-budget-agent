@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_285 (cutoff 2026-06-21, decision deadline 2026-06-24)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%; value per outcome $42.0, incentive $0\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1212: New York, facebook_feed, Audio shoppers comparing available Coastal Collection colors; ads that ran there: ad_123 (delivery_2147, $772.2)\n  scope_1214: Massachusetts, facebook_feed, Audio shoppers comparing available Coastal Collection colors; ads that ran there: ad_124 (delivery_2146, $963)\nScope scope_1213: New York, facebook_feed, Audio shoppers comparing available Coastal Collection colors, cap $155\n  delivery_2144 ad_123 on 2026-06-10: $817.8, 65940 impressions, 1590 clicks\n    outcome-report_4502 coastal_order_placed: 374 (reported 2026-06-11)\n    outcome-report_4508 outbound_click: 1590 (reported 2026-06-11)\n    outcome-report_4503 retained_eligible_coastal_collection_order: 190 (reported 2026-06-18)\n    secondary-report_2188 coastal_collection_return_rate: 17/374 (reported 2026-06-18)\n  delivery_2145 ad_124 on 2026-06-10: $817.8, 69226 impressions, 1665 clicks\n    outcome-report_4504 coastal_order_placed: 441 (reported 2026-06-11)\n    outcome-report_4505 retained_eligible_coastal_collection_order: 150 (reported 2026-06-18)\n    secondary-report_2189 coastal_collection_return_rate: 28/441 (reported 2026-06-17)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_123\", \"scope\": {\"scope_id\": \"scope_1213\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the past campaign report is a usable benchmark for this client, and the answer is not yet: it is a different reporting extract, so we used delivery_2147 as the reference for this review, and the plan rests on the current funded metrics rather than on the stronger-looking past numbers. For spend, the goal is net contribution from retained Coastal Collection orders, so the plan puts the full $155 into ad_123 in New York (scope_1213), which has the lower cost per outcome at $4.30 and a secondary return rate of 4.55%, within the 8% limit. The New York ad_124 was not funded because the budget was used up by ads with a better primary metric, and the Massachusetts ad_124 and the ad_123 New York scope_1212 were excluded because their scope was not eligible, with no confirmed outcomes and no secondary figure. Because all $155 is committed to funded ads, no budget is left unspent, and no pending result can change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses both parts of the question: whether the past report is a usable benchmark (not yet, with delivery_2147 as reference) and where to spend for net contribution from retained orders."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a benchmark judgment and a spend allocation, and the answer gives both."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $4.30 cost per outcome (817.8/190) and 4.55% return rate (17/374) match the evidence, and the exclusions of scope_1212 and scope_1214 are correctly grounded in their ineligibility."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $155 goes to scope_1213, which matches its $155 cap, and the spend stays within the budget and testing rules."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and figures are accurate and the constraints hold, but the rationale does not clearly identify delivery_2147 as the ineligible scope_1212 ad_123 spend, and it says ad_124 was unfunded because the budget went to ads with a better primary metric when only one ad was funded."
+ },
+ "usage": {
+  "input_tokens": 3100,
+  "output_tokens": 1700
+ }
+}

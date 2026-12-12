@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_297  cutoff 2026-05-08  budget $160  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_831 (Northeast, facebook_feed): 238 outcomes for $1494.22; qualifies\n- ad_128 in scope_831 (Northeast, facebook_feed): 126 outcomes for $1494.22; qualifies\n- ad_127 in scope_832 (Northeast, facebook_feed): 112 outcomes for $1494.22; qualifies\n- ad_128 in scope_832 (Northeast, facebook_feed): 294 outcomes for $1494.22; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2454,
+  "output_tokens": 246
+ }
+}

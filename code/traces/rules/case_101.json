@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_101  cutoff 2026-07-24  budget $135  objective cost_per_outcome\n\nQUESTION:\nLA store ops has sent the final pickup availability note for CHAGEE. Which image can we put into the placement today, and what visual element should carry over to a refresh? Use the current cancellation review as well. A paid order counts once after a shop fulfills the featured tiramisu drink.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_1113 (Los Angeles, facebook_feed): 161 outcomes for $709.17; qualifies\n- ad_101 in scope_1113 (Los Angeles, facebook_feed): 161 outcomes for $709.17; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n- ad_106: copy \"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\" CTA \"Learn More\" media media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_652 ad_101 scope_1113 max $135.0 effective 2026-07-20: Preliminary art request was for a matcha comparison card, subject to pickup inventory.\n- ad-limit_653 ad_101 scope_1113 max $135.0 effective 2026-07-23: Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.\n- ad-limit_649 ad_102 scope_1113 max $135.0 effective 2026-07-20: Preliminary art request was for a matcha comparison card, subject to pickup inventory.\n- ad-limit_650 ad_102 scope_1113 max $135.0 effective 2026-07-23: The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2920,
+  "output_tokens": 1478
+ }
+}

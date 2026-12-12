@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_19  cutoff 2026-07-07  budget $182  objective cost_per_outcome\n\nQUESTION:\nAmazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_81 in scope_28 (Chicago, facebook_feed): 22 outcomes for $58; already excluded: secondary 18.5% fails <= 7%\n- ad_82 in scope_28 (Chicago, facebook_feed): 20 outcomes for $63; qualifies\n- ad_84 in scope_28 (Chicago, facebook_feed): 16 outcomes for $56; already excluded: secondary pending or missing\n- ad_83 in scope_28 (Chicago, facebook_feed): 14 outcomes for $78; qualifies\n- ad_81 in scope_74 (Atlanta, facebook_feed): 22 outcomes for $80; already excluded: secondary 18.5% fails <= 7%\n- ad_82 in scope_74 (Atlanta, facebook_feed): 20 outcomes for $69; qualifies\n- ad_84 in scope_74 (Atlanta, facebook_feed): 17 outcomes for $54; already excluded: secondary pending or missing\n- ad_83 in scope_74 (Atlanta, facebook_feed): 15 outcomes for $73; qualifies\n\nADS:\n- ad_81: copy \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_82: copy \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n- ad_83: copy \"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_84: copy \"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_28",
+    "reason": "Amazon Grocery is out of Chicago delivery slots per the request text",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_83",
+    "scope_id": "scope_28",
+    "reason": "Amazon Grocery is out of Chicago delivery slots per the request text",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2925,
+  "output_tokens": 990
+ }
+}

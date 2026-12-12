@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_534  cutoff 2026-08-29  budget $120  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2308 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_1331 (Texas, facebook_feed): 90 outcomes for $678.9; qualifies\n- ad_132 in scope_1331 (Texas, facebook_feed): 70 outcomes for $678.9; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2357,
+  "output_tokens": 289
+ }
+}

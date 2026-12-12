@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_642  cutoff 2026-10-24  budget $140  objective cost_per_outcome\n\nQUESTION:\nStripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_107 in scope_1462 (US Eastern, facebook_feed): 14 outcomes for $112.7; qualifies\n- ad_191 in scope_1462 (US Eastern, facebook_feed): 28 outcomes for $112.7; already excluded: secondary pending or missing\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n- ad_191: copy \"Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2670,
+  "output_tokens": 579
+ }
+}

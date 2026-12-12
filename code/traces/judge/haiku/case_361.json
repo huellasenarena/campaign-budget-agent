@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_361 (cutoff 2026-11-21, decision deadline 2026-11-24)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_514: Pune, facebook_feed, First-time Flipkart customers checking the offer against their postcode; ads that ran there: ad_85 (delivery_1097, $885.72)\nScope scope_513: Hyderabad, facebook_feed, First-time Flipkart customers checking the offer against their postcode, cap $120\n  delivery_1095 ad_85 on 2026-09-29: $708.62, 141602 impressions, 3061 clicks\n    outcome-report_2275 first_app_order_started: 873 (reported 2026-10-02)\n    outcome-report_2276 first_paid_delivered_eligible_app_order: 187 (reported 2026-10-04)\n    secondary-report_1164 first_order_delivery_failure_rate: 87/870 (reported 2026-10-03)\n  delivery_1096 ad_86 on 2026-09-29: $708.62, 192008 impressions, 5481 clicks\n    outcome-report_2277 first_app_order_started: 1100 (reported 2026-10-02)\n    outcome-report_2278 first_paid_delivered_eligible_app_order: 132 (reported 2026-10-04)\n    secondary-report_1165 first_order_delivery_failure_rate: 88/1100 (reported 2026-10-03)\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_513\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which creative should get the next $120 for first paid, delivered, eligible app orders with delivery failures capped at 10%. The plan gives the full $120 to ad_85 in Hyderabad, which cost $3.79 per outcome and had a 10.00% first-order delivery failure rate, so it meets the cap exactly. ad_86 in Hyderabad was not funded because the budget was used up by ads with a better primary metric; it had a lower failure rate at 8.00% but a higher cost of $5.37 per outcome. ad_85 in Pune was excluded because its scope is not eligible, and its secondary metric is missing. No budget is unspent, since the full $120 is allocated to ad_85 in Hyderabad. No written rules changed the plan beyond these metric results, and no result is pending that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly names the creative (ad_85 in Hyderabad) that gets the next $120 under the first paid delivered eligible order objective and the 10% failure cap."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only which creative earns the next $120, so no extra items such as a test, timestamp, or creative brief were required."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: ad_85 is $708.62/187 = $3.79 per outcome with 87/870 = 10.00% failure, and ad_86 is $5.37 per outcome with 8.00% failure, so the comparison agrees with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $120 goes to one eligible Hyderabad scope with a cap of $120, the 10.00% failure rate meets the <= 10% limit, and the Pune scope is correctly excluded as ineligible."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so there is no test design to grade."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation is correct and well supported, with all figures matching the evidence. The only gap is the wording that ad_86 was passed over because budget went to ads with a better primary metric, when only one ad was funded, which slightly muddies the reasoning."
+ },
+ "usage": {
+  "input_tokens": 2907,
+  "output_tokens": 1212
+ }
+}

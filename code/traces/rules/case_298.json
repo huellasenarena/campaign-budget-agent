@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_298  cutoff 2026-05-13  budget $150  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_33 in scope_477 (Mumbai, instagram_feed): None outcomes for $115.66; already excluded: no confirmed outcome by cutoff\n- ad_34 in scope_477 (Mumbai, instagram_feed): 13 outcomes for $115.66; qualifies\n\nADS:\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_101 ad_34 scope_477 max $75.0 effective 2026-05-12: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2711,
+  "output_tokens": 332
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_135 (cutoff 2026-04-09, decision deadline 2026-04-12)\nBudget $135; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: The client asks why announcements scheduled and the final result disagree. Where should the next $135 go? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_385: Sydney, composer_setup_prompt, New workspaces preparing a first announcement for two channels; ads that ran there: ad_58 (delivery_900, $388.88)\nScope scope_384: US Eastern, composer_setup_prompt, New workspaces preparing a first announcement for two channels, cap $135\n  delivery_898 ad_58 on 2026-02-11: $388.88, 42903 impressions, 1363 clicks\n    outcome-report_1822 announcement_scheduled: 384 (reported 2026-02-13)\n    outcome-report_1823 first_confirmed_two_channel_cross_post: 92 (reported 2026-02-14)\n    outcome-report_1826 first_confirmed_two_channel_cross_post: 52 (reported 2026-02-21)\n    secondary-report_967 two_channel_publication_failure_rate: 36/384 (reported 2026-02-14)\n  delivery_899 ad_61 on 2026-02-11: $388.88, 41322 impressions, 1423 clicks\n    outcome-report_1824 announcement_scheduled: 344 (reported 2026-02-12)\n    outcome-report_1825 first_confirmed_two_channel_cross_post: 68 (reported 2026-02-14)\n    secondary-report_968 two_channel_publication_failure_rate: 32/344 (reported 2026-02-17)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_61\", \"scope\": {\"scope_id\": \"scope_384\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked why scheduled announcements and the final result disagree; the reports show scheduling is not the same as confirmed live publication on both channels, and only the confirmed two-channel cross-post counts as a success. The full $135 goes to ad_61 in US Eastern, which had the lower cost per confirmed outcome at $5.72 versus $7.48 for ad_58 there, and its 9.30% publication failure rate stays under the 12% limit. ad_58 in US Eastern was NOT FUNDED because the budget was used up by ads with a better primary metric. ad_58 in Sydney was EXCLUDED because its scope is not eligible. Nothing is unspent: the $0 unallocated balance means the full $135 is committed. Because the Sydney ad is ineligible and the scope rules shaped the plan, that spend cannot count toward the result.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale explains why scheduled counts differ from confirmed two-channel results and states where the $135 goes, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for an explanation of the disagreement and a budget placement, and both are given, with no other items requested."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures ($5.72 vs $7.48 cost per outcome, 9.30% failure rate, Sydney ineligibility) match the evidence, though the claim that ad_58 was unfunded because the budget went to ads with a better metric is loosely worded since only one ad was funded, and the ad_58 cost uses a later 2026-02-21 report while ad_61 uses the 2026-02-14 report."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $135 allocation fits the scope_384 cap, stays within the testing allowance, and does not fund the ineligible Sydney scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan answers the client's question and respects the written constraints, with only minor wording looseness about why ad_58 was unfunded and a mismatch in report maturity between the two compared ads."
+ },
+ "usage": {
+  "input_tokens": 2860,
+  "output_tokens": 1267
+ }
+}

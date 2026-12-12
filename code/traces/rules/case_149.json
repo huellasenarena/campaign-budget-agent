@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_149  cutoff 2026-08-25  budget $120  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_393 (Texas, linkedin_feed): 19 outcomes for $110.51; qualifies\n- ad_132 in scope_393 (Texas, linkedin_feed): 10 outcomes for $110.51; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_86 ad_132 scope_393 max $60.0 effective 2026-08-24: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 8,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2429,
+  "output_tokens": 444
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_396  cutoff 2026-08-20  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_46 in scope_898 (Northeast, linkedin_feed): 133 outcomes for $478.38; qualifies\n- ad_47 in scope_898 (Northeast, linkedin_feed): 91 outcomes for $478.38; qualifies\n- ad_47 in scope_899 (West Coast, linkedin_feed): 70 outcomes for $508.27; qualifies\n\nADS:\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_318 ad_46 scope_898 max $60.0 effective 2026-08-19: Placement approval for this variant and segment.\n- ad-limit_319 ad_47 scope_898 max $60.0 effective 2026-08-19: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2546,
+  "output_tokens": 413
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_485 (cutoff 2026-08-23, decision deadline 2026-08-26)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2286 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1314: Northeast, facebook_feed, Data center architects sizing DGX capacity; ads that ran there: ad_46 (delivery_2286, $362.44)\n  scope_1316: West Coast, facebook_feed, Data center architects sizing DGX capacity; ads that ran there: ad_47 (delivery_2285, $452)\nScope scope_1315: Northeast, facebook_feed, Data center architects sizing DGX capacity, cap $120\n  delivery_2283 ad_46 on 2026-08-12: $383.76, 32568 impressions, 444 clicks\n    outcome-report_4794 guide_form_submitted: 147 (reported 2026-08-13)\n    outcome-report_4800 outbound_click: 444 (reported 2026-08-13)\n    outcome-report_4795 unique_confirmed_ai_factory_guide_download: 80 (reported 2026-08-15)\n    secondary-report_2305 failed_guide_delivery_rate: 6/147 (reported 2026-08-17)\n  delivery_2284 ad_47 on 2026-08-12: $383.76, 31386 impressions, 800 clicks\n    outcome-report_4796 guide_form_submitted: 196 (reported 2026-08-13)\n    outcome-report_4797 unique_confirmed_ai_factory_guide_download: 64 (reported 2026-08-15)\n    secondary-report_2306 failed_guide_delivery_rate: 12/196 (reported 2026-08-15)\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_1315\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We could not use the past campaign report as a benchmark because it is not among the evidence available for this review, so the plan rests only on this campaign's delivery and outcome reports through the cutoff. The Northeast facebook_feed scope (scope_1315) is the breakdown that matters, because it is the only scope where an ad produced confirmed guide downloads that met the secondary limit. The full $120 is committed today to ad_46 in Northeast (scope_1315), at $4.80 per unique confirmed download with a 4.08% failed guide delivery rate, which is within the 8% limit. ad_47 in Northeast (scope_1315) was not funded: the budget was used up by ads with a better primary metric, even though its 6.12% failed delivery rate is within the limit. ad_46 in scope_1314 was excluded because that scope is not eligible, and ad_47 in West Coast was excluded for the same reason, so no money is unspent and $0 is unallocated. No pending result is named in the evidence, so nothing outstanding could change today's booking. The brief's $800 total budget is not what this plan allocates; the plan covers the $120 case budget.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses both parts of the question: it says the past report cannot serve as a benchmark and recommends where to spend the $120 for confirmed downloads."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a spend recommendation and a benchmark judgment, and the answer gives both, with cost per download and failed-delivery rates for the funded ad."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that scope_1315 is the only scope where an ad met the secondary limit is unsupported because results for the ineligible scopes are not listed in the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one block of $120 to one ad in the eligible scope, stays under the 8% failed-delivery limit, and does not fund ineligible scopes."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed in the answer."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation of $120 to ad_46 in scope_1315 is supported by the per-download and failed-delivery figures, which check out. The main gap is the unsupported 'only scope' claim, which overstates what the evidence shows about the ineligible scopes but does not change the funding decision."
+ },
+ "usage": {
+  "input_tokens": 3140,
+  "output_tokens": 1503
+ }
+}

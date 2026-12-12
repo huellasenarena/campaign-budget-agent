@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_114 (cutoff 2026-07-01, decision deadline 2026-07-05)\nBudget $160; objective cost_per_outcome; success event fulfilled_eligible_first_grocery_order; limit substitution_rate <= 10%\nQuestion: Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.\n\nBrief:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nEVIDENCE AT CUTOFF:\nScope scope_372: Atlanta, instagram_reels, New grocery customers who opened the delivery postcode checker, cap $160\n  delivery_880 ad_81 on 2026-06-20: $114.08, 8027 impressions, 139 clicks\n    outcome-report_1779 first_grocery_cart_started: 76 (reported 2026-06-21)\n    outcome-report_1782 fulfilled_eligible_first_grocery_order: pending, settles 2026-06-30 (reported 2026-06-28)\n    outcome-report_1783 fulfilled_eligible_first_grocery_order: 21 (reported 2026-07-01)\n    secondary-report_949 substitution_rate: 6/76 (reported 2026-06-24)\n  delivery_881 ad_82 on 2026-06-20: $114.08, 11054 impressions, 307 clicks\n    outcome-report_1780 first_grocery_cart_started: 93 (reported 2026-06-22)\n    outcome-report_1781 fulfilled_eligible_first_grocery_order: 12 (reported 2026-06-24)\n    secondary-report_950 substitution_rate: 7/93 (reported 2026-06-24)\n  ad-limit_80 ad_82: max $80.0, capacity None, effective 2026-06-30: Current approved ceiling for this delivery line.\nAd ad_81: \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\nAd ad_82: \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_81\", \"scope\": {\"scope_id\": \"scope_372\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, you can commit the full $160 today to ad_81 in Atlanta on Instagram Reels, which is the plan's only funded option. It has 21 confirmed outcomes, clearing your minimum of 10 before funding, at $5.43 per fulfilled first grocery order, and its substitution rate of 7.89% is within your 10% limit. The only other ad tested in this scope, ad_82, was NOT FUNDED because the budget was used up by ads with a better primary metric. Its ad-level ceiling is also $80 under the approved limit effective 2026-06-30, and it has 12 confirmed outcomes at $9.51 per order with a 7.53% substitution rate. No budget is left unspent: the full $160 is allocated, with $0 unallocated. No written exclusions, caps or blocks shaped the plan beyond the ad-level ceiling noted above.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the last $160 can be committed today and identifies the option that clears the 10-outcome threshold."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the allocation, the cost per fulfilled order, the substitution check, and the unallocated amount, which covers what the request asks for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale calls ad_81's 21 outcomes 'confirmed' without mentioning that outcome-report_1782 for ad_81 is still pending, so the confirmed count is overstated relative to the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the $160 scope cap, does not fund ad_82 above its $80 ad-limit ceiling, and keeps substitution under 10%."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan answers the question and its arithmetic and constraints check out, but it presents ad_81's 21 outcomes as fully confirmed without noting the pending fulfilled report for the same ad, a gap the client should know about before committing."
+ },
+ "usage": {
+  "input_tokens": 2934,
+  "output_tokens": 1673
+ }
+}

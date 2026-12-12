@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_28  cutoff 2026-05-18  budget $177  objective cost_per_outcome\n\nQUESTION:\nHershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_22 (Midwest, facebook_feed): 23 outcomes for $64; already excluded: secondary 17.9% fails <= 9%\n- ad_128 in scope_22 (Midwest, facebook_feed): 20 outcomes for $82; qualifies\n- ad_130 in scope_22 (Midwest, facebook_feed): 15 outcomes for $67; already excluded: secondary pending or missing\n- ad_129 in scope_22 (Midwest, facebook_feed): 13 outcomes for $62; qualifies\n- ad_128 in scope_81 (Northeast, facebook_feed): 22 outcomes for $82; already excluded: secondary 18.5% fails <= 9%\n- ad_127 in scope_81 (Northeast, facebook_feed): 20 outcomes for $54; qualifies\n- ad_130 in scope_81 (Northeast, facebook_feed): 17 outcomes for $51; already excluded: secondary pending or missing\n- ad_129 in scope_81 (Northeast, facebook_feed): 14 outcomes for $69; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n- ad_129: copy \"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n- ad_130: copy \"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2865,
+  "output_tokens": 524
+ }
+}

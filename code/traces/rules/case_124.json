@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_124  cutoff 2026-02-04  budget $145  objective cost_per_outcome\n\nQUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_113 in scope_381 (Northeast, linkedin_feed): 0 outcomes for $383.05; already excluded: zero outcomes\n- ad_114 in scope_381 (Northeast, linkedin_feed): 50 outcomes for $454.85; qualifies\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_83 ad_114 scope_381 max $72.0 effective 2026-02-03: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2441,
+  "output_tokens": 429
+ }
+}

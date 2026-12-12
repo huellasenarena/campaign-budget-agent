@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_332  cutoff 2026-08-19  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $105. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_46 in scope_1411 (Northeast, facebook_feed): 96 outcomes for $464.12; qualifies\n- ad_47 in scope_1412 (West Coast, facebook_feed): 72 outcomes for $464.12; qualifies\n\nADS:\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_545 ad_46 scope_1411 max $82.0 effective 2026-08-12: Earlier provisional allocation limit.\n- ad-limit_546 ad_46 scope_1411 max $70.0 effective 2026-08-18: Current signed spend clearance for this placement.\n- ad-limit_548 ad_46 scope_1411 max $120.0 effective 2026-08-23: Next allocation window after the current booking closes.\n- ad-limit_547 ad_47 scope_1412 max $50.0 effective 2026-08-18: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_46",
+     "ad_47"
+    ],
+    "scope_ids": [
+     "scope_1411",
+     "scope_1412"
+    ],
+    "max_usd": 105.0,
+    "source": "question: shared cap published and effective 2026-08-18 ($105), the latest effective on or before cutoff 2026-08-19"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2719,
+  "output_tokens": 517
+ }
+}

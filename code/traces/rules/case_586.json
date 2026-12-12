@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_586  cutoff 2026-04-24  budget $155  objective max_confirmed_outcomes\n\nQUESTION:\nThe Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_638 (Greater London, instagram_stories): 96 outcomes for $454.8; qualifies\n- ad_76 in scope_638 (Greater London, instagram_stories): 120 outcomes for $454.8; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_729 ad_75 scope_638 max $145.0 effective 2026-04-21: Earlier provisional booking quote. The signed quote supersedes it.\n- ad-limit_728 ad_75 scope_638 max $139.0 effective 2026-04-23: Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n- ad-limit_730 ad_76 scope_638 max $73.0 effective 2026-04-23: Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "most_outcomes",
+   "options": [
+    {
+     "ad_id": "ad_75",
+     "scope_id": "scope_638",
+     "limit_id": "ad-limit_728",
+     "amount_usd": 139.0
+    },
+    {
+     "ad_id": "ad_76",
+     "scope_id": "scope_638",
+     "limit_id": "ad-limit_730",
+     "amount_usd": 73.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2729,
+  "output_tokens": 420
+ }
+}

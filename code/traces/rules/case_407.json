@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_407  cutoff 2026-12-18  budget $125  objective net_value\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_50 in scope_1279 (Northeast, instagram_feed): 77 outcomes for $686.49; qualifies\n- ad_51 in scope_1279 (Northeast, instagram_feed): 77 outcomes for $686.49; qualifies\n\nADS:\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n- ad_53: copy \"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1279",
+    "reason": "Placement approval requires shipped creative to use Country Home play-focused creative; ad_50 features the Cozy Cottage playset and its media file is calico-critters-cozy-cottage, not Country Home.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2493,
+  "output_tokens": 551
+ }
+}

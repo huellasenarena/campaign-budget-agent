@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_590  cutoff 2026-08-29  budget $120  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_640 (Texas, linkedin_feed): 80 outcomes for $397.12; qualifies\n- ad_132 in scope_640 (Texas, linkedin_feed): 60 outcomes for $397.12; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2342,
+  "output_tokens": 265
+ }
+}

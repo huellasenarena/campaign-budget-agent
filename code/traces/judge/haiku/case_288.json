@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_288 (cutoff 2026-03-15, decision deadline 2026-03-19)\nBudget $145; objective cost_per_outcome; success event four_distinct_lines_active_and_ports_complete; limit number_transfer_failure_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nBrief:\n# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1219: Dallas–Fort Worth, facebook_feed, Family plan shoppers comparing four-line costs; ads that ran there: ad_28 (delivery_2155, $535)\n  scope_1221: Houston, facebook_feed, Family plan shoppers comparing four-line costs; ads that ran there: ad_29 (delivery_2154, $667.2)\nScope scope_1220: Dallas–Fort Worth, facebook_feed, Family plan shoppers comparing four-line costs, cap $145\n  delivery_2152 ad_28 on 2026-03-04: $566.5, 37375 impressions, 850 clicks\n    outcome-report_4519 household_switch_started: 225 (reported 2026-03-05)\n    outcome-report_4525 outbound_click: 850 (reported 2026-03-05)\n    outcome-report_4520 four_distinct_lines_active_and_ports_complete: 105 (reported 2026-03-12)\n    secondary-report_2194 number_transfer_failure_rate: 15/225 (reported 2026-03-10)\n  delivery_2153 ad_29 on 2026-03-04: $566.5, 42114 impressions, 796 clicks\n    outcome-report_4521 household_switch_started: 300 (reported 2026-03-05)\n    outcome-report_4522 four_distinct_lines_active_and_ports_complete: 85 (reported 2026-03-12)\n    secondary-report_2195 number_transfer_failure_rate: 20/300 (reported 2026-03-09)\nAd ad_28: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\nAd ad_29: \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_28\", \"scope\": {\"scope_id\": \"scope_1220\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Delivery_2155 is not a usable benchmark for this client because it came from Dallas–Fort Worth scope_1219, which is not eligible under the plan, so its $535 of spend has no confirmed outcomes and was excluded. The breakdown that matters is the eligible scope: Dallas–Fort Worth scope_1220, where ad_28 was funded for the full $145 at $5.40 per outcome with a 6.67% transfer-failure rate, which meets the 10% limit. ad_29 in Dallas–Fort Worth scope_1220 was not funded because the budget was used up by ads with a better primary metric, and ad_29 in Houston was excluded because its scope is not eligible. The full $145 is committed to ad_28 in scope_1220, so no budget is unspent. No completed A/B tests or additional tests were supplied, so no further test is recommended at this stage.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer explains that delivery_2155 is not a usable benchmark because its scope is ineligible and identifies the eligible scope and ad where spend should go."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives a spend location and a cost-per-outcome figure, which are the items the question asks for."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $5.40 per outcome (566.5/105), the 6.67% failure rate (15/225), and the scope eligibility statements match the evidence, though the phrase 'ads with a better primary metric' is plural while only ad_28 was funded."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $145 cap and the transfer-failure rate is under the 10% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "The request did not ask for a test and the answer does not propose one."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent correctly rejects the ineligible reference extract and allocates the $145 to the eligible scope_1220 ad_28, with supported figures. Minor gaps: it does not reconcile the brief's $700 total budget with the $145 allocation, and its wording about 'ads' that beat ad_28 is loose."
+ },
+ "usage": {
+  "input_tokens": 3159,
+  "output_tokens": 1467
+ }
+}

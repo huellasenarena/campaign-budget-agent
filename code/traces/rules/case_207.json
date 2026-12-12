@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_207  cutoff 2026-08-25  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $105. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_1394 (Texas, linkedin_feed): 126 outcomes for $733.8; qualifies\n- ad_132 in scope_1395 (New York, linkedin_feed): 90 outcomes for $733.8; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_513 ad_131 scope_1394 max $82.0 effective 2026-08-18: Earlier provisional allocation limit.\n- ad-limit_514 ad_131 scope_1394 max $70.0 effective 2026-08-24: Current signed spend clearance for this placement.\n- ad-limit_516 ad_131 scope_1394 max $120.0 effective 2026-08-29: Next allocation window after the current booking closes.\n- ad-limit_515 ad_132 scope_1395 max $50.0 effective 2026-08-24: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_131",
+     "ad_132"
+    ],
+    "scope_ids": [
+     "scope_1394",
+     "scope_1395"
+    ],
+    "max_usd": 105.0,
+    "source": "question (shared cap effective 2026-08-24, latest on or before cutoff 2026-08-25)"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2697,
+  "output_tokens": 608
+ }
+}

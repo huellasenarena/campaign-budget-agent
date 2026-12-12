@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_507 (cutoff 2026-11-08, decision deadline 2026-11-12)\nBudget $155; objective cost_per_outcome; success event first_completed_eligible_trade_in_estimate; limit invalid_estimate_rate <= 8%\nQuestion: Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.\n\nBrief:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_587: New York, facebook_feed, Phone owners comparing the upgrade price after trade-in; ads that ran there: ad_37 (delivery_1208, $1427.91)\nScope scope_586: California, facebook_feed, Phone owners comparing the upgrade price after trade-in, cap $155\n  delivery_1206 ad_37 on 2026-10-18: $1142.24, 79008 impressions, 2916 clicks\n    outcome-report_2522 trade_in_estimate_started: 1317 (reported 2026-10-19)\n    outcome-report_2523 first_completed_eligible_trade_in_estimate: 209 (reported 2026-10-21)\n    secondary-report_1275 invalid_estimate_rate: 88/1100 (reported 2026-10-25)\n  delivery_1207 ad_38 on 2026-10-18: $1142.24, 101720 impressions, 2108 clicks\n    outcome-report_2525 first_completed_eligible_trade_in_estimate: 154 (reported 2026-10-21)\n    outcome-report_2524 trade_in_estimate_started: 999 (reported 2026-10-21)\n    secondary-report_1276 invalid_estimate_rate: 57/950 (reported 2026-10-24)\nAd ad_37: \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\nAd ad_38: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_37\", \"scope\": {\"scope_id\": \"scope_586\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks which creative should receive the next $155 when optimizing for completed eligible trade-in estimates with the invalid estimate rate capped at 8%, and the plan answers that directly: ad_37 in California receives the full $155 at $5.47 per outcome and an 8.00% invalid estimate rate, which is within your cap. ad_38 in California was not funded because the budget was used up by ads with a better primary metric, even though its 6.00% invalid rate is under the cap. The New York version of ad_37 was excluded because its scope is not eligible, so its spend of $1427.91 and lack of confirmed outcomes do not count toward the decision. Nothing is unspent: the $155 is fully allocated, and the remaining budget is not part of this decision. The pending New York result cannot change today's booking because that scope is ineligible and no confirmed outcomes exist yet.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which creative should receive the $155 by comparing ad_37 and ad_38 on cost per completed eligible trade-in estimate and the 8% invalid-rate cap."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation decision, and the answer provides the cost-per-outcome and invalid-rate figures the question implies."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures match the evidence: ad_37 is $1142.24/209 ≈ $5.47 per outcome with 88/1100 = 8.00% invalid, and ad_38 had a lower primary metric result with 6.00% invalid, so the ranking claim holds."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan allocates exactly the $155 cap to one eligible scope, stays within the 8% invalid-rate limit at exactly 8.00%, and does not fund the ineligible New York scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so no test design criteria apply."
+  },
+  "overall": "pass",
+  "summary": "The plan allocates the full $155 to ad_37 in the eligible California scope, and its cost per outcome ($5.47), invalid rate (8.00%, within the <=8% cap), and comparison against ad_38 ($7.42 per outcome) are all supported by the evidence. The New York scope is correctly excluded as ineligible."
+ },
+ "usage": {
+  "input_tokens": 2906,
+  "output_tokens": 1276
+ }
+}

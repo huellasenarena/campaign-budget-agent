@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_113 (cutoff 2026-04-07, decision deadline 2026-04-10)\nBudget $174; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nScope scope_311: US Eastern, workspace_prompt, eligible small marketing workspaces, cap $101\n  delivery_786 ad_58 on 2026-03-27: $109, 7945 impressions, 222 clicks\n    outcome-report_1572 announcement_scheduled: 53 (reported 2026-03-28)\n    outcome-report_1571 first_confirmed_two_channel_cross_post: 26 (reported 2026-03-30)\n    secondary-report_855 two_channel_publication_failure_rate: 5/53 (reported 2026-03-30)\n  delivery_788 ad_61 on 2026-03-27: $109, 8765 impressions, 300 clicks\n    outcome-report_1576 announcement_scheduled: 61 (reported 2026-03-28)\n    outcome-report_1575 first_confirmed_two_channel_cross_post: 33 (reported 2026-03-30)\n    secondary-report_857 two_channel_publication_failure_rate: 9/61 (reported 2026-03-30)\n  ad-limit_45 ad_58: max $93.0, capacity None, effective 2026-04-02: Provisional clearance before the placement review.\n  ad-limit_46 ad_58: max $45.0, capacity None, effective 2026-04-06: Signed placement clearance for the current rollout.\nScope scope_312: US Pacific, workspace_prompt, eligible small marketing workspaces, cap $64\n  delivery_787 ad_61 on 2026-03-27: $109, 8355 impressions, 261 clicks\n    outcome-report_1574 announcement_scheduled: 50 (reported 2026-03-28)\n    outcome-report_1573 first_confirmed_two_channel_cross_post: 20 (reported 2026-03-30)\n    secondary-report_856 two_channel_publication_failure_rate: 5/50 (reported 2026-03-30)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_58\", \"scope\": {\"scope_id\": \"scope_311\"}, \"allocation_usd\": 45}, {\"ad_variant_id\": \"ad_61\", \"scope\": {\"scope_id\": \"scope_312\"}, \"allocation_usd\": 64}]\nunallocated_budget_usd: 65\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which breakdown matters, what blocks the rest, how much can be committed today, and whether the pending result can change today's booking. The breakdown that matters is the two-channel publication failure rate, because the secondary limit is 12% and the primary measure is cost per confirmed cross-post; ad_61 in US Eastern is excluded because its secondary rate is 14.8%, which fails that limit. ad_58 in US Eastern is funded $45 only, because its signed clearance caps it at $45, and the earlier provisional $93 clearance does not override the signed one. ad_61 in US Pacific is funded $64, the full scope cap, as its 10.00% secondary rate passes. Of the $174 budget, $109 is committed today and $65 stays unallocated because no other eligible ad has capacity under its caps. The A/B test needs at least $24 per arm, and the remaining $65 can support it, but that test is a planning proposal and the evidence is not yet mature enough to set its terms, so no test is committed here.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The request asked for a recommended text-only A/B test, comparison, switching criteria and a budget and review-date assessment, but the answer covers only the rollout allocations and defers the test."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The answer omits the requested comparison specification, the switching justification, and the assessment of whether the stated decision deadline supports the test, leaving comparisons_json empty."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures check out: 9/61 is 14.8%, 5/50 is 10.0%, $45 plus $64 is $109, and the signed $45 clearance dated 2026-04-06 correctly supersedes the provisional $93 clearance."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations respect the scope caps, the signed ad_58 clearance, and the 12% secondary limit that excludes ad_61 in US Eastern."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "A test was requested, but the answer names no two arms, no varied element, no primary-metric or secondary-limit decision rule, and no cost or timing treatment."
+  },
+  "overall": "fail",
+  "summary": "The allocations are correct and supported, but the answer does not deliver the requested text-only A/B test, its comparison, switching criteria, or the budget and review-date assessment, which would mislead the client about what was recommended."
+ },
+ "usage": {
+  "input_tokens": 3242,
+  "output_tokens": 1245
+ }
+}

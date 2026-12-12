@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_404  cutoff 2026-12-16  budget $145  objective cost_per_outcome\n\nQUESTION:\nHow should we split $145 across the two approved markets for fulfilled featured multipack orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should retailer availability appear before the festive montage?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_1427 (Greater London, instagram_feed): 168 outcomes for $1137.92; qualifies\n- ad_70 in scope_1427 (Greater London, instagram_feed): 232 outcomes for $1137.92; already excluded: secondary 13.0% fails <= 8%\n- ad_68 in scope_1428 (West Midlands, instagram_feed): 112 outcomes for $1137.92; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n- ad_70: copy \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_577 ad_67 scope_1427 max $67.0 effective 2026-12-09: Earlier provisional allocation limit.\n- ad-limit_578 ad_67 scope_1427 max $87.0 effective 2026-12-15: Current signed spend clearance for this placement.\n- ad-limit_580 ad_67 scope_1427 max $145.0 effective 2026-12-20: Next allocation window after the current booking closes.\n- ad-limit_579 ad_68 scope_1428 max $83.0 effective 2026-12-15: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2766,
+  "output_tokens": 578
+ }
+}

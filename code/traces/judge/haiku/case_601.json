@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_601 (cutoff 2026-06-06, decision deadline 2026-06-08)\nBudget $130; objective cost_per_outcome; success event first_fulfilled_attributed_app_order; limit seven_day_uninstall_rate <= 10%\nQuestion: Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2348 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nBrief:\n# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1362: Boston, facebook_feed, New iPhone customers checking the Starbucks Rewards offer; ads that ran there: ad_12 (delivery_2347, $862.96)\nScope scope_1361: Seattle, facebook_feed, New iPhone customers checking the Starbucks Rewards offer, cap $130\n  delivery_2345 ad_13 on 2026-05-26: $732.72, 57496 impressions, 944 clicks\n    outcome-report_4929 outbound_click: 944 (reported 2026-05-27)\n    outcome-report_4923 attributed_new_install: 368 (reported 2026-05-28)\n    outcome-report_4924 first_fulfilled_attributed_app_order: 160 (reported 2026-05-30)\n    secondary-report_2359 seven_day_uninstall_rate: 24/368 (reported 2026-06-02)\n  delivery_2346 ad_12 on 2026-05-26: $732.72, 42928 impressions, 1038 clicks\n    outcome-report_4925 attributed_new_install: 403 (reported 2026-05-28)\n    outcome-report_4926 first_fulfilled_attributed_app_order: 128 (reported 2026-05-30)\n    secondary-report_2360 seven_day_uninstall_rate: 31/403 (reported 2026-06-04)\nAd ad_12: \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none\nAd ad_13: \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_13\", \"scope\": {\"scope_id\": \"scope_1361\"}, \"allocation_usd\": 130}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Dunkin' does not appear in the evidence for this review, so I can't set an engagement target from it, and delivery_2348 was not among the reports provided, so I did not use it. For first fulfilled orders, the plan commits $130 today to ad_13 in Seattle, which cost $4.58 per outcome with a 6.52% seven-day uninstall rate that clears the 10% limit. ad_12 in Seattle was not funded because the budget was used up by ads with a better primary metric, and ad_12 in Boston was excluded because its scope is not eligible. No budget is unspent, since the $130 scope cap is fully allocated. The review contains no pending result, so nothing outstanding could change today's booking. No peer creative idea is offered because its evidence was not supplied.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer addresses the Dunkin' engagement-target question and the spend question for first fulfilled orders, though it does not supply the requested creative idea."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for one peer creative idea citing its inspiring detail, but the answer omits it, wrongly stating the evidence was not supplied even though ad_12 and ad_13 copy and media are in the evidence."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out: $732.72/160 = $4.58 per outcome, 24/368 = 6.52% uninstall rate, and ad_12's higher cost per outcome supports not funding it."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $130 allocation stays within the scope_1361 cap, and the ineligible scope_1362 is not funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test design was requested, and the answer proposes none."
+  },
+  "overall": "fail",
+  "summary": "The plan's spend and eligibility reasoning is sound, but it omits the requested peer creative idea and misstates that the evidence for it was unavailable, which would mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3040,
+  "output_tokens": 1285
+ }
+}

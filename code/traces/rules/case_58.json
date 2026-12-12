@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_58  cutoff 2026-08-28  budget $120  objective cost_per_outcome\n\nQUESTION:\nDecide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_241 (Texas, linkedin_feed): 55 outcomes for $615.9; qualifies\n- ad_184 in scope_241 (Texas, linkedin_feed): None outcomes for $369.55; already excluded: no confirmed outcome by cutoff\n- ad_184 in scope_241 (Texas, linkedin_feed): None outcomes for $246.35; already excluded: no confirmed outcome by cutoff\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n- ad_184: copy \"Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2552,
+  "output_tokens": 714
+ }
+}

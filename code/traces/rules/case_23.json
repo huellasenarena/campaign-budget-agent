@@ -1,0 +1,34 @@
+{
+ "prompt": "CASE case_23  cutoff 2026-07-19  budget $137  objective cost_per_outcome\n\nQUESTION:\nCHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the ad you would actually buy and say how much of the $137 can go into the available pickup window. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_59 (Orange County, facebook_feed): 25 outcomes for $75; already excluded: secondary 19.4% fails <= 9%\n- ad_103 in scope_59 (Orange County, facebook_feed): 21 outcomes for $73; qualifies\n- ad_104 in scope_59 (Orange County, facebook_feed): 17 outcomes for $63; already excluded: secondary pending or missing\n- ad_106 in scope_59 (Orange County, facebook_feed): 15 outcomes for $81; qualifies\n- ad_101 in scope_59 (Orange County, facebook_feed): 13 outcomes for $75; qualifies\n- ad_104 in scope_79 (Los Angeles, facebook_feed): 23 outcomes for $53; already excluded: secondary 17.9% fails <= 9%\n- ad_102 in scope_79 (Los Angeles, facebook_feed): 22 outcomes for $77; qualifies\n- ad_106 in scope_79 (Los Angeles, facebook_feed): 19 outcomes for $51; already excluded: secondary pending or missing\n- ad_103 in scope_79 (Los Angeles, facebook_feed): 16 outcomes for $79; qualifies\n- ad_101 in scope_79 (Los Angeles, facebook_feed): 12 outcomes for $64; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n- ad_103: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\n- ad_104: copy \"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\n- ad_106: copy \"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\" CTA \"Learn More\" media media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_79",
+    "reason": "Los Angeles pickup slots have run out, per the question",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_79",
+    "reason": "Los Angeles pickup slots have run out, per the question",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_103",
+    "scope_id": "scope_79",
+    "reason": "Los Angeles pickup slots have run out, per the question",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3257,
+  "output_tokens": 893
+ }
+}

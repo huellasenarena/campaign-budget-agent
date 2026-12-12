@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_539  cutoff 2026-01-30  decision deadline 2026-02-02\nBudget $120. Objective: cost_per_outcome. Success event: confirmed_eligible_kit_request. Secondary limit: kit_eligibility_rejection_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCAMPAIGN BRIEF:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_01 in New York City (scope_127, instagram_feed, scope cap $120): spent $668.01 (delivery_523), 84 outcomes (outcome-report_1102), $7.95/outcome; secondary 10.71% (63/588, secondary-report_612) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_143 in New York City (scope_127, instagram_feed, scope cap $120): spent $668.01 (delivery_524), 182 outcomes (outcome-report_1104), $3.67/outcome; secondary 11.02% (78/708, secondary-report_613) -> FUNDED $120\n- ad_05 in Chicago (scope_128, instagram_feed, scope cap none): spent $567.84 (delivery_525), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n- ad_143: copy \"Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_539:\n  arm_01 ad_01 scope_127: spend $668.01, 84 outcomes, primary 7.95, secondary 10.71%. This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.\n  arm_02 ad_143 scope_127: spend $668.01, 182 outcomes, primary 3.67, secondary 11.02%. This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free anchoring kit.” The button reads “Learn More”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-06.\n  better on primary (cost_per_outcome): arm_02 ad_143\n  better on secondary (kit_eligibility_rejection_rate): arm_01 ad_01",
+ "output": {
+  "rationale": "You asked what you can claim from the single creative edit and where it could be repeated, and the answer is that the test supports a claim for New York City only. In the completed A/B test, the opening line \"Check your dresser model before requesting the free anchoring kit.\" lowered cost per confirmed eligible kit request from $7.95 to $3.67, but it raised the kit eligibility rejection rate from 10.71% to 11.02%, which is still under the 12% limit. Each eligible wall-anchoring kit request was counted once after fulfillment confirmed it. Today's plan spends $120 on ad_143 in New York City, the only funded ad, and leaves nothing unspent. ad_01 in New York City was not funded because the budget was used up by ads with a better primary metric. ad_05 in Chicago was excluded because its scope is not eligible, and it has no confirmed outcomes and no secondary reading. Repeating the edit in Chicago has not been tested, so it should not be assumed to produce the same result there.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_539",
+    "varied": [
+     "Opening line added to ad copy: ad_143 opens with \"Check your dresser model before requesting the free anchoring kit.\" versus ad_01 opening with \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free...\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed)",
+     "Delivery dates (2025-12-06)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (Learn More)",
+     "Total arm spend ($668.01)",
+     "Scope (New York City)"
+    ],
+    "finding": "Cost per confirmed eligible kit request fell from $7.95 (ad_01, 84 outcomes) to $3.67 (ad_143, 182 outcomes), so ad_143 is better on the primary metric. Kit eligibility rejection rate rose from 10.71% (ad_01) to 11.02% (ad_143), so ad_01 is better on the secondary metric, though ad_143 remains within the 12% limit. The test isolates the added opening line, so that is the element credited with the change."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_143",
+    "element": "headline",
+    "proposed_change": "Keep the opening line \"Check your dresser model before requesting the free anchoring kit.\" as the lead line for the eligibility-check message in New York City.",
+    "reference": "Check your dresser model before requesting the free anchoring kit.",
+    "reason": "The completed test credits this opening line for the drop in cost per confirmed eligible request from $7.95 to $3.67 while keeping rejection rate under 12%.",
+    "source_id": "ab-test_539"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3335,
+  "output_tokens": 920
+ }
+}

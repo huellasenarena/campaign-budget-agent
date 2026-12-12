@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_118  cutoff 2026-11-04  budget $155  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_376 (California, google_display): None outcomes for $103.95; already excluded: no confirmed outcome by cutoff\n- ad_38 in scope_376 (California, google_display): 10 outcomes for $103.95; qualifies\n\nADS:\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_81 ad_38 scope_376 max $77.0 effective 2026-11-03: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 8,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2410,
+  "output_tokens": 387
+ }
+}

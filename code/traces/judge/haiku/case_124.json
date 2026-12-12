@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_124 (cutoff 2026-02-04, decision deadline 2026-02-07)\nBudget $145; objective cost_per_outcome; success event verified_first_published_working_project; limit post_publish_verification_failure_rate <= 10%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nBrief:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_382: West Coast, linkedin_feed, New builders who opened the starter project; ads that ran there: ad_113 (delivery_895, $191.55)\nScope scope_381: Northeast, linkedin_feed, New builders who opened the starter project, cap $145\n  delivery_893 ad_113 on 2026-01-20: $383.05, 31440 impressions, 1075 clicks\n    outcome-report_1809 starter_project_created: 648 (reported 2026-01-25)\n    outcome-report_1812 verified_first_published_working_project: pending, settles 2026-02-03 (reported 2026-02-01)\n    outcome-report_1816 dashboard_display_count: 0 (reported 2026-02-04)\n    outcome-report_1813 verified_first_published_working_project: 0 (reported 2026-02-04)\n    secondary-report_962 post_publish_verification_failure_rate: 48/648 (reported 2026-01-27)\n  delivery_894 ad_114 on 2026-01-20: $454.85, 28955 impressions, 914 clicks\n    outcome-report_1810 starter_project_created: 535 (reported 2026-01-25)\n    outcome-report_1811 verified_first_published_working_project: 50 (reported 2026-01-28)\n    secondary-report_963 post_publish_verification_failure_rate: 40/535 (reported 2026-01-27)\n  ad-limit_83 ad_114: max $72.0, capacity None, effective 2026-02-03: Current approved ceiling for this delivery line.\nAd ad_113: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\nAd ad_114: \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_114\", \"scope\": {\"scope_id\": \"scope_381\"}, \"allocation_usd\": 72}]\nunallocated_budget_usd: 73\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is cost per verified first published project, and the plan commits $72 today to ad_114 in the Northeast, the only funded line, which reports 50 outcomes at $9.10 each and a 7.48% secondary rate that clears the 10% limit. The Northeast scope is the breakdown that matters here, because it is the only scope with reported outcomes and a scope cap of $145. Ad_113 in the Northeast got no money because it has zero outcomes and no confirmed outcomes, even though its 7.41% secondary rate passes the limit. Ad_113 in the West Coast got no money because that scope is not eligible, and it has no secondary figure. The remaining $73 stays unspent because the ad limit caps ad_114 at $72 and no other ad qualified for funding. Results shown are as of the 2026-02-04 cutoff, and I am not treating any pending check as a reason to change today's booking. Recommendations are based only on funded evidence.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The client asked whether to revise the next creative and what happens to the test, but the answer only covers today's $72 booking and never says whether to revise the creative."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The answer gives no decision on the follow-up creative test, even though the account note makes that decision depend on ad_113's settled count, and it never states that settled count."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost ($454.85/50 ≈ $9.10), secondary rates (40/535 = 7.48%, 48/648 = 7.41%), and the scope facts all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $72 allocation respects the $72 ad limit effective 2026-02-03 and the $145 scope cap, and no written block or partial-block rule is violated."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed, and the account note's conditional for recommending one was never evaluated explicitly."
+  },
+  "overall": "fail",
+  "summary": "The plan correctly books $72 to ad_114 with accurate supporting figures and respects the limits, but it fails to answer the client's creative-revision question or state whether the ad_113 follow-up test is triggered, which is the core of the request."
+ },
+ "usage": {
+  "input_tokens": 3023,
+  "output_tokens": 1848
+ }
+}

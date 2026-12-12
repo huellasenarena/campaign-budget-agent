@@ -1,0 +1,23 @@
+{
+ "prompt": "CASE case_34  cutoff 2026-06-15  decision deadline 2026-06-17\nBudget $0. Objective: cost_per_outcome. Success event: first_fulfilled_attributed_app_order. Secondary limit: seven_day_uninstall_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nSeattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.\n\nCAMPAIGN BRIEF:\n# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_13 in Seattle (scope_125, facebook_feed, scope cap $0): spent $54 (delivery_520), 9 outcomes (outcome-report_1040), $6.00/outcome; secondary 7.14% (3/42, secondary-report_581) -> NOT FUNDED: the budget was used up by ads with a better primary metric\nUnallocated: $0\n\nADS:\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_443 delivery_520 0-3s: viewers 980->598, 7 CTA clicks\n- video-segment_444 delivery_520 3-4s: viewers 598->549, 11 CTA clicks\n- video-segment_473 delivery_520 4-7.8s: viewers 549->301, 29 CTA clicks\n- video-segment_474 delivery_520 7.8-10.005s: viewers 301->244, 6 CTA clicks",
+ "output": {
+  "rationale": "Your budget is $0, so there is no amount to commit today and the $0 unallocated is unspent because nothing was available to fund. Ad_13 in Seattle (scope_125) was not funded: the budget was used up by ads with a better primary metric, and it recorded $6.00 per outcome (9 outcomes) with a 7.14% seven-day uninstall rate (3/42), which passes the 10% limit. Comparing CTA clicks per 100 playbacks, the opening at 0-3s produced 7 clicks from 980 starting viewers (0.71 per 100), while the later 4-7.8s segment, which carries the pickup-time message, produced 29 clicks from 549 starting viewers (5.28 per 100). I recommend a single opening edit: lead with the pickup-time selector in the first 3 seconds (00:00-00:03) instead of the current generic opening, since the 0-3s segment lost 382 of 980 viewers. Because no ad is funded, that test cannot be run under your scope limit yet; once a funded scope passes the limit, judge it on cost per first fulfilled in-app order from new customers who installed after clicking, with lower being better, and require the seven-day uninstall rate to stay at or below 10% after the 24-hour install and 48-hour order windows settle.",
+  "completed_test_findings": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "video opening",
+    "proposed_change": "Open with the pickup-time selector visible in the first 3 seconds rather than the current generic opening, then keep the pickup-time message through the 4-7.8s segment.",
+    "reference": "00:00-00:03",
+    "reason": "The 0-3s opening lost 382 of 980 viewers (980->598) and produced only 7 CTA clicks (0.71 per 100 starting viewers), while the 4-7.8s segment produced 29 clicks (5.28 per 100 starting viewers).",
+    "source_id": "video-segment_443"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 2810,
+  "output_tokens": 2114
+ }
+}

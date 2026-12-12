@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_482  cutoff 2026-07-22  decision deadline 2026-07-24\nBudget $135. Objective: cost_per_outcome. Success event: fulfilled_paid_featured_tiramisu_drink_order. Secondary limit: paid_pickup_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCAMPAIGN BRIEF:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nPLAN AND METRICS (computed by code, final):\n- ad_102 in Los Angeles (scope_574, google_display, scope cap $135): spent $454.72 (delivery_1187), 0 outcomes (outcome-report_2484), no confirmed outcomes; secondary 5.56% (18/324, secondary-report_1256) -> EXCLUDED: zero outcomes\n- ad_101 in Los Angeles (scope_574, google_display, scope cap $135): spent $540 (delivery_1188), 48 outcomes (outcome-report_2482), $11.25/outcome; secondary 5.94% (18/303, secondary-report_1257); ad cap $67 (ad-limit_113) -> FUNDED $67 (funded only up to its cap ($67))\n- ad_102 in Orange County (scope_575, google_display, scope cap none): spent $227.36 (delivery_1189), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $68\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_113 ad_101 scope_574 max $67.0 capacity None effective 2026-07-21: Current approved ceiling for this delivery line.",
+ "output": {
+  "rationale": "You can commit $67 today to ad_101 in Los Angeles, which is the amount its approved ceiling allows; that is the only funded line, and the $68 left of the $135 budget stays unspent. ad_102 in Los Angeles was excluded because it recorded zero outcomes, and ad_102 in Orange County was excluded because its scope is not eligible for funding. The pending result cannot change today's booking because the plan and its metrics are final as of the cutoff. Under the account note, a follow-up creative test for ad_102 is only recommended if the current cohort has a settled count of zero, and this cohort's settled outcome count is recorded as zero for the Los Angeles line, so the test is proposed rather than assumed to be needed. ad_101 passes the 8% paid pickup cancellation limit at 5.94%, which keeps the funded line within the secondary limit.",
+  "completed_test_findings": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "headline",
+    "proposed_change": "Lead with the drink choice in the first line, naming the featured tiramisu teas before asking the question.",
+    "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "reason": "ad_102 recorded zero outcomes in Los Angeles, so the opening line should give the order intent more direct prominence.",
+    "source_id": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_102 current creative",
+     "ad_102 revised creative with drink-first headline"
+    ],
+    "varied": [
+     "headline emphasis on featured drink choice"
+    ],
+    "held_fixed": [
+     "image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+     "scope_574 Los Angeles",
+     "google_display",
+     "CTA none",
+     "budget and audience"
+    ],
+    "decision_rule": "Use cost per fulfilled paid featured tiramisu drink order (deduplicated by order ID) as the primary metric, lower is better; keep only the arm that lowers it while paid pickup cancellation rate stays at or below 8%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 2915,
+  "output_tokens": 737
+ }
+}

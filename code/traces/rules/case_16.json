@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_16  cutoff 2026-12-17  budget $200  objective cost_per_outcome\n\nQUESTION:\nThe Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking. Reconcile what remains after all three. Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_68 in scope_93 (Greater London, facebook_feed): 20 outcomes for $67; already excluded: secondary 20.0% fails <= 10%\n- ad_69 in scope_93 (Greater London, facebook_feed): 16 outcomes for $58; qualifies\n- ad_67 in scope_93 (Greater London, facebook_feed): 13 outcomes for $52; already excluded: secondary pending or missing\n- ad_70 in scope_93 (Greater London, facebook_feed): 11 outcomes for $73; qualifies\n- ad_67 in scope_121 (West Midlands, facebook_feed): 20 outcomes for $59; already excluded: secondary 20.0% fails <= 10%\n- ad_70 in scope_121 (West Midlands, facebook_feed): 18 outcomes for $82; qualifies\n- ad_69 in scope_121 (West Midlands, facebook_feed): 14 outcomes for $61; already excluded: secondary pending or missing\n- ad_68 in scope_121 (West Midlands, facebook_feed): 12 outcomes for $76; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n- ad_69: copy \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_70: copy \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_05 ad_69 scope_93 max $30.0 effective 2026-12-17: The available stock supports only $30 of additional spend for this version in the scope.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2921,
+  "output_tokens": 517
+ }
+}

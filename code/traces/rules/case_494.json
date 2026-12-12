@@ -1,0 +1,27 @@
+{
+ "prompt": "CASE case_494  cutoff 2026-12-20  budget $125  objective max_confirmed_outcomes\n\nQUESTION:\nCan we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2290 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_09 in scope_1318 (Twin Cities, facebook_feed): 320 outcomes for $1195.36; qualifies\n- ad_11 in scope_1318 (Twin Cities, facebook_feed): 256 outcomes for $1195.36; qualifies\n\nADS:\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_09",
+     "ad_11"
+    ],
+    "scope_ids": [
+     "scope_1318"
+    ],
+    "max_usd": 125,
+    "source": "question"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2445,
+  "output_tokens": 578
+ }
+}

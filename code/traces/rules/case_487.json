@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_487  cutoff 2026-01-27  budget $120  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_01 in scope_576 (New York City, facebook_feed): None outcomes for $89.35; already excluded: no confirmed outcome by cutoff\n- ad_05 in scope_576 (New York City, facebook_feed): 11 outcomes for $89.35; qualifies\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_114 ad_05 scope_576 max $60.0 effective 2026-01-26: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 9,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2441,
+  "output_tokens": 375
+ }
+}

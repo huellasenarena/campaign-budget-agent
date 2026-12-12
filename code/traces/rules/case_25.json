@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_25  cutoff 2026-02-15  budget $171  objective cost_per_outcome\n\nQUESTION:\nLovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection. Apply the operator in the request and reserve the supported spend. Then calculate the rate if one of the currently verified projects failed review with the cohort size held fixed. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_113 in scope_53 (Northeast, facebook_feed): 19 outcomes for $64; already excluded: secondary 82.6% fails >= 94%\n- ad_115 in scope_53 (Northeast, facebook_feed): 15 outcomes for $60; already excluded: secondary 93.8% fails >= 94%\n- ad_116 in scope_53 (Northeast, facebook_feed): 13 outcomes for $54; already excluded: secondary pending or missing\n- ad_114 in scope_53 (Northeast, facebook_feed): 10 outcomes for $76; already excluded: secondary 90.9% fails >= 94%\n- ad_115 in scope_94 (West Coast, facebook_feed): 17 outcomes for $70; already excluded: secondary 81.0% fails >= 94%\n- ad_113 in scope_94 (West Coast, facebook_feed): 15 outcomes for $50; qualifies\n- ad_114 in scope_94 (West Coast, facebook_feed): 13 outcomes for $57; already excluded: secondary pending or missing\n- ad_116 in scope_94 (West Coast, facebook_feed): 9 outcomes for $53; already excluded: secondary 90.0% fails >= 94%\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_115: copy \"None\" CTA \"None\" media media/lovable/tools-that-fit-35s-1553684446562893.mp4\n- ad_116: copy \"None\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2791,
+  "output_tokens": 594
+ }
+}

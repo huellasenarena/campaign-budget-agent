@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_221  cutoff 2026-11-11  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $115. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_1396 (Northeast, youtube_in_feed): 120 outcomes for $717; qualifies\n- ad_140 in scope_1397 (West Coast, youtube_in_feed): 90 outcomes for $717; qualifies\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_517 ad_139 scope_1396 max $87.0 effective 2026-11-04: Earlier provisional allocation limit.\n- ad-limit_518 ad_139 scope_1396 max $75.0 effective 2026-11-10: Current signed spend clearance for this placement.\n- ad-limit_520 ad_139 scope_1396 max $130.0 effective 2026-11-15: Next allocation window after the current booking closes.\n- ad-limit_519 ad_140 scope_1397 max $55.0 effective 2026-11-10: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_139",
+     "ad_140"
+    ],
+    "scope_ids": [
+     "scope_1396",
+     "scope_1397"
+    ],
+    "max_usd": 115.0,
+    "source": "question: shared cap published and effective 2026-11-10 (latest effective on or before cutoff 2026-11-11; supersedes the 2026-11-04 value of $138)"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2683,
+  "output_tokens": 646
+ }
+}

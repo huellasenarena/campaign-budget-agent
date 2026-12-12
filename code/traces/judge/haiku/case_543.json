@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_543 (cutoff 2026-11-20, decision deadline 2026-11-23)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1004: Hyderabad, app_acquisition, New app shoppers who saved an eligible clothing item; ads that ran there: ad_85 (delivery_1843, $761.2), ad_86 (delivery_1844, $761.2)\n  scope_1005: Pune, facebook_feed, New app shoppers who saved an eligible clothing item; ads that ran there: ad_85 (delivery_1845, $2029.84), ad_86 (delivery_1846, $1437.84)\nScope scope_1003: Hyderabad, app_acquisition, New app shoppers who saved an eligible clothing item, cap $120\n  delivery_1841 ad_85 on 2026-04-18: $761.2, 144304 impressions, 4288 clicks\n    outcome-report_3869 first_app_order_started: 976 (reported 2026-04-19)\n    outcome-report_3870 first_paid_delivered_eligible_app_order: 152 (reported 2026-04-23)\n    secondary-report_1910 first_order_delivery_failure_rate: 72/976 (reported 2026-04-21)\n  delivery_1842 ad_86 on 2026-04-18: $761.2, 137809 impressions, 2099 clicks\n    outcome-report_3871 first_app_order_started: 533 (reported 2026-04-20)\n    outcome-report_3872 first_paid_delivered_eligible_app_order: 88 (reported 2026-04-23)\n    secondary-report_1911 first_order_delivery_failure_rate: 39/533 (reported 2026-04-21)\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_1003\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks where the next spend would get the most efficient qualified delivery for first paid, delivered, eligible app orders, and which breakdown matters. The plan funds only ad_85 in the Hyderabad app scope (scope_1003), up to the $120 scope cap, at $5.01 per outcome with a 7.38% first-order delivery failure rate, which is within the 10% limit. The scope and ad breakdown matters most because the plan compares ads within the same eligible app scope. ad_86 in Hyderabad (scope_1003) was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its secondary rate of 7.32% also passed. The Hyderabad scope_1004 entries for both ads and both Pune Facebook feed entries were EXCLUDED because their scope was not eligible, so they received no money. The plan commits $120 of the $120 budget and leaves $0 unallocated, so no budget is unspent. No pending result can change today's booking, since the plan was computed from reports dated on or before the cutoff and the decision is final.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers where the spend goes (ad_85 in the eligible Hyderabad scope) and names the scope and ad breakdown as the one that matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the allocation, the efficiency comparison, and an explanation of which breakdown matters, and all three are present; no other items were requested."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated $5.01 cost per outcome (761.2/152), the 7.38% and 7.32% failure rates, and the claim that ad_85 has the better primary metric all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan stays within the $120 budget, the scope cap, and the 10% delivery failure limit, and it funds no ineligible scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this question."
+  },
+  "overall": "pass",
+  "summary": "The plan is consistent with the evidence: it funds only the eligible Hyderabad scope, uses the correct cost and failure figures, stays within the $120 cap and the 10% limit, and explains the breakdown that matters."
+ },
+ "usage": {
+  "input_tokens": 3082,
+  "output_tokens": 1309
+ }
+}

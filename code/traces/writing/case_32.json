@@ -1,0 +1,57 @@
+{
+ "prompt": "CASE case_32  cutoff 2026-07-12  decision deadline 2026-07-14\nBudget $40. Objective: cost_per_outcome. Success event: fulfilled_paid_featured_tiramisu_drink_order. Secondary limit: paid_pickup_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nCHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.\n\nCAMPAIGN BRIEF:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nPLAN AND METRICS (computed by code, final):\n- ad_102 in Los Angeles (scope_123, facebook_feed, scope cap $40): spent $36 (delivery_517), 18 outcomes (outcome-report_1034), $2.00/outcome; secondary 2.00% (2/100, secondary-report_578) -> FUNDED $40\n- ad_101 in Los Angeles (scope_123, facebook_feed, scope cap $40): spent $36 (delivery_518), 12 outcomes (outcome-report_1036), $3.00/outcome; secondary 3.00% (3/100, secondary-report_579) -> EXCLUDED: only 1 placement(s) allowed (written rule)\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": 1, \"blocks\": null}\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_32:\n  arm_01 ad_102 scope_123: spend $36.0, 18 outcomes, primary 2.0, secondary 2.0%. This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. The product image changed in both cup composition and featured flavor. Held fixed: Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.\n  arm_02 ad_101 scope_123: spend $36.0, 12 outcomes, primary 3.0, secondary 3.0%. This is the CHAGEE treatment in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. The product image changed in both cup composition and featured flavor. Held fixed: Both arms shared audience, placement, caption, and total arm spend. The CHAGEE treatment ran on Facebook feed in Los Angeles on 2026-07-02.\n  better on primary (cost_per_outcome): arm_01 ad_102\n  better on secondary (paid_pickup_cancellation_rate): arm_01 ad_102",
+ "output": {
+  "rationale": "Your question asked for four things: the observed difference in fulfilled pickups at equal spend, which still to use for the existing $40, a follow-up that isolates the single-cup framing claim, and counting only fulfilled paid featured-drink orders once each. At equal $36 spend, the control ad_102 produced 18 fulfilled featured-drink orders versus 12 for ad_101, a difference of 6 pickups, and it also had the better cancellation rate (2.00% versus 3.00%), so the lift is not supported as a framing effect. The full $40 goes to ad_102 at $2.00 per outcome, which passes the 8% cancellation limit. ad_101 received no money because it was EXCLUDED: only 1 placement(s) allowed (written rule), and the written one-placement rule shaped the plan by limiting each ad to a single placement. The remaining budget is unspent because the funded scope cap of $40 is fully used by ad_102, and the plan does not allocate beyond it. The test changed both cup composition and featured flavor at once, so it cannot credit the single-cup framing alone; a follow-up testing only the framing would be needed to isolate that claim.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_32",
+    "varied": [
+     "Product image: cup composition and featured flavor changed in arm_02 (ad_101) versus arm_01 (ad_102)"
+    ],
+    "held_fixed": [
+     "Audience",
+     "Placement (Facebook feed, Los Angeles)",
+     "Caption",
+     "Total arm spend ($36 each)",
+     "Run date 2026-07-02"
+    ],
+    "finding": "Cost per fulfilled featured-drink order was $2.00 for arm_01 (ad_102, 18 outcomes) versus $3.00 for arm_02 (ad_101, 12 outcomes), and secondary cancellation was 2.00% versus 3.00%. Better on primary: arm_01 ad_102. Better on secondary: arm_01 ad_102. Because cup composition and flavor changed together, this test cannot attribute the lift to the single-cup framing."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "product image",
+    "proposed_change": "Keep the control product image (current cup composition and featured flavor) as the creative for the existing $40.",
+    "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "reason": "ad_102 produced 18 fulfilled featured-drink orders at $2.00 per outcome and 2.00% cancellations, the stronger result on both metrics.",
+    "source_id": "outcome-report_1034"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_102 control image (current cup composition and flavor)",
+     "Same ad with only the single-cup framing changed, flavor and cup composition held to the control"
+    ],
+    "varied": [
+     "Single-cup framing only"
+    ],
+    "held_fixed": [
+     "Audience",
+     "Facebook feed placement in Los Angeles",
+     "Caption",
+     "Total arm spend",
+     "CTA"
+    ],
+    "decision_rule": "Adopt single-cup framing only if its cost per fulfilled paid featured-drink order is lower than the control and its paid pickup cancellation rate stays at or below 8%; otherwise keep the control image.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3327,
+  "output_tokens": 1097
+ }
+}

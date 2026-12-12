@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_378  cutoff 2026-07-25  decision deadline 2026-07-27\nBudget $135. Objective: cost_per_outcome. Success event: fulfilled_paid_featured_tiramisu_drink_order. Secondary limit: paid_pickup_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCAMPAIGN BRIEF:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nPLAN AND METRICS (computed by code, final):\n- ad_102 in Los Angeles (scope_215, instagram_feed, scope cap $135): spent $637.14 (delivery_657), 78 outcomes (outcome-report_1370), $8.17/outcome; secondary 6.60% (35/530, secondary-report_752) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_175 in Los Angeles (scope_215, instagram_feed, scope cap $135): spent $637.14 (delivery_658), 162 outcomes (outcome-report_1372), $3.93/outcome; secondary 7.41% (40/540, secondary-report_753) -> FUNDED $135\n- ad_101 in Orange County (scope_216, instagram_feed, scope cap none): spent $541.56 (delivery_659), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n- ad_175: copy \"Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_378:\n  arm_01 ad_102 scope_215: spend $637.14, 78 outcomes, primary 8.17, secondary 6.6%. This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.\n  arm_02 ad_175 scope_215: spend $637.14, 162 outcomes, primary 3.93, secondary 7.41%. This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.\n  better on primary (cost_per_outcome): arm_02 ad_175\n  better on secondary (paid_pickup_cancellation_rate): arm_01 ad_102",
+ "output": {
+  "rationale": "You asked what can be claimed from the creative edit and where it could be repeated, and the answer is that the evidence supports a narrower claim than the account team's. In the Los Angeles test on Instagram feed, the version that opened with the 'Picking up one tiramisu tea? Check which drinks your shop has available' line (ad_175) cost $3.93 per fulfilled featured-drink order against $8.17 for the control (ad_102), but its paid pickup cancellation rate was 7.41% versus 6.60%, so it is worse on the secondary metric, which is still under the 8% limit. The budget of $135 went to ad_175 because it has the lower cost per outcome and stays within the cancellation limit; ad_102 was not funded because the budget was used up by ads with a better primary metric. ad_101 in Orange County received no money because its scope is not eligible, and it has no confirmed outcomes and no secondary data. The budget is fully allocated, so nothing is unspent. The edit cannot be credited alone for the gain, since it was tested in one market and one placement, and the cancellation rate rose with it. Repeat it only in Los Angeles or similar scopes with the same limit check; Orange County would need its own eligible test first.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_378",
+    "varied": [
+     "Opening line added to the caption: control 'Which tiramisu tea are you picking up? ...' versus treatment 'Picking up one tiramisu tea? Check which drinks your shop has available.'"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, Los Angeles)",
+     "Delivery dates (2026-07-12)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (none)",
+     "Total arm spend ($637.14)"
+    ],
+    "finding": "Treatment (ad_175) cut cost per fulfilled featured-drink order from $8.17 to $3.93 (78 to 162 outcomes) and raised paid pickup cancellation from 6.60% to 7.41%. Better on primary: arm_02 ad_175. Better on secondary: arm_01 ad_102. Because the opening line was the only change, the primary gain can be credited to it within this one test, but the test does not show it would hold in other markets or placements."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3433,
+  "output_tokens": 776
+ }
+}

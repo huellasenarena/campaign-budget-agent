@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_414  cutoff 2026-09-23  budget $184  objective cost_per_outcome\n\nQUESTION:\nNike wants more first purchases to stay sold after the returns window. Propose a test that gives buyers a size cue earlier. Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_92 in scope_321 (California, facebook_feed): 26 outcomes for $92; qualifies\n- ad_93 in scope_321 (California, facebook_feed): 33 outcomes for $92; already excluded: secondary 13.1% fails <= 10%\n- ad_93 in scope_322 (New York, facebook_feed): 19 outcomes for $92; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_60 ad_92 scope_321 max $83.0 effective 2026-09-18: Provisional clearance before the placement review.\n- ad-limit_61 ad_92 scope_321 max $73.0 effective 2026-09-22: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2608,
+  "output_tokens": 492
+ }
+}

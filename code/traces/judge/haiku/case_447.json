@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_447 (cutoff 2026-01-30, decision deadline 2026-02-02)\nBudget $120; objective cost_per_outcome; success event confirmed_eligible_kit_request; limit kit_eligibility_rejection_rate <= 12%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for verified eligible kit requests? Explain which breakdown matters. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nBrief:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_929: New York City, facebook_feed, Dresser owners who opened the model checker; ads that ran there: ad_01 (delivery_1733, $259.88), ad_05 (delivery_1734, $259.88)\n  scope_931: Chicago, facebook_feed, Dresser owners who opened the model checker; ads that ran there: ad_01 (delivery_1737, $693), ad_05 (delivery_1738, $490.88)\nScope scope_930: New York City, facebook_feed, Dresser owners who opened the model checker, cap $120\n  delivery_1735 ad_01 on 2025-12-02: $259.88, 33481 impressions, 1456 clicks\n    outcome-report_3648 confirmed_eligible_kit_request: 32 (reported 2025-12-05)\n    outcome-report_3647 kit_request_started: 516 (reported 2025-12-05)\n    secondary-report_1804 kit_eligibility_rejection_rate: 51/516 (reported 2025-12-07)\n  delivery_1736 ad_05 on 2025-12-02: $259.88, 24180 impressions, 610 clicks\n    outcome-report_3649 kit_request_started: 258 (reported 2025-12-04)\n    outcome-report_3650 confirmed_eligible_kit_request: 84 (reported 2025-12-05)\n    secondary-report_1805 kit_eligibility_rejection_rate: 27/258 (reported 2025-12-08)\nAd ad_01: \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\nAd ad_05: \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_05\", \"scope\": {\"scope_id\": \"scope_930\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks where the next spend should go for the most efficient confirmed eligible kit requests, and which breakdown matters. The breakdown that matters is the delivery scope, because only the New York City scope with a $120 cap (scope_930) produced confirmed kit requests, while the other scopes were excluded as scope not eligible. Within that scope, ad_05 delivered 84 confirmed requests at $3.09 each with a 10.47% kit eligibility rejection rate, which is within the 12% limit, so it receives the full $120 that can be committed today. ad_01 in the same scope was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its 9.88% rejection rate also passes the limit. ad_01 in New York City scope_929 and Chicago scope_931, and ad_05 in both of those scopes, were EXCLUDED because their scope is not eligible, and the plan commits no further money to them. Nothing is unspent: the unallocated amount is $0, and the plan's rules were applied as written to keep every allocation within the scope cap.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale answers where the next spend should go and names the delivery scope as the breakdown that matters, consistent with the question."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the allocation, the cost per confirmed request, the rejection rate, and an explanation of why ad_01 was not funded, as the request asked."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out: $259.88/84 is about $3.09, 27/258 is 10.47%, and 51/516 is 9.88%, and ad_05 indeed has the better primary metric than ad_01 in scope_930."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $120 allocation stays within the scope_930 cap, no ineligible scope receives money, and the 12% rejection limit is respected."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "pass",
+  "summary": "The agent's plan allocates the full $120 to ad_05 in scope_930, correctly identifies the delivery scope as the relevant breakdown, and its cited numbers and constraint handling are accurate, so no criterion fails."
+ },
+ "usage": {
+  "input_tokens": 3054,
+  "output_tokens": 1149
+ }
+}

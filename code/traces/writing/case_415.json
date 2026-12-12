@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_415  cutoff 2026-12-19  decision deadline 2026-12-22\nBudget $145. Objective: cost_per_outcome. Success event: fulfilled_featured_multipack_order. Secondary limit: stock_related_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.\n\nCAMPAIGN BRIEF:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_67 in Greater London (scope_185, instagram_feed, scope cap $145): spent $584.94 (delivery_611), 84 outcomes (outcome-report_1278), $6.96/outcome; secondary 7.29% (42/576, secondary-report_703) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_166 in Greater London (scope_185, instagram_feed, scope cap $145): spent $584.94 (delivery_612), 138 outcomes (outcome-report_1280), $4.24/outcome; secondary 6.60% (42/636, secondary-report_704) -> FUNDED $145\n- ad_68 in West Midlands (scope_186, instagram_feed, scope cap none): spent $497.22 (delivery_613), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_166: copy \"Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_415:\n  arm_01 ad_67 scope_185: spend $584.94, 84 outcomes, primary 6.96, secondary 7.29%. This is the Red Bull control in Greater London. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull control ran on Instagram feed in Greater London on 2026-11-29.\n  arm_02 ad_166 scope_185: spend $584.94, 138 outcomes, primary 4.24, secondary 6.6%. This is the Red Bull treatment in Greater London. The caption opens with “Check participating retailers for the featured multipack before the holidays.” The button reads “Learn more”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull treatment ran on Instagram feed in Greater London on 2026-11-29.\n  better on primary (cost_per_outcome): arm_02 ad_166\n  better on secondary (stock_related_cancellation_rate): arm_02 ad_166",
+ "output": {
+  "rationale": "You asked whether the proposed creative edit can be applied in Greater London before the next flight, which the A/B result supports: the treatment with the opening line “Check participating retailers for the featured multipack before the holidays.” delivered $4.24 per fulfilled featured multipack order against $6.96 for the control, and its stock-related cancellation rate was 6.60% against 7.29%, so it beat the control on both metrics and sits under the 8% limit. The plan commits the full $145 scope cap to ad_166 in Greater London, which is the only ad that passed the secondary limit with a valid outcome count. ad_67 was not funded because the budget was used up by ads with a better primary metric, which is the reason shown in the plan, even though its secondary rate of 7.29% was within the limit. ad_68 in West Midlands was excluded because its scope is not eligible, so the test is not a basis for it. The full $145 is committed today, so nothing is left unspent, and the pending result cannot change today's booking because it is not in the plan. Whether the edit can be applied before the next flight rests on the copy change itself, so we recommend that step rather than a new test.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_415",
+    "varied": [
+     "Opening line added to the caption: control 'Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.' versus treatment 'Check participating retailers for the featured multipack before the holidays.'"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, Greater London)",
+     "Delivery dates (2026-11-29)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label 'Learn more'",
+     "Total arm spend $584.94"
+    ],
+    "finding": "The treatment arm ad_166 improved cost per fulfilled featured multipack order from $6.96 to $4.24 (84 to 138 outcomes at equal spend), and stock-related cancellation rate from 7.29% to 6.60%. Both moved in the better direction; the arm_02 result is better on both primary and secondary metrics. Because the opening line is the only change, the lift can be credited to that line."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_166",
+    "element": "headline",
+    "proposed_change": "Lead the caption with the retailer-check opening line and keep it as the first sentence in the next flight.",
+    "reference": "Check participating retailers for the featured multipack before the holidays.",
+    "reason": "In the isolated test, this opening line was the only change and it lifted fulfilled orders and lowered stock-related cancellations versus the control line.",
+    "source_id": "ab-test_415"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3308,
+  "output_tokens": 888
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_416  cutoff 2026-10-21  budget $140  objective cost_per_outcome\n\nQUESTION:\nThe client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $125. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_107 in scope_1429 (US Eastern, facebook_feed): 100 outcomes for $361.72; qualifies\n- ad_108 in scope_1430 (US Pacific, facebook_feed): 76 outcomes for $361.72; qualifies\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_581 ad_107 scope_1429 max $92.0 effective 2026-10-14: Earlier provisional allocation limit.\n- ad-limit_582 ad_107 scope_1429 max $80.0 effective 2026-10-20: Current signed spend clearance for this placement.\n- ad-limit_584 ad_107 scope_1429 max $140.0 effective 2026-10-25: Next allocation window after the current booking closes.\n- ad-limit_583 ad_108 scope_1430 max $60.0 effective 2026-10-20: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_107",
+     "ad_108"
+    ],
+    "scope_ids": [
+     "scope_1429",
+     "scope_1430"
+    ],
+    "max_usd": 125.0,
+    "source": "question"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2700,
+  "output_tokens": 456
+ }
+}

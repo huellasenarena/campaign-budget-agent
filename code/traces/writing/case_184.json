@@ -1,0 +1,49 @@
+{
+ "prompt": "CASE case_184  cutoff 2026-04-25  decision deadline 2026-04-29\nBudget $155. Objective: cost_per_outcome. Success event: attended_eligible_kangoo_e_tech_test_drive. Secondary limit: dealer_no_show_rate <= 18%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in attended eligible Kangoo E-Tech test drives. What can we claim and where could we repeat it? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nCAMPAIGN BRIEF:\n# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n\nPLAN AND METRICS (computed by code, final):\n- ad_75 in Greater London (scope_196, instagram_feed, scope cap $155): spent $734.34 (delivery_628), 72 outcomes (outcome-report_1312), $10.20/outcome; secondary 16.67% (80/480, secondary-report_721) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_169 in Greater London (scope_196, instagram_feed, scope cap $155): spent $734.34 (delivery_629), 156 outcomes (outcome-report_1314), $4.71/outcome; secondary 17.36% (105/605, secondary-report_722) -> FUNDED $155\n- ad_76 in West Midlands (scope_197, instagram_feed, scope cap none): spent $624.24 (delivery_630), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_169: copy \"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"See Details\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_184:\n  arm_01 ad_75 scope_196: spend $734.34, 72 outcomes, primary 10.2, secondary 16.67%. This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-07-19.\n  arm_02 ad_169 scope_196: spend $734.34, 156 outcomes, primary 4.71, secondary 17.36%. This is the Renault treatment in Greater London. The caption opens with “Ask a participating dealer to book a Kangoo E-Tech electric test drive.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault treatment ran on Instagram feed in Greater London on 2025-07-19.\n  better on primary (cost_per_outcome): arm_02 ad_169\n  better on secondary (dealer_no_show_rate): arm_01 ad_75",
+ "output": {
+  "rationale": "Your question asks what can be claimed from the test, which element earned the gain, and where it could be repeated, and it asks us to count one attended Kangoo E-Tech test drive per eligible business in the featured trim. The test shows ad_169 lowered cost per attended eligible test drive to $4.71 from $10.20, but it changed two things at once: the opening line and the CTA, so we cannot credit the opening line alone. Its dealer no-show rate of 17.36% was worse than the control's 16.67%, though it still passed the 18% limit. Ad_169 received the $155 Greater London allocation because it had the better primary result and stayed within the secondary limit, while ad_75 was not funded because the budget was used up by ads with a better primary metric. Ad_76 in West Midlands received nothing because its scope is not eligible, and it has no confirmed outcomes or secondary result. The full $155 is committed, so nothing is unspent, and the decision deadline does not change today's booking.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_184",
+    "varied": [
+     "Opening line of ad copy",
+     "CTA changed from Learn More to See Details"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement",
+     "Delivery dates 2025-07-19",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend $734.34"
+    ],
+    "finding": "Cost per attended eligible test drive improved from $10.20 (ad_75, 72 outcomes) to $4.71 (ad_169, 156 outcomes), so ad_169 is better on primary (cost_per_outcome). Dealer no-show rate worsened from 16.67% to 17.36%, so ad_75 is better on secondary (dealer_no_show_rate). The test changed the opening line and CTA together, so the gain cannot be credited to the single creative edit alone."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_169",
+    "element": "headline",
+    "proposed_change": "Keep the opening line that asks a participating dealer to book the test drive, and test it separately from the CTA change to isolate its effect.",
+    "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.",
+    "reason": "The opening line is part of the bundled change that produced the primary gain, so isolating it shows whether the line or the CTA drove the result.",
+    "source_id": "ab-test_184"
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "element": "CTA",
+    "proposed_change": "Test a dealer-booking CTA in West Midlands only after its scope is made eligible, since its current Book Now copy has no confirmed outcomes.",
+    "reference": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+    "reason": "No outcome or secondary data exists for this ad, so it cannot be judged until it runs in an eligible scope.",
+    "source_id": "ab-test_184"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3384,
+  "output_tokens": 987
+ }
+}

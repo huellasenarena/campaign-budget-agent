@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_436  cutoff 2026-12-17  budget $145  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_67 in scope_919 (Greater London, youtube_in_feed): 234 outcomes for $1344.72; qualifies\n- ad_68 in scope_920 (West Midlands, youtube_in_feed): 156 outcomes for $1344.72; qualifies\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_340 ad_67 scope_919 max $145.0 effective 2026-12-11: Provisional allocation before review of featured multipacks in the local fulfillment window.\n- ad-limit_341 ad_67 scope_919 max $0.0 effective 2026-12-16: Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.\n- ad-limit_342 ad_67 scope_919 max $145.0 effective 2026-12-21: Next release for featured multipacks in the local fulfillment window.\n- ad-limit_343 ad_68 scope_920 max $72.0 effective 2026-12-16: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_919",
+    "reason": "Ad limit note sets availability to $0 effective 2026-12-16 and states availability is local and cannot be transferred.",
+    "source": "ad-limit_341"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2578,
+  "output_tokens": 677
+ }
+}

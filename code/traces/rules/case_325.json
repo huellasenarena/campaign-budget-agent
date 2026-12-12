@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_325  cutoff 2026-08-23  budget $120  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2180 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_46 in scope_1238 (Northeast, facebook_feed): 60 outcomes for $291.36; qualifies\n- ad_47 in scope_1238 (Northeast, facebook_feed): 48 outcomes for $291.36; qualifies\n\nADS:\n- ad_46: copy \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\n- ad_47: copy \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2384,
+  "output_tokens": 192
+ }
+}

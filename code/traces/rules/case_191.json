@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_191  cutoff 2026-07-15  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for retained Soundgear Clips orders before the next operating cutoff? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_117 in scope_756 (California, instagram_reels): 231 outcomes for $971.3; qualifies\n- ad_118 in scope_757 (Florida, instagram_reels): 165 outcomes for $971.3; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_200 ad_117 scope_756 max $150.0 effective 2026-07-09: Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.\n- ad-limit_201 ad_117 scope_756 max $0.0 effective 2026-07-14: Updated operations approval for Soundgear Clips stock in the eligible delivery zone. Availability is local and cannot be transferred.\n- ad-limit_202 ad_117 scope_756 max $150.0 effective 2026-07-19: Next release for Soundgear Clips stock in the eligible delivery zone.\n- ad-limit_203 ad_118 scope_757 max $75.0 effective 2026-07-14: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_756",
+    "reason": "Availability is zero as of 2026-07-14 per the updated operations approval; the availability is local and cannot be transferred.",
+    "source": "ad-limit_201"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2605,
+  "output_tokens": 498
+ }
+}

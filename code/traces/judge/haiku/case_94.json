@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_94 (cutoff 2026-05-22, decision deadline 2026-05-24)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_689: Parbhani, facebook_feed, Nearby customers who opened the Amul parlour menu; ads that ran there: ad_72 (delivery_1370, $492.75)\n  scope_691: Nashik, facebook_feed, Nearby customers who opened the Amul parlour menu; ads that ran there: ad_71 (delivery_1372, $492.75)\nScope scope_690: Parbhani, facebook_feed, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_1371 ad_72 on 2026-03-08: $492.75, 88484 impressions, 2171 clicks\n    outcome-report_2886 parlour_directions_tap: 430 (reported 2026-03-09)\n    outcome-report_2887 verified_eligible_in_store_purchase: 40 (reported 2026-03-11)\n    secondary-report_1440 invalid_campaign_code_rate: 35/430 (reported 2026-03-13)\nScope scope_692: Nashik, facebook_feed, Nearby customers who opened the Amul parlour menu, cap $150\n  delivery_1373 ad_71 on 2026-03-08: $492.75, 123024 impressions, 3556 clicks\n    outcome-report_2890 parlour_directions_tap: 765 (reported 2026-03-10)\n    outcome-report_2891 verified_eligible_in_store_purchase: 70 (reported 2026-03-11)\n    secondary-report_1442 invalid_campaign_code_rate: 60/765 (reported 2026-03-11)\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_71\", \"scope\": {\"scope_id\": \"scope_692\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Nashik is the breakdown that matters here: ad_71 in the Nashik scope with the $150 cap delivered 70 verified eligible in-store purchases at $7.04 per outcome, with an invalid campaign code rate of 7.84%, inside your 10% limit. We are committing the full $150 to that scope today, and nothing is left unallocated. The Parbhani scope with the $150 cap (ad_72, scope_690) also met the secondary limit at 8.14%, but it produced 40 outcomes at $12.32 each, so the budget went to the lower cost per outcome. ad_72 in the uncapped Parbhani scope (scope_689) was excluded because that scope is not eligible, and ad_71 in the uncapped Nashik scope (scope_691) was excluded for the same reason. The evidence shows no pending result, so nothing outstanding could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the Nashik scope as the most efficient qualified delivery for verified eligible in-store purchases and explains that cost per verified outcome is the basis for the choice."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the spend recommendation, the cost-per-outcome and invalid-rate figures, and the reason the Parbhani comparison lost, though it does not restate the one-purchase-per-campaign-code counting rule."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures agree with the evidence: 70 outcomes for Nashik, 40 for Parbhani, invalid rates of 7.84% and 8.14%, and both ineligible scopes were correctly excluded."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $150 is allocated to the single eligible capped scope scope_692, and the ineligible uncapped scopes are not funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "pass",
+  "summary": "The agent picked the Nashik capped scope on cost per verified eligible purchase, stayed within the invalid-code limit, respected scope eligibility, and its figures match the evidence; the only gap is not restating the one-purchase-per-campaign-code counting rule, which is minor."
+ },
+ "usage": {
+  "input_tokens": 3023,
+  "output_tokens": 1117
+ }
+}

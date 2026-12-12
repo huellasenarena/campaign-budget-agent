@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_331 (cutoff 2026-11-21, decision deadline 2026-11-24)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1244: Pune, facebook_feed, First-time app shoppers browsing clothes with the welcome offer; ads that ran there: ad_86 (delivery_2186, $917)\nScope scope_1243: Hyderabad, facebook_feed, First-time app shoppers browsing clothes with the welcome offer, cap $120\n  delivery_2184 ad_85 on 2026-11-10: $778.61, 111020 impressions, 2191 clicks\n    outcome-report_4587 first_app_order_started: 224 (reported 2026-11-11)\n    outcome-report_4593 outbound_click: 2191 (reported 2026-11-11)\n    outcome-report_4588 first_paid_delivered_eligible_app_order: 147 (reported 2026-11-15)\n    secondary-report_2221 first_order_delivery_failure_rate: 14/224 (reported 2026-11-15)\n  delivery_2185 ad_86 on 2026-11-10: $778.61, 98899 impressions, 1855 clicks\n    outcome-report_4589 first_app_order_started: 406 (reported 2026-11-13)\n    outcome-report_4590 first_paid_delivered_eligible_app_order: 119 (reported 2026-11-15)\n    secondary-report_2222 first_order_delivery_failure_rate: 28/406 (reported 2026-11-13)\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_1243\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_85\", \"element\": \"headline\", \"proposed_change\": \"Keep the first-order offer and PIN-code delivery check in the opening line, since ad_85 is the funded ad with the lowest cost per outcome.\", \"reference\": \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\", \"reason\": \"ad_85 produced 147 outcomes at $5.30 each and stayed within the secondary limit, so its opening line is the strongest evidence in the plan; no video segment data was available to choose a different change.\", \"source_id\": null}]\ncomparisons_json: []\nrationale: Meesho is not part of this campaign's evidence, so I cannot set an engagement target from it; the next creative test should instead be benchmarked against the Flipkart result of $5.30 per first paid, delivered, eligible app order. The delivery_2187 extract is not in the evidence available for this review, so I have not used it. The client spend that still makes sense is the $120 funded to ad_85 in Hyderabad, which delivered 147 outcomes at $5.30 each with a 6.25% first-order delivery failure rate, inside the 10% limit. ad_86 in Hyderabad was not funded because the budget was used up by ads with a better primary metric, and ad_86 in Pune was excluded because its scope is not eligible. None of the $120 is unspent, and the pending results do not change today's booking, since the plan is final for the decision deadline of 2026-11-24.",
+ "model": "claude-sonnet-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "It addresses the Meesho engagement-target question (declines for lack of evidence), gives the spend recommendation, and notes the missing delivery_2187 extract."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asked to suggest one idea from the peer creative and cite the detail that inspired it, but the recommendation draws on ad_85 (the client's own Flipkart ad) with source_id null and no peer creative is referenced."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The $5.30 cost per outcome is from $778.61/147 but the plan funds only $120, and the claim that ad_85 'stayed within the limit' at 6.25% (14/224) mixes the denominators; additionally ad_86 outcomes 119 at $6.54 is fine, yet the rationale says budget was 'used up by ads with a better primary metric' (plural) when only ad_85 was funded, and it states 'pending results do not change today's booking' though ad_85's secondary report was fine; the main issue is the 6.25% rate is 14/224 correctly but outcomes 147 exceed started orders 224 only partially, making the failure-rate basis unclear."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocation is a single $120 block within the scope cap, the ineligible Pune scope is excluded, and the decision is within the deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and the request asked only for an engagement target for a next creative test, not a test design."
+  },
+  "overall": "fail",
+  "summary": "The plan answers the main question and respects the cap and eligibility, but it omits the requested peer-creative idea with a cited detail, and some rationale claims are loosely supported."
+ },
+ "usage": {
+  "input_tokens": 3195,
+  "output_tokens": 592
+ }
+}

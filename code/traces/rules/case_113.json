@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_113  cutoff 2026-04-07  budget $174  objective cost_per_outcome\n\nQUESTION:\nFanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_311 (US Eastern, workspace_prompt): 26 outcomes for $109; qualifies\n- ad_61 in scope_311 (US Eastern, workspace_prompt): 33 outcomes for $109; already excluded: secondary 14.8% fails <= 12%\n- ad_61 in scope_312 (US Pacific, workspace_prompt): 20 outcomes for $109; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_45 ad_58 scope_311 max $93.0 effective 2026-04-02: Provisional clearance before the placement review.\n- ad-limit_46 ad_58 scope_311 max $45.0 effective 2026-04-06: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2564,
+  "output_tokens": 670
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_178 (cutoff 2026-08-22, decision deadline 2026-08-25)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for unique confirmed AI factory guide downloads? Explain which breakdown matters. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_746: West Coast, facebook_feed, Infrastructure teams pricing their first DGX deployment; ads that ran there: ad_46 (delivery_1456, $854.48), ad_47 (delivery_1457, $605.24)\nScope scope_744: Northeast, facebook_feed, Infrastructure teams pricing their first DGX deployment, cap $120\n  delivery_1452 ad_46 on 2026-06-26: $320.44, 36153 impressions, 909 clicks\n    outcome-report_3054 guide_form_submitted: 252 (reported 2026-06-27)\n    outcome-report_3055 unique_confirmed_ai_factory_guide_download: 68 (reported 2026-06-29)\n    secondary-report_1521 failed_guide_delivery_rate: 12/252 (reported 2026-07-01)\n  delivery_1453 ad_47 on 2026-06-26: $320.44, 23635 impressions, 733 clicks\n    outcome-report_3056 guide_form_submitted: 192 (reported 2026-06-27)\n    outcome-report_3057 unique_confirmed_ai_factory_guide_download: 36 (reported 2026-06-29)\n    secondary-report_1522 failed_guide_delivery_rate: 12/192 (reported 2026-06-30)\nScope scope_745: Northeast, facebook_feed, Infrastructure teams pricing their first DGX deployment, cap $0\n  delivery_1454 ad_46 on 2026-06-26: $320.44, 33062 impressions, 1882 clicks\n    outcome-report_3058 guide_form_submitted: 568 (reported 2026-06-29)\n    outcome-report_3059 unique_confirmed_ai_factory_guide_download: 32 (reported 2026-06-29)\n    secondary-report_1523 failed_guide_delivery_rate: 32/568 (reported 2026-06-30)\n  delivery_1455 ad_47 on 2026-06-26: $320.44, 28656 impressions, 1333 clicks\n    outcome-report_3060 guide_form_submitted: 429 (reported 2026-06-27)\n    outcome-report_3061 unique_confirmed_ai_factory_guide_download: 84 (reported 2026-06-29)\n    secondary-report_1524 failed_guide_delivery_rate: 27/429 (reported 2026-06-29)\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_744\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The next $120 should go to ad_46 in the Northeast under scope_744, which delivered the lowest cost per unique confirmed AI factory guide download at $4.71 and a 4.76% failed guide delivery rate, within the 8% limit. The breakdown that matters is ad by scope, because each Northeast scope has its own cap and cost per outcome differs across them. ad_47 in Northeast scope_744 was not funded because the budget was used up by ads with a better primary metric, and ad_47 in Northeast scope_745 was not funded because the scope_745 scope cap was used up by ads with a better primary metric, even though its $3.81 cost per outcome was lower. ad_46 in scope_745 ($10.01) and ad_47 in scope_745 were also not funded for the same budget-use reasons shown in the plan. Both West Coast ads were excluded because scope_746 is not eligible, so their spend and missing outcomes cannot count toward the decision. The full $120 is allocated with nothing left unspent, and the plan has no pending result that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the funded ad and scope, explains that the ad-by-scope breakdown matters, and gives cost per outcome and failed-delivery figures that match the request's question."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the efficient-delivery location, the breakdown that matters, and the spend allocation, and the answer covers all three, with the full $120 allocated."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says scope_745's cap was used up by better ads, but the evidence shows scope_745 has a $0 cap, so it could never have been funded for that reason."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $120 allocation stays within scope_744's $120 cap, does not use ineligible West Coast scope_746, and respects the 8% failed-delivery limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "fail",
+  "summary": "The recommendation (ad_46 in scope_744 at $120) matches the evidence, with correct cost-per-outcome and failed-rate arithmetic. However, the rationale misstates why scope_745 was excluded: its cap is $0, not used up, which would mislead the client about the reason for not funding it."
+ },
+ "usage": {
+  "input_tokens": 3402,
+  "output_tokens": 1513
+ }
+}

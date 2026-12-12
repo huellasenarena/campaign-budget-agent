@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_575 (cutoff 2026-05-14, decision deadline 2026-05-16)\nBudget $150; objective cost_per_outcome; success event retained_eligible_stack_case_order; limit eligible_case_return_rate <= 10%\nQuestion: The latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nBrief:\n# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_1029: Mumbai, instagram_feed, iPhone owners who opened the Stack case fit guide, cap $75\n  delivery_1877 ad_34 on 2025-11-10: $521.36, 98755 impressions, 3254 clicks\n    outcome-report_3945 case_order_placed: 376 (reported 2025-11-11)\n    outcome-report_3946 retained_eligible_stack_case_order: 160 (reported 2025-11-17)\n    secondary-report_1946 eligible_case_return_rate: 32/376 (reported 2025-11-18)\n  delivery_1878 ad_33 on 2025-11-10: $521.36, 121338 impressions, 4096 clicks\n    outcome-report_3947 case_order_placed: 1060 (reported 2025-11-13)\n    outcome-report_3948 retained_eligible_stack_case_order: 112 (reported 2025-11-17)\n    outcome-report_3951 planning_deck_credited_outcomes: 160 (reported 2025-11-19)\n    secondary-report_1947 eligible_case_return_rate: 80/1060 (reported 2025-11-18)\n  ad-limit_450 ad_34: max $75.0, capacity None, effective 2026-05-13: Placement approval for this variant and segment.\n  ad-limit_451 ad_33: max $75.0, capacity None, effective 2026-05-13: Placement approval for this variant and segment.\nScope scope_1030: Delhi NCR, instagram_feed, iPhone owners who opened the Stack case fit guide, cap $35\n  delivery_1879 ad_34 on 2025-11-10: $553.92, 152272 impressions, 5428 clicks\n    outcome-report_3949 case_order_placed: 1392 (reported 2025-11-12)\n    outcome-report_3950 retained_eligible_stack_case_order: 88 (reported 2025-11-17)\n    secondary-report_1948 eligible_case_return_rate: 108/1392 (reported 2025-11-19)\nAd ad_33: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\nAd ad_34: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_34\", \"scope\": {\"scope_id\": \"scope_1029\"}, \"allocation_usd\": 75}, {\"ad_variant_id\": \"ad_34\", \"scope\": {\"scope_id\": \"scope_1030\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 40\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We recommend funding ad_34, the Stack Leatherette fit-and-finish version, at $75 in Mumbai and $35 in Delhi NCR, for $110 of the $150 budget. Mumbai is where it earns the most: $3.26 per retained eligible case order across 160 orders, with an eligible case return rate of 8.51%, under your 10% limit. Delhi NCR also passes the return limit at 7.76%, but its cost per retained order is higher at $6.29. Ad_33 in Mumbai was not funded because the $75 Mumbai scope cap was used up by ad_34, which has the better cost per retained order ($3.26 versus $4.66); its 7.55% return rate passes, but that does not change the primary ranking. The remaining $40 stays unspent because the approved room in both markets is used up by the funded placements, and no other ad in the plan has eligible room. Your scope and ad-level placement caps (ad-limit_450 and ad-limit_451) set these amounts.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the version (ad_34), the markets, and the per-market amounts, which answers which version to fund, where, and how much, though it never explains the deck's conflicting credit to ad_33."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a funding allocation and no additional items such as a test, timestamp, or creative brief."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost-per-retained-order and return-rate figures ($3.26, 8.51%, $6.29, 7.76%, $4.66, 7.55%) all match the delivery and secondary reports."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations of $75 and $35 stay within the effective scope caps, the $110 total is under the $150 budget, and the unspent $40 is justified by fully used market room."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation is correct and well supported by the evidence, but the rationale ignores the planning deck's 160-order credit to ad_33, which matches ad_34's reported retained count and should have been flagged for the client."
+ },
+ "usage": {
+  "input_tokens": 3550,
+  "output_tokens": 1872
+ }
+}

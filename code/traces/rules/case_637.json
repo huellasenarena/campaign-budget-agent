@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_637  cutoff 2026-11-22  budget $150  objective cost_per_outcome\n\nQUESTION:\nFinance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment. Compare the mature workflow results and protect the verification limit. Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum. For the booked ad, count one first workflow with verified output after an attributed new installation.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_328 (Northeast, facebook_feed): 19 outcomes for $80; qualifies\n- ad_142 in scope_328 (Northeast, facebook_feed): 22 outcomes for $80; already excluded: secondary 8.3% fails <= 6%\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_142: copy \"Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_70 ad_139 scope_328 max $120.0 effective 2026-11-22: Signed Northeast rollout clearance for the workflow-led ad.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2494,
+  "output_tokens": 533
+ }
+}

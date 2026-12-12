@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_529  cutoff 2026-09-24  budget $125  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for retained eligible Air Monarch IV orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_92 in scope_994 (California, facebook_feed): 140 outcomes for $637; qualifies\n- ad_93 in scope_994 (California, facebook_feed): 200 outcomes for $637; qualifies\n- ad_93 in scope_995 (New York, facebook_feed): 110 outcomes for $676.8; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_412 ad_92 scope_994 max $62.0 effective 2026-09-23: Placement approval for this variant and segment.\n- ad-limit_413 ad_93 scope_994 max $62.0 effective 2026-09-23: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2501,
+  "output_tokens": 398
+ }
+}

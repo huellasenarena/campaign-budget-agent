@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_457  cutoff 2026-05-22  budget $150  objective cost_per_outcome\n\nQUESTION:\nUse the Nashik receipt pilot to reserve the next slot. The account team wants to reuse the opening. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_71 in scope_189 (Nashik, facebook_feed): 48 outcomes for $352.23; qualifies\n- ad_167 in scope_189 (Nashik, facebook_feed): 24 outcomes for $211.32; qualifies\n- ad_167 in scope_189 (Nashik, facebook_feed): 57 outcomes for $140.91; qualifies\n\nADS:\n- ad_167: copy \"Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_706 ad_167 scope_189 max $150.0 effective 2026-05-21: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.\n- ad-limit_705 ad_71 scope_189 max $150.0 effective 2026-05-21: For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2820,
+  "output_tokens": 774
+ }
+}

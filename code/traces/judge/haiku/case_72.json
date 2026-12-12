@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_72 (cutoff 2026-11-21, decision deadline 2026-11-24)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_1984 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1098: Pune, facebook_feed, First-time app shoppers browsing clothes with the welcome offer; ads that ran there: ad_86 (delivery_1983, $905.38)\nScope scope_1097: Hyderabad, facebook_feed, First-time app shoppers browsing clothes with the welcome offer, cap $120\n  delivery_1981 ad_85 on 2026-11-10: $768.74, 134162 impressions, 2191 clicks\n    outcome-report_4162 first_app_order_started: 224 (reported 2026-11-11)\n    outcome-report_4168 outbound_click: 2191 (reported 2026-11-11)\n    outcome-report_4163 first_paid_delivered_eligible_app_order: 147 (reported 2026-11-15)\n    secondary-report_2047 first_order_delivery_failure_rate: 14/224 (reported 2026-11-15)\n  delivery_1982 ad_86 on 2026-11-10: $768.74, 101762 impressions, 1868 clicks\n    outcome-report_4164 first_app_order_started: 406 (reported 2026-11-11)\n    outcome-report_4165 first_paid_delivered_eligible_app_order: 119 (reported 2026-11-15)\n    secondary-report_2048 first_order_delivery_failure_rate: 28/406 (reported 2026-11-14)\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_1097\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asked whether Meesho can set an engagement target for the next test, which spend still makes sense for first paid delivered eligible app orders, and which breakdown matters. The plan funds ad_85 in Hyderabad with the full $120 scope cap, since it has the lower cost per outcome at $5.23 and passes the 10% delivery-failure limit at 6.25%. ad_86 in Hyderabad was not funded because the budget was used up by ads with a better primary metric, even though its secondary rate of 6.90% also passed. ad_86 in Pune was excluded because its scope is not eligible, so it has no confirmed outcomes and no secondary reading. The $120 committed is the full amount available for this scope, and nothing is unspent, so no portion of the budget is held back. Because the plan is computed from delivery_1981 and the outcome and secondary reports dated through the cutoff, the Meesho engagement target should use the ad_85 cost per outcome of $5.23 as the reference; the test decision does not need a separate pending result.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The answer never addresses Meesho, which appears nowhere in the evidence, and it reasons from delivery_1981 rather than the requested reference extract delivery_1984."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "No peer-creative idea is suggested and no detail is cited, and creative_recommendations_json is empty despite the explicit request."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $5.23 cost per outcome (768.74/147), the 6.25% failure rate (14/224), and the 6.90% rate (28/406) match the evidence, though the claim that ads were left out because of a better primary metric is loosely framed."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $120 scope cap is respected and the Pune ineligible scope is excluded, though the $550 of the $670 budget that is never allocated is not explained."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test is proposed and the request does not explicitly ask for one."
+  },
+  "overall": "fail",
+  "summary": "The response misreads the request by discussing Meesho and using delivery_1981 instead of delivery_1984, omits the requested peer-creative idea and citation, and leaves most of the budget unexplained, though its computed figures are accurate."
+ },
+ "usage": {
+  "input_tokens": 3050,
+  "output_tokens": 1678
+ }
+}

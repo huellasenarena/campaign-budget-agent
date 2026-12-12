@@ -1,0 +1,70 @@
+{
+ "prompt": "CASE case_246  cutoff 2026-10-08  decision deadline 2026-10-11\nBudget $125. Objective: cost_per_outcome. Success event: first_submitted_review_of_passing_agent_change. Secondary limit: first_exercise_test_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current production clearance. Interpret the existing experiment and propose one change the client could actually test. Count one first submitted review of the assigned agent change after it passes the starter tests. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_206 in Northeast (scope_1190, linkedin_feed, scope cap $125): spent $473.16 (delivery_2113), 31 outcomes (outcome-report_5246), $15.26/outcome; secondary 8.96% (36/402, secondary-report_2161); ad cap $125 (ad-limit_855) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_207 in Northeast (scope_1190, linkedin_feed, scope cap $125): spent $473.16 (delivery_2114), 42 outcomes (outcome-report_5247), $11.27/outcome; secondary 8.70% (36/414, secondary-report_2162); ad cap $125 (ad-limit_856) -> FUNDED $125\n- ad_137 in West Coast (scope_1191, linkedin_feed, scope cap none): spent $561.84 (delivery_2115), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_137: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n- ad_206: copy \"Open the assigned starter repository, run the tests, then submit your first review.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_207: copy \"Open the assigned starter repository, run the tests, then submit your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_851 ad_206 scope_1190 max $125.0 capacity None effective 2026-10-05: Preliminary slot spec superseded by the signed handoff. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.\n- ad-limit_855 ad_206 scope_1190 max $125.0 capacity None effective 2026-10-07: Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_853 ad_207 scope_1190 max $125.0 capacity None effective 2026-10-05: Preliminary slot spec superseded by the signed handoff. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.\n- ad-limit_856 ad_207 scope_1190 max $125.0 capacity None effective 2026-10-07: Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_246:\n  arm_01 ad_207 scope_1190: spend $473.16, 42 outcomes, primary 11.27, secondary 8.7%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_206 scope_1190: spend $473.16, 31 outcomes, primary 15.26, secondary 8.96%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_01 ad_207\n  better on secondary (first_exercise_test_failure_rate): arm_01 ad_207\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_594 delivery_2113 0-0.933s: viewers 7363->5816, 21 CTA clicks\n- video-segment_595 delivery_2113 0.933-2.071s: viewers 5816->4565, 35 CTA clicks\n- video-segment_596 delivery_2113 2.071-2.9s: viewers 4565->4049, 28 CTA clicks\n- video-segment_591 delivery_2114 0-0.96s: viewers 8375->6616, 28 CTA clicks\n- video-segment_592 delivery_2114 0.96-2.131s: viewers 6616->5192, 48 CTA clicks\n- video-segment_593 delivery_2114 2.131-3s: viewers 5192->4606, 38 CTA clicks",
+ "output": {
+  "rationale": "Your question asked for four things: which breakdown matters, what blocks the other ad, what can be committed today, and whether any pending result could change today's booking. Cost per outcome is the breakdown that matters, and it must stay within the 12% first exercise test failure limit. ad_207 is the only funded ad: it reached $11.27 per outcome with an 8.70% secondary rate, and the plan commits its full $125 scope cap today, citing the opening line \"Open the assigned starter repository, run the tests, then submit your first review.\" ad_206 was NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_137 was EXCLUDED because its scope is not eligible. The plan reports no pending result, so nothing outstanding could change today's booking. The remaining $535 of the $660 total is unspent because the Northeast scope cap is $125 and the West Coast scope is ineligible; the plan leaves $0 unallocated within eligible scope. The current production clearance (ad-limit_856 for ad_207, effective 2026-10-07) requires the green-sweater discussion shot with the laptop out of frame, and the earlier open-laptop clearance has been superseded.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_246",
+    "varied": [
+     "presentation (arm_01 ad_207 vs arm_02 ad_206)",
+     "CTA label (traffic handoff reports a difference)"
+    ],
+    "held_fixed": [
+     "eligible randomized audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "finding": "arm_01 ad_207 spent $473.16 for 42 outcomes at $11.27 per outcome with an 8.70% secondary rate; arm_02 ad_206 spent $473.16 for 31 outcomes at $15.26 per outcome with an 8.96% secondary rate. Both metrics were better on arm_01 ad_207. Because presentation and CTA changed together, the result cannot credit either element on its own."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_207",
+    "element": "video opening",
+    "proposed_change": "Test a faster hook in the first second of the approved dialogue teaser so the starter-repository line appears before the first drop-off.",
+    "reference": "00:00-00:01",
+    "reason": "Viewers fell from 7363 to 5816 in the first 0.933s of delivery_2113 and from 8375 to 6616 in the first 0.96s of delivery_2114, the steepest early losses in both deliveries.",
+    "source_id": "video-segment_594"
+   },
+   {
+    "ad_variant_id": "ad_207",
+    "element": "CTA",
+    "proposed_change": "Test the CTA label \"Open the starter exercise\" against the current \"Sign Up\" on the same footage.",
+    "reference": "Open the starter exercise",
+    "reason": "The ad_206 CTA appeared in the arm that lost on both metrics, but the test did not isolate the CTA, so this change needs a clean comparison before anyone relies on it.",
+    "source_id": null
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_207 with current CTA \"Sign Up\"",
+     "ad_207 with CTA \"Open the starter exercise\""
+    ],
+    "varied": [
+     "CTA label only"
+    ],
+    "held_fixed": [
+     "green-sweater discussion footage",
+     "copy",
+     "caption",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "delivery dates"
+    ],
+    "decision_rule": "Keep the variant with the lower cost per first verified agent-change review, provided its first exercise test failure rate is 12% or lower; if the CTA change falls outside the signed clearance, do not run it.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4146,
+  "output_tokens": 2652
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_621  cutoff 2026-11-17  budget $120  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_85 in scope_648 (Hyderabad, facebook_feed): 22 outcomes for $98.05; qualifies\n- ad_86 in scope_648 (Hyderabad, facebook_feed): 13 outcomes for $98.05; qualifies\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_128 ad_86 scope_648 max $60.0 effective 2026-11-16: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2438,
+  "output_tokens": 325
+ }
+}

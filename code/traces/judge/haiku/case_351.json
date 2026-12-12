@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_351 (cutoff 2026-11-07, decision deadline 2026-11-11)\nBudget $155; objective cost_per_outcome; success event first_completed_eligible_trade_in_estimate; limit invalid_estimate_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for first completed eligible trade-in estimates? Explain which breakdown matters. Count the first completed trade-in estimate for a supported device and condition.\n\nBrief:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_864: California, facebook_feed, iPhone shoppers who opened a trade-in quote; ads that ran there: ad_37 (delivery_1639, $743.3), ad_38 (delivery_1640, $743.3)\n  scope_866: New York, facebook_feed, iPhone shoppers who opened a trade-in quote; ads that ran there: ad_37 (delivery_1643, $1982.2), ad_38 (delivery_1644, $1404.1)\nScope scope_865: California, facebook_feed, iPhone shoppers who opened a trade-in quote, cap $155\n  delivery_1641 ad_37 on 2026-10-19: $743.3, 57910 impressions, 2814 clicks\n    outcome-report_3451 trade_in_estimate_started: 924 (reported 2026-10-20)\n    outcome-report_3452 first_completed_eligible_trade_in_estimate: 60 (reported 2026-10-22)\n    secondary-report_1710 invalid_estimate_rate: 49/924 (reported 2026-10-23)\n  delivery_1642 ad_38 on 2026-10-19: $743.3, 67811 impressions, 1516 clicks\n    outcome-report_3453 trade_in_estimate_started: 462 (reported 2026-10-20)\n    outcome-report_3454 first_completed_eligible_trade_in_estimate: 190 (reported 2026-10-22)\n    secondary-report_1711 invalid_estimate_rate: 28/462 (reported 2026-10-22)\nAd ad_37: \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\nAd ad_38: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_38\", \"scope\": {\"scope_id\": \"scope_865\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient qualified delivery for completed eligible trade-in estimates, so the plan funds the California delivery of ad_38, which produced 190 qualifying estimates at $3.91 each with a 6.06% invalid-estimate rate, inside the 8% limit. The breakdown that matters is the scope level (state and placement), because the same ads in the uncapped scopes have no confirmed outcomes or secondary readings and cannot be compared, so they were excluded as ineligible. The California ad_37 run passed the secondary limit at 5.30% but cost $12.39 per outcome, so the budget went to ad_38 instead, and it was not funded because the budget was used up by ads with a better primary metric. The full $155 is committed today, so nothing is left unspent. The pending result from the uncapped runs cannot change today's booking because those scopes are not eligible under the plan's rules. The plan also reflects the testing allowance and the decision deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the California ad_38 delivery as the most efficient qualified option and explains the scope-level breakdown, which is what was asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for the placement recommendation, the breakdown explanation, and the counting rule, and the answer addresses each of them."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_38 'was not funded because the budget was used up by ads with a better primary metric', which contradicts the allocation of the full $155 to ad_38 itself."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one $155 block within the scope_865 cap, leaves nothing partial, and the chosen delivery's 6.06% invalid rate is under the 8% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so no test design is needed."
+  },
+  "overall": "fail",
+  "summary": "The allocation and computed figures are correct, but the rationale contradicts itself by saying the chosen ad was not funded because budget went to better ads, which would mislead the client about the decision."
+ },
+ "usage": {
+  "input_tokens": 3032,
+  "output_tokens": 1138
+ }
+}

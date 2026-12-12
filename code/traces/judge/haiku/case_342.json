@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_342 (cutoff 2026-07-25, decision deadline 2026-07-27)\nBudget $135; objective cost_per_outcome; success event fulfilled_paid_featured_tiramisu_drink_order; limit paid_pickup_cancellation_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nBrief:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_861: Orange County, facebook_feed, Nearby tea shoppers who checked the pickup menu; ads that ran there: ad_102 (delivery_1634, $2683.84), ad_101 (delivery_1635, $1901.04)\nScope scope_859: Los Angeles, facebook_feed, Nearby tea shoppers who checked the pickup menu, cap $0\n  delivery_1630 ad_102 on 2026-07-08: $1006.48, 72701 impressions, 2749 clicks\n    outcome-report_3428 featured_drink_order_placed: 472 (reported 2026-07-10)\n    outcome-report_3429 fulfilled_paid_featured_tiramisu_drink_order: 120 (reported 2026-07-11)\n    secondary-report_1699 paid_pickup_cancellation_rate: 24/472 (reported 2026-07-11)\n  delivery_1631 ad_101 on 2026-07-08: $1006.48, 91113 impressions, 3961 clicks\n    outcome-report_3430 featured_drink_order_placed: 1200 (reported 2026-07-10)\n    outcome-report_3431 fulfilled_paid_featured_tiramisu_drink_order: 56 (reported 2026-07-11)\n    secondary-report_1700 paid_pickup_cancellation_rate: 66/1200 (reported 2026-07-15)\nScope scope_860: Los Angeles, facebook_feed, Nearby tea shoppers who checked the pickup menu, cap $135\n  delivery_1632 ad_102 on 2026-07-08: $1006.48, 62087 impressions, 2567 clicks\n    outcome-report_3432 featured_drink_order_placed: 464 (reported 2026-07-10)\n    outcome-report_3433 fulfilled_paid_featured_tiramisu_drink_order: 48 (reported 2026-07-11)\n    secondary-report_1701 paid_pickup_cancellation_rate: 24/464 (reported 2026-07-13)\n  delivery_1633 ad_101 on 2026-07-08: $1006.48, 93375 impressions, 4245 clicks\n    outcome-report_3434 featured_drink_order_placed: 1165 (reported 2026-07-10)\n    outcome-report_3435 fulfilled_paid_featured_tiramisu_drink_order: 152 (reported 2026-07-11)\n    secondary-report_1702 paid_pickup_cancellation_rate: 65/1165 (reported 2026-07-13)\nAd ad_101: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nAd ad_102: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_101\", \"scope\": {\"scope_id\": \"scope_860\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The most efficient qualified delivery is ad_101 in Los Angeles under scope_860 (capped at $135), which produced 152 fulfilled paid featured tiramisu drink orders at $6.62 each, counting each order ID once, and its paid pickup cancellation rate of 5.58% stays within the 8% limit. The breakdown that matters is market by ad, because the comparison is cost per fulfilled featured order within each delivery, and Orange County delivery is not eligible for funding, so both Orange County ads are EXCLUDED because scope not eligible. The other Los Angeles ads received no money: ad_102 in scope_859 and ad_101 in scope_859 were NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_102 in scope_860 was also NOT FUNDED for the same reason. The full $135 testing allowance is committed to ad_101 in scope_860, so no budget is unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names ad_101 in scope_860 as the most efficient qualified delivery at $6.62 per fulfilled featured order and explains that market by ad is the breakdown that matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the cost per fulfilled order, the cancellation rate against the 8% limit, the breakdown explanation and the allocation, which covers what the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "It says the scope_859 ads were not funded because the budget was used up by better ads, but the evidence shows scope_859 has a $0 cap, and it also calls the $135 the 'testing allowance' when the brief sets the testing allowance at $240."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "No money goes to the ineligible Orange County scopes or to the $0-cap scope_859, and the allocation stays within the $135 budget and the cancellation limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "The request did not ask for a proposed test, and the answer proposes none."
+  },
+  "overall": "fail",
+  "summary": "The allocation and cost figures are correct and the constraints are respected, but the rationale gives a false reason for why the scope_859 ads were not funded (their cap is $0, not budget exhaustion), which would mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3424,
+  "output_tokens": 1488
+ }
+}

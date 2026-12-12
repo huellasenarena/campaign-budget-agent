@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_315 (cutoff 2026-07-14, decision deadline 2026-07-17)\nBudget $150; objective cost_per_outcome; success event retained_eligible_soundgear_clips_order; limit eligible_soundgear_clips_return_rate <= 10%\nQuestion: Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nBrief:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_487: California, instagram_feed, JBL shoppers who opened the clips fit guide, cap $150\n  delivery_1056 ad_117 on 2026-07-03: $85.12, 5042 impressions, 126 clicks\n    outcome-report_2185 soundgear_order_placed: 28 (reported 2026-07-06)\n    outcome-report_2188 retained_eligible_soundgear_clips_order: pending, settles 2026-07-13 (reported 2026-07-11)\n    outcome-report_2189 retained_eligible_soundgear_clips_order: 20 (reported 2026-07-13)\n    secondary-report_1125 eligible_soundgear_clips_return_rate: 2/28 (reported 2026-07-10)\n  delivery_1057 ad_118 on 2026-07-03: $85.12, 6455 impressions, 197 clicks\n    outcome-report_2186 soundgear_order_placed: 50 (reported 2026-07-04)\n    outcome-report_2187 retained_eligible_soundgear_clips_order: 11 (reported 2026-07-10)\n    secondary-report_1126 eligible_soundgear_clips_return_rate: 4/50 (reported 2026-07-10)\n  ad-limit_103 ad_118: max $75.0, capacity None, effective 2026-07-13: Current approved ceiling for this delivery line.\nAd ad_117: \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\nAd ad_118: \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_117\", \"scope\": {\"scope_id\": \"scope_487\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $150 can be committed today, so the answer is yes: the full $150 goes to ad_117 in California on Instagram feed, and nothing is held back. Your goal is retained Soundgear Clips orders at the lowest cost per outcome, and ad_117 delivered 20 qualifying outcomes at $4.26 each, with a 7.14% return rate that stays under your 10% limit. You also asked which breakdown matters: the primary cost per retained order decides the funding, while the return rate only has to stay under 10%. ad_118 received no money because it was NOT FUNDED: the budget was used up by ads with a better primary metric. It also had 11 outcomes at $7.74 each and an 8.00% return rate, and its $75 ad cap (ad-limit_103) would have limited it regardless. The plan spends the full $150 with $0 unallocated, so no budget is left unspent. Your 9-outcome minimum was met by ad_117's 20 confirmed outcomes, so it was not a blocker. The reporting cutoff is 2026-07-14 and the decision deadline is 2026-07-17, so the booking decision is ready for today.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the last $150 can be committed today and gives a single funded plan with its reasoning."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asked for a plan before the booking deadline, the cutoff and deadline dates are stated, and the cost per outcome and return rate are given."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale never mentions the pending retained-order report outcome-report_2188 for ad_117 that settles 2026-07-13, so its $4.26 figure is presented as final without that caveat, and it says the budget went to 'ads' when only ad_117 was funded."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan allocates the full $150 to one scope without exceeding ad_118's $75 cap or the 10% return-rate limit, and it leaves no partial block."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent answers the question clearly and respects the constraints, but its claims omit the pending retained-order result for ad_117 and overstate the 'ads' that were funded, which warrants a caveat rather than a major fault."
+ },
+ "usage": {
+  "input_tokens": 3061,
+  "output_tokens": 1436
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_200  cutoff 2026-07-04  decision deadline 2026-07-08\nBudget $160. Objective: cost_per_outcome. Success event: fulfilled_eligible_first_grocery_order. Secondary limit: substitution_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.\n\nCAMPAIGN BRIEF:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_81 in Atlanta (scope_200, instagram_feed, scope cap $160): spent $790.32 (delivery_634), 78 outcomes (outcome-report_1324), $10.13/outcome; secondary 8.85% (60/678, secondary-report_727) -> FUNDED $160\n- ad_170 in Atlanta (scope_200, instagram_feed, scope cap $160): spent $790.32 (delivery_635), 132 outcomes (outcome-report_1326), $5.99/outcome; secondary pending until 2026-07-09 (secondary-report_728) -> EXCLUDED: secondary pending or missing\n- ad_82 in Chicago (scope_201, instagram_feed, scope cap none): spent $671.82 (delivery_636), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_170: copy \"Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_81: copy \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_82: copy \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_200:\n  arm_01 ad_81 scope_200: spend $790.32, 78 outcomes, primary 10.13, secondary 8.85%. This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Held fixed: The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\n  arm_02 ad_170 scope_200: spend $790.32, 132 outcomes, primary 5.99, secondary None%. This is the Amazon treatment in Atlanta. Added an opening line to the existing ad copy. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”. Held fixed: The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\n  better on primary (cost_per_outcome): arm_02 ad_170",
+ "output": {
+  "rationale": "Atlanta ad_81 is funded at $160 because it met the 10% substitution limit at 8.85% and produced the lowest eligible cost per fulfilled first grocery order among passing ads, at $10.13. ad_170 had a lower cost of $5.99 per outcome, but its secondary substitution result is not due until 2026-07-09, after the cutoff, so it could not be funded and the team cannot yet apply its edit under the rules. ad_82 in Chicago was excluded because its scope is not eligible for this plan and it has no confirmed outcomes or secondary result. The full $160 is allocated, so nothing is left unspent.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_200",
+    "varied": [
+     "Opening line added to the ad caption: 'Check grocery delivery for your ZIP code before building a basket.' (arm_02) versus the original copy opening 'Planning dinners for the week?' (arm_01)"
+    ],
+    "held_fixed": [
+     "Instagram feed placement in Atlanta on 2026-06-19",
+     "Audience eligibility",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA 'Shop Now'",
+     "Total arm spend of $790.32"
+    ],
+    "finding": "arm_02 ad_170 is better on primary cost per fulfilled first grocery order at $5.99 versus $10.13 for arm_01 ad_81, with 132 outcomes versus 78. Secondary substitution rate is pending for arm_02 and was 8.85% for arm_01, so the test does not yet show whether the edit holds up on the substitution limit."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_170",
+    "element": "headline",
+    "proposed_change": "Keep the opening line 'Check grocery delivery for your ZIP code before building a basket.' as the lead line for the Atlanta ad once its secondary result passes.",
+    "reference": "Check grocery delivery for your ZIP code before building a basket.",
+    "reason": "This opening line is the element isolated by ab-test_200, where it produced lower cost per fulfilled first order, but the substitution limit is still unconfirmed.",
+    "source_id": "ab-test_200"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3183,
+  "output_tokens": 734
+ }
+}

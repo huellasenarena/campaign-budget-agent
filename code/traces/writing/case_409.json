@@ -1,0 +1,60 @@
+{
+ "prompt": "CASE case_409  cutoff 2026-01-29  decision deadline 2026-02-01\nBudget $120. Objective: cost_per_outcome. Success event: confirmed_eligible_kit_request. Secondary limit: kit_eligibility_rejection_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nIKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_213 in New York City (scope_1281, google_display, scope cap $120): spent $689.43 (delivery_2238), 49 outcomes (outcome-report_5260), $14.07/outcome; secondary 8.82% (42/476, secondary-report_2266); ad cap $120 (ad-limit_897) -> FUNDED $120\n- ad_212 in New York City (scope_1281, google_display, scope cap $120): spent $689.43 (delivery_2239), 36 outcomes (outcome-report_5261), $19.15/outcome; secondary 9.80% (35/357, secondary-report_2267); ad cap $120 (ad-limit_898) -> EXCLUDED: written rule (ad-limit_898): The signed trafficking handoff approves only the delivered ad and its associated asset, and says to check the media as served. The ad_212 media file is a preview master (wall-anchoring-general-...-preview-...), which is available for production reference only and is not the served asset.\n- ad_02 in Chicago (scope_1282, google_display, scope cap none): spent $301.59 (delivery_2240), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_212\", \"scope_id\": \"scope_1281\", \"reason\": \"The signed trafficking handoff approves only the delivered ad and its associated asset, and says to check the media as served. The ad_212 media file is a preview master (wall-anchoring-general-...-preview-...), which is available for production reference only and is not the served asset.\", \"source\": \"ad-limit_898\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_02: copy \"Get your free kit Safer homes start here\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_212: copy \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n- ad_213: copy \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_895 ad_212 scope_1281 max $120.0 capacity None effective 2026-01-26: Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.\n- ad-limit_898 ad_212 scope_1281 max $120.0 capacity None effective 2026-01-28: Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n- ad-limit_893 ad_213 scope_1281 max $120.0 capacity None effective 2026-01-26: Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.\n- ad-limit_897 ad_213 scope_1281 max $120.0 capacity None effective 2026-01-28: Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n\nCOMPLETED A/B TESTS:\n- ab-test_409:\n  arm_01 ad_213 scope_1281: spend $689.43, 49 outcomes, primary 14.07, secondary 8.82%. The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_212 scope_1281: spend $689.43, 36 outcomes, primary 19.15, secondary 9.8%. The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_01 ad_213\n  better on secondary (kit_eligibility_rejection_rate): arm_01 ad_213",
+ "output": {
+  "rationale": "Your question asked us to check the delivered safety artwork against the current trafficking note, say what the existing comparison supports, name a next edit testable inside the clearance, count eligible kit requests once after fulfillment, decide what can go live today with a cited timestamp, image detail, or line of copy, report both completed arms, and propose one follow-up test while keeping the approved cue, audience, placement, offer, destination, and CTA fixed. ad_213 is funded at $120 of the $120 scope cap because its delivered media, the free-kit family-context image, is the approved served asset under the signed handoff, and its copy reads \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" ad_212 was excluded because its media is a preview master available for production reference only, not the served asset, so it cannot carry the trafficked package. ad_02 was excluded because its Chicago scope is not eligible for this New York placement. The Chicago budget is not part of this plan, so the $120 committed today is the only money allocated and the remaining $0 unallocated is because no other ad passed the rules. The completed comparison favored ad_213 on both measures, with $14.07 per outcome versus $19.15 and 8.82% rejection versus 9.80%, but because the arms differed in presentation and the served-asset check decides eligibility, we treat this as directional support rather than proof of a specific element. The decision deadline is 2026-02-01 and the pending result cannot change today’s booking, so we are committing $120 now.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_409",
+    "varied": [
+     "Presentation of the placement: arm_01 ad_213 versus arm_02 ad_212"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "Placement scope_1281",
+     "Delivery dates",
+     "Qualifying cohort",
+     "Offer",
+     "Destination"
+    ],
+    "finding": "arm_01 (ad_213) spent $689.43 for 49 outcomes at $14.07 per outcome and 8.82% kit eligibility rejection (42/476); arm_02 (ad_212) spent $689.43 for 36 outcomes at $19.15 per outcome and 9.80% rejection (35/357). Better on primary (cost_per_outcome): arm_01 ad_213. Better on secondary (kit_eligibility_rejection_rate): arm_01 ad_213. The test does not isolate a single creative element, so no specific element is credited."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_213",
+    "element": "headline",
+    "proposed_change": "Keep the served media and CTA, and test a model-check headline that names the dresser model before the request, within the approved wall-anchoring safety wording.",
+    "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+    "reason": "This line is the copy on the served ad that drove the better-performing arm, so a headline variant that keeps the same model-check message isolates the words while staying inside the approved handoff.",
+    "source_id": "ad-limit_897"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_213 current served copy",
+     "ad_213 with model-check headline variant"
+    ],
+    "varied": [
+     "Headline wording only"
+    ],
+    "held_fixed": [
+     "Served media free-kit-family-context image",
+     "CTA Learn More",
+     "Audience",
+     "Placement scope_1281",
+     "Offer",
+     "Destination",
+     "Delivery dates"
+    ],
+    "decision_rule": "Prefer the arm with lower cost per unique eligible confirmed kit request; reject any arm whose kit_eligibility_rejection_rate exceeds 12%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4108,
+  "output_tokens": 1189
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_50  cutoff 2026-01-27  budget $166  objective cost_per_outcome\n\nQUESTION:\nIKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit. Reserve the supported rollout in New York City and Chicago first. Use the signed New York placement quote to price the test and decide whether both arms can report by January 31. Count each eligible anchoring-kit request once after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_01 in scope_287 (New York City, facebook_feed): 21 outcomes for $91; qualifies\n- ad_05 in scope_287 (New York City, facebook_feed): 28 outcomes for $91; already excluded: secondary 14.3% fails <= 12%\n- ad_05 in scope_288 (Chicago, facebook_feed): 15 outcomes for $91; qualifies\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_09 ad_01 scope_287 max $91.0 effective 2026-01-22: Provisional clearance before the placement review.\n- ad-limit_10 ad_01 scope_287 max $47.0 effective 2026-01-26: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 15,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2689,
+  "output_tokens": 1033
+ }
+}

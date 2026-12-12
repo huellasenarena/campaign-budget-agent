@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_621 (cutoff 2026-11-17, decision deadline 2026-11-20)\nBudget $120; objective cost_per_outcome; success event first_paid_delivered_eligible_app_order; limit first_order_delivery_failure_rate <= 10%\nQuestion: Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nBrief:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_648: Hyderabad, facebook_feed, New app shoppers who saved an eligible clothing item, cap $120\n  delivery_1302 ad_85 on 2026-11-06: $98.05, 22198 impressions, 685 clicks\n    outcome-report_2739 first_app_order_started: 113 (reported 2026-11-07)\n    outcome-report_2742 first_paid_delivered_eligible_app_order: pending, settles 2026-11-16 (reported 2026-11-14)\n    outcome-report_2743 first_paid_delivered_eligible_app_order: 22 (reported 2026-11-16)\n    secondary-report_1371 first_order_delivery_failure_rate: 8/113 (reported 2026-11-09)\n  delivery_1303 ad_86 on 2026-11-06: $98.05, 12269 impressions, 354 clicks\n    outcome-report_2740 first_app_order_started: 73 (reported 2026-11-09)\n    outcome-report_2741 first_paid_delivered_eligible_app_order: 13 (reported 2026-11-11)\n    secondary-report_1372 first_order_delivery_failure_rate: 6/73 (reported 2026-11-12)\n  ad-limit_128 ad_86: max $60.0, capacity None, effective 2026-11-16: Current approved ceiling for this delivery line.\nAd ad_85: \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\nAd ad_86: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_85\", \"scope\": {\"scope_id\": \"scope_648\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $120 can be committed today, and it can: the full $120 is funded to ad_85 in Hyderabad on facebook_feed, which had 22 confirmed first paid, delivered, eligible app orders at $4.46 each, well above your 11-outcome minimum. Its delivery failure rate of 7.08% is within your 10% limit. ad_86 was NOT FUNDED because the budget was used up by ads with a better primary metric, so it received no money. Nothing is unspent, since the plan allocates the full $120. The result is a fixed plan with no pending result that could change today's booking, so there is nothing to wait for before the deadline. Written rules did not change the plan; there were no exclusions, caps, or blocks, and the minimum-outcome rule was met by the funded option.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The agent directly answers whether the last $120 can be committed today and gives a funding plan before the deadline."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the commit decision, the confirmed outcome count for the funded option, and the delivery failure rate the client asked for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that there is 'no pending result' conflicts with the evidence, which lists outcome-report_2742 for the funded ad_85 as pending and settling 2026-11-16, and the agent never addresses it."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The only written limit, ad-limit_128 capping ad_86 at $60, is respected because ad_86 receives no funding and ad_85 has no cap."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "The funding decision and 11-outcome threshold are supported, but the agent's statement that nothing is pending ignores a pending outcome report for the funded arm, which could mislead the client about the evidence behind the commitment."
+ },
+ "usage": {
+  "input_tokens": 2924,
+  "output_tokens": 1627
+ }
+}

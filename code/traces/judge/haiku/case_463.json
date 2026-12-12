@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_463 (cutoff 2026-09-24, decision deadline 2026-09-27)\nBudget $125; objective cost_per_outcome; success event retained_eligible_air_monarch_iv_order; limit eligible_air_monarch_iv_return_rate <= 10%\nQuestion: The latest performance deck credits one creative for retained eligible Air Monarch IV orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nBrief:\n# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n\nEVIDENCE AT CUTOFF:\nScope scope_940: California, facebook_feed, Air Monarch IV visitors who opened the size guide, cap $62\n  delivery_1753 ad_92 on 2025-12-16: $662.3, 54212 impressions, 1177 clicks\n    outcome-report_3683 air_monarch_order_placed: 240 (reported 2025-12-19)\n    outcome-report_3684 retained_eligible_air_monarch_iv_order: 200 (reported 2025-12-24)\n    secondary-report_1822 eligible_air_monarch_iv_return_rate: 16/240 (reported 2025-12-24)\n  delivery_1754 ad_93 on 2025-12-16: $662.3, 59823 impressions, 2027 clicks\n    outcome-report_3685 air_monarch_order_placed: 440 (reported 2025-12-17)\n    outcome-report_3686 retained_eligible_air_monarch_iv_order: 140 (reported 2025-12-24)\n    outcome-report_3689 planning_deck_credited_outcomes: 200 (reported 2025-12-25)\n    secondary-report_1823 eligible_air_monarch_iv_return_rate: 33/440 (reported 2025-12-23)\n  ad-limit_358 ad_92: max $62.0, capacity None, effective 2026-09-23: Placement approval for this variant and segment.\n  ad-limit_359 ad_93: max $62.0, capacity None, effective 2026-09-23: Placement approval for this variant and segment.\nScope scope_941: New York, facebook_feed, Air Monarch IV visitors who opened the size guide, cap $35\n  delivery_1755 ad_93 on 2025-12-16: $703.7, 55711 impressions, 1030 clicks\n    outcome-report_3687 air_monarch_order_placed: 189 (reported 2025-12-18)\n    outcome-report_3688 retained_eligible_air_monarch_iv_order: 110 (reported 2025-12-24)\n    secondary-report_1824 eligible_air_monarch_iv_return_rate: 9/189 (reported 2025-12-27)\nAd ad_92: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\nAd ad_93: \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_92\", \"scope\": {\"scope_id\": \"scope_940\"}, \"allocation_usd\": 62}, {\"ad_variant_id\": \"ad_93\", \"scope\": {\"scope_id\": \"scope_941\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 28\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and the plan funds ad_92 in California at $62 and ad_93 in New York at $35, leaving $28 unallocated. The client's goal is the lowest cost per retained eligible Air Monarch IV order, and ad_92 in California has the lowest reported cost at $3.31 per outcome, while ad_93 in New York costs $6.40 per outcome; the retained-order result is the one that counts, and the New York and California figures already reflect it. The secondary return-rate limit of 10% is met by all funded placements, with ad_92 in California at 6.67% and ad_93 in New York at 4.76%. Ad_93 in California was not funded: the scope_940 scope cap was used up by ads with a better primary metric, so its cost of $4.73 per outcome and 7.50% return rate did not earn a slot. The unspent $28 remains because the approved ad caps and scope caps limit what each placement can take, and no other placement cleared both the primary metric and the return limit. Per the account note, the remaining room was used wherever delivery results supported it, and the plan applies the placement approvals ad-limit_358 and ad-limit_359 at $62 each as written.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the version, placement and amount for each market and explains the choice on the retained-order cost metric."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation and no test, timestamp, shortfall or creative brief."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited costs ($3.31, $6.40, $4.73) and return rates (6.67%, 4.76%, 7.50%) match the evidence, though the rationale never explicitly flags that the deck's 200 credited outcomes for ad_93 in California conflict with its 140 retained orders."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the $62 and $35 scope caps and the $62 placement approvals, which are effective before the cutoff, and the unspent $28 is explained by those caps."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan is well supported and respects the caps, but it does not explicitly explain the discrepancy between the deck's credited 200 outcomes for ad_93 in California and the 140 retained orders, which is the source of the client's question."
+ },
+ "usage": {
+  "input_tokens": 3361,
+  "output_tokens": 1619
+ }
+}

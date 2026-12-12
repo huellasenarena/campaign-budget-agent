@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_367 (cutoff 2026-06-03, decision deadline 2026-06-05)\nBudget $130; objective cost_per_outcome; success event first_fulfilled_attributed_app_order; limit seven_day_uninstall_rate <= 10%\nQuestion: Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nBrief:\n# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_879: Seattle, facebook_feed, Nearby iPhone users who checked store hours before their commute, cap $130\n  delivery_1664 ad_13 on 2026-05-15: $742.91, 62703 impressions, 1646 clicks\n    outcome-report_3498 attributed_new_install: 567 (reported 2026-05-17)\n    outcome-report_3499 first_fulfilled_attributed_app_order: 133 (reported 2026-05-19)\n    secondary-report_1733 seven_day_uninstall_rate: 42/567 (reported 2026-05-23)\n  ad-limit_300 ad_13: max $130.0, capacity None, effective 2026-05-28: Provisional allocation before review of participating store pickup slots.\n  ad-limit_301 ad_13: max $0.0, capacity 0, effective 2026-06-02: Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.\n  ad-limit_302 ad_13: max $130.0, capacity None, effective 2026-06-06: Next release for participating store pickup slots.\nScope scope_880: Boston, facebook_feed, Nearby iPhone users who checked store hours before their commute, cap $130\n  delivery_1665 ad_12 on 2026-05-15: $742.91, 59982 impressions, 1490 clicks\n    outcome-report_3500 attributed_new_install: 217 (reported 2026-05-18)\n    outcome-report_3501 first_fulfilled_attributed_app_order: 91 (reported 2026-05-19)\n    secondary-report_1734 seven_day_uninstall_rate: 14/217 (reported 2026-05-23)\n  ad-limit_303 ad_12: max $65.0, capacity None, effective 2026-06-02: Approved local backup capacity.\nAd ad_12: \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none\nAd ad_13: \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_12\", \"scope\": {\"scope_id\": \"scope_880\"}, \"allocation_usd\": 65}]\nunallocated_budget_usd: 65\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend you can actually use for first fulfilled orders before the next operating cutoff, and the answer is $65 on the Boston ad (ad_12), which is the only ad with usable capacity as of the cutoff. Seattle's ad_13 received $0 because the operations approval effective 2026-06-02 (ad-limit_301) set its participating store pickup slot cap to $0 with non-transferable local availability, so it is excluded from scope_879. The Boston ad carries $8.16 per outcome and a 6.45% seven-day uninstall rate, which is within the 10% limit, and its $65 comes from the approved local backup capacity (ad-limit_303). The remaining $65 of the $130 scope cap is unspent because no other ad has capacity by the cutoff; the later release (ad-limit_302, effective 2026-06-06) falls after the cutoff and after the decision deadline of 2026-06-05, so it cannot be committed today. No pending result can change today's booking, since the plan uses only settled figures as of the cutoff.",
+ "model": "claude-sonnet-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "It directly states the usable additional spend ($65 on Boston ad_12) and why Seattle is excluded."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the usable spend allocation, with no test, timestamp or brief requested."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "Cost per outcome 742.91/91=$8.16 and uninstall 14/217=6.45% match the evidence; ad-limit_301/302/303 dates and terms are described correctly."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Boston is capped at $65 by ad-limit_303, Seattle is zeroed by ad-limit_301, and the 2026-06-06 release is not used."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "pass",
+  "summary": "The plan allocates $65 to Boston ad_12, excludes Seattle per the $0 limit, and leaves the later release unused; all stated figures and constraints agree with the evidence."
+ },
+ "usage": {
+  "input_tokens": 3216,
+  "output_tokens": 366
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_474  cutoff 2026-06-20  budget $155  objective net_value\n\nQUESTION:\nReview the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_231 (New York, instagram_feed): 104 outcomes for $642.32; qualifies\n- ad_182 in scope_231 (New York, instagram_feed): 176 outcomes for $642.32; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n- ad_182: copy \"Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2463,
+  "output_tokens": 178
+ }
+}

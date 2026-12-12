@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_320  cutoff 2026-07-14  budget $150  objective cost_per_outcome\n\nQUESTION:\nHow should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_117 in scope_1407 (California, instagram_feed): 110 outcomes for $349.35; qualifies\n- ad_121 in scope_1407 (California, instagram_feed): 150 outcomes for $349.35; already excluded: secondary 14.9% fails <= 10%\n- ad_118 in scope_1408 (Florida, instagram_feed): 75 outcomes for $349.35; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n- ad_121: copy \"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_537 ad_117 scope_1407 max $70.0 effective 2026-07-07: Earlier provisional allocation limit.\n- ad-limit_538 ad_117 scope_1407 max $55.0 effective 2026-07-13: Current signed spend clearance for this placement.\n- ad-limit_540 ad_117 scope_1407 max $150.0 effective 2026-07-18: Next allocation window after the current booking closes.\n- ad-limit_539 ad_118 scope_1408 max $85.0 effective 2026-07-13: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2790,
+  "output_tokens": 465
+ }
+}

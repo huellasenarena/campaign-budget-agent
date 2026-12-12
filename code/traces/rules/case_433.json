@@ -1,0 +1,39 @@
+{
+ "prompt": "CASE case_433  cutoff 2026-02-22  budget $140  objective cost_per_outcome\n\nQUESTION:\nPostman needs its US general-guide rollout and an A/B design for a first line aimed at platform engineering leads. Keep the general PDF and current CTA. Use the signed test inventory, choose the largest feasible slot with a settled result by February 25, or explain what inventory or timing change would make a trial possible. Credit the first confirmed delivery of the advertised guide per eligible person.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_24 in scope_253 (United States, facebook_feed): 17 outcomes for $90; qualifies\n\nADS:\n- ad_24: copy \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_25: copy \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n- ad_27: copy \"Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_697 ad_24 scope_253 max $110.0 effective 2026-02-19: Provisional accelerated quote: $19 and 28 available per arm. The audience roster had not been deduplicated when this was quoted.\n- ad-limit_698 ad_24 scope_253 max $110.0 effective 2026-02-21: Both slots attach to this general PDF version and share the same US population rules. Start February 22 and allow two more days after delivery for confirmed download and failure reports. Standard costs $28 total, needs 24 assigned users per arm, has 30 available per arm in total, and delivers 12 per arm per day. Accelerated costs $22 total, needs 16 per arm, can deliver 16 per arm per day, and has 17 approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_25",
+    "scope_id": null,
+    "reason": "Question requires keeping the general PDF; ad_25 promotes the FinServ edition, not the general guide.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "most_outcomes",
+   "options": [
+    {
+     "ad_id": "ad_24",
+     "scope_id": "scope_253",
+     "limit_id": "ad-limit_698",
+     "amount_usd": 28.0
+    },
+    {
+     "ad_id": "ad_24",
+     "scope_id": "scope_253",
+     "limit_id": "ad-limit_698",
+     "amount_usd": 22.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2793,
+  "output_tokens": 1590
+ }
+}

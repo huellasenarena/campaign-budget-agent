@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_340 (cutoff 2026-02-07, decision deadline 2026-02-10)\nBudget $145; objective cost_per_outcome; success event verified_first_published_working_project; limit post_publish_verification_failure_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nBrief:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_856: West Coast, facebook_feed, First-time Lovable users checking whether their starter project works; ads that ran there: ad_113 (delivery_1625, $2407.84), ad_114 (delivery_1626, $1705.52)\nScope scope_854: Northeast, facebook_feed, First-time Lovable users checking whether their starter project works, cap $145\n  delivery_1621 ad_113 on 2025-11-26: $902.96, 68738 impressions, 1480 clicks\n    outcome-report_3409 starter_project_created: 496 (reported 2025-11-28)\n    outcome-report_3410 verified_first_published_working_project: 152 (reported 2025-11-30)\n    secondary-report_1690 post_publish_verification_failure_rate: 32/496 (reported 2025-11-29)\n  delivery_1622 ad_114 on 2025-11-26: $902.96, 61212 impressions, 1960 clicks\n    outcome-report_3411 starter_project_created: 840 (reported 2025-11-29)\n    outcome-report_3412 verified_first_published_working_project: 88 (reported 2025-11-30)\n    secondary-report_1691 post_publish_verification_failure_rate: 64/840 (reported 2025-12-01)\nScope scope_855: Northeast, facebook_feed, First-time Lovable users checking whether their starter project works, cap $0\n  delivery_1623 ad_113 on 2025-11-26: $902.96, 69384 impressions, 1912 clicks\n    outcome-report_3413 starter_project_created: 712 (reported 2025-11-28)\n    outcome-report_3414 verified_first_published_working_project: 80 (reported 2025-11-30)\n    secondary-report_1692 post_publish_verification_failure_rate: 56/712 (reported 2025-11-30)\n  delivery_1624 ad_114 on 2025-11-26: $902.96, 54262 impressions, 2208 clicks\n    outcome-report_3415 starter_project_created: 360 (reported 2025-11-28)\n    outcome-report_3416 verified_first_published_working_project: 184 (reported 2025-11-30)\n    secondary-report_1693 post_publish_verification_failure_rate: 24/360 (reported 2025-12-02)\nAd ad_113: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\nAd ad_114: \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_113\", \"scope\": {\"scope_id\": \"scope_854\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would buy the most efficient verified first published projects, and which breakdown matters; the breakdown that matters is the Northeast scope, where ad_113 in scope_854 delivered the lowest cost per verified outcome at $5.94 across 152 outcomes, with a secondary failure rate of 6.45% that stays under the 10% limit. That ad received the full $145 cap, which is the entire budget for this plan, so no money is left unspent. ad_114 in scope_854 ($10.26 per outcome) was not funded because the budget was used up by ads with a better primary metric; ad_113 in scope_855 ($11.29) and ad_114 in scope_855 ($4.91, with a 6.67% secondary rate) were not funded because the scope_855 cap of $0 was used up by ads with a better primary metric. The West Coast ads, ad_113 and ad_114 in scope_856, were excluded because that scope is not eligible for this plan and neither has confirmed outcomes or secondary data. I cannot say which project outcomes are pending verification or what could change the booking before the deadline, because the evidence provided does not include that information, so today's booking reflects only the verified results shown here.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the Northeast scope as the breakdown that matters and allocates the budget to a Northeast ad, which addresses the question asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer explains the breakdown that matters, gives the cost and secondary-rate figures, and addresses the budget use the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_113 in scope_854 had the lowest cost per verified outcome is contradicted by the evidence, since ad_114 in scope_855 cost $4.91 per outcome versus $5.94."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The single $145 allocation matches the scope_854 cap and total budget, and no money goes to the $0-cap scope_855 or the ineligible scope_856."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "The allocation respects the cap and budget and the arithmetic is correct, but the rationale wrongly calls ad_113 in scope_854 the lowest-cost ad and wrongly says ad_114 in scope_855 lost on the primary metric when it was actually the most efficient. This misleads the client about which delivery is most efficient."
+ },
+ "usage": {
+  "input_tokens": 3316,
+  "output_tokens": 1291
+ }
+}

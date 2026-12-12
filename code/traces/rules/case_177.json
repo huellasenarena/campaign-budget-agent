@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_177  cutoff 2026-12-16  budget $125  objective net_value\n\nQUESTION:\nCan we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_50 in scope_408 (Northeast, youtube_in_feed): 22 outcomes for $119.68; qualifies\n- ad_51 in scope_408 (Northeast, youtube_in_feed): 13 outcomes for $119.68; qualifies\n\nADS:\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_89 ad_51 scope_408 max $62.0 effective 2026-12-15: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2455,
+  "output_tokens": 405
+ }
+}

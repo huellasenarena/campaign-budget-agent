@@ -1,0 +1,59 @@
+{
+ "prompt": "CASE case_536  cutoff 2026-10-23  decision deadline 2026-10-26\nBudget $140. Objective: cost_per_outcome. Success event: first_completed_assigned_test_mode_checkout. Secondary limit: live_mode_misrouting_rate <= 2%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nStripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the A/B result from the effect of any single element. Give a controlled follow-up for the approved version. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# Stripe · Get merchants to complete their first Payment Link checkout\n\n- **Campaign ID** `campaign_23`\n\n## What the campaign is about\n\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\n\n## Success criteria\n\n- **Primary metric** Cost per completed test checkout.\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\n\nPLAN AND METRICS (computed by code, final):\n- ad_205 in US Eastern (scope_1333, linkedin_feed, scope cap $140): spent $362.2 (delivery_2309), 46 outcomes (outcome-report_5244), $7.87/outcome; secondary 0.00% (0/220, secondary-report_2326); ad cap $140 (ad-limit_849) -> FUNDED $140\n- ad_204 in US Eastern (scope_1333, linkedin_feed, scope cap $140): spent $362.2 (delivery_2310), 34 outcomes (outcome-report_5245), $10.65/outcome; secondary 0.00% (0/275, secondary-report_2327); ad cap $140 (ad-limit_850) -> EXCLUDED: only 1 placement(s) allowed (written rule)\n- ad_178 in US Pacific (scope_1334, linkedin_feed, scope cap none): spent $342.36 (delivery_2311), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": 1, \"blocks\": null}\n\nADS:\n- ad_178: copy \"Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Learn More\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_204: copy \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\" CTA \"Learn More\" media media/stripe/get-paid-without-code-956203527035969.mp4\n- ad_205: copy \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_847 ad_204 scope_1333 max $140.0 capacity None effective 2026-10-20: Preliminary slot spec superseded by the signed handoff. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.\n- ad-limit_850 ad_204 scope_1333 max $140.0 capacity None effective 2026-10-22: Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_845 ad_205 scope_1333 max $140.0 capacity None effective 2026-10-20: Preliminary slot spec superseded by the signed handoff. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.\n- ad-limit_849 ad_205 scope_1333 max $140.0 capacity None effective 2026-10-22: Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_536:\n  arm_01 ad_204 scope_1333: spend $362.2, 34 outcomes, primary 10.65, secondary 0.0%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_205 scope_1333: spend $362.2, 46 outcomes, primary 7.87, secondary 0.0%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_02 ad_205\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_588 delivery_2309 21-22.547s: viewers 6520->5150, 15 CTA clicks\n- video-segment_589 delivery_2309 22.547-24.433s: viewers 5150->4042, 26 CTA clicks\n- video-segment_590 delivery_2309 24.433-25.8s: viewers 4042->3586, 21 CTA clicks\n- video-segment_585 delivery_2310 20.7-21.915s: viewers 5434->4292, 15 CTA clicks\n- video-segment_586 delivery_2310 21.915-23.397s: viewers 4292->3369, 26 CTA clicks\n- video-segment_587 delivery_2310 23.397-24.5s: viewers 3369->2988, 20 CTA clicks",
+ "output": {
+  "rationale": "Your goal is the lowest cost per first completed test checkout, with live-mode misrouting kept at or below 2%, and the $140 committed today goes entirely to ad_205 in US Eastern, which is the only eligible scope and is at its $140 cap. Ad_205 delivered 46 outcomes at $7.87 each with 0.00% misrouting, so it passes the secondary limit. Ad_204 received no money because only 1 placement is allowed by the written rule, even though it also ran in US Eastern and reached $10.65 per outcome. Ad_178 received no money because its US Pacific scope is not eligible, and it also has no confirmed outcomes or secondary data. No budget is unspent, because the $140 is fully allocated, and no pending result is listed in the reports as of the cutoff, so nothing still open could change today's booking.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_536",
+    "varied": [
+     "Creative presentation: ad_204 versus ad_205",
+     "CTA: Learn More (ad_204) versus Sign Up (ad_205)"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "US Eastern placement scope_1333 on linkedin_feed",
+     "Delivery dates and qualifying cohort",
+     "Offer",
+     "Test-mode destination"
+    ],
+    "finding": "arm_01 ad_204 spent $362.2 for 34 outcomes at $10.65 per outcome with 0.00% secondary misrouting; arm_02 ad_205 spent $362.2 for 46 outcomes at $7.87 per outcome with 0.00% secondary misrouting. Better on primary: arm_02 ad_205. The CTA also changed, so this result cannot be credited to the presentation or the CTA alone."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_205",
+    "element": "video opening",
+    "proposed_change": "Shorten the setup before the Payment Link reveal so the payoff appears about 1 second earlier.",
+    "reference": "00:21-00:22",
+    "reason": "Viewers fall from 6,520 to 5,150 in the 21-22.5s segment, the steepest early drop, while the next segment produces the most CTA clicks (26).",
+    "source_id": "video-segment_588"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "Control: ad_205 as approved",
+     "Variant: ad_205 with the Payment Link reveal moved earlier"
+    ],
+    "varied": [
+     "Timing of the Payment Link reveal in the video opening"
+    ],
+    "held_fixed": [
+     "CTA Sign Up",
+     "Eligible audience",
+     "US Eastern scope_1333 on linkedin_feed",
+     "Offer",
+     "Test-mode destination",
+     "Qualifying event: first completed assigned test-mode checkout"
+    ],
+    "decision_rule": "Choose the variant only if it lowers cost per first completed test checkout versus control and live_mode_misrouting_rate stays at or below 2%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4283,
+  "output_tokens": 2654
+ }
+}

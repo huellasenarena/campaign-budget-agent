@@ -1,0 +1,36 @@
+{
+ "prompt": "CASE case_88  cutoff 2026-01-27  decision deadline 2026-01-30\nBudget $166. Objective: cost_per_outcome. Success event: confirmed_eligible_kit_request. Secondary limit: kit_eligibility_rejection_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nApprove the next IKEA bookings in New York City and Chicago, then tell us whether the balance can buy the model-check opening test in New York City. Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met. Only confirmed fulfilled requests for eligible dresser models count.\n\nCAMPAIGN BRIEF:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_01 in New York City (scope_289, facebook_feed, scope cap $99): spent $91 (delivery_753), 21 outcomes (outcome-report_1505), $4.33/outcome; secondary 8.33% (4/48, secondary-report_822); ad cap $81 (ad-limit_13) -> FUNDED $81 as a fixed block, projected 18 outcomes\n- ad_05 in New York City (scope_289, facebook_feed, scope cap $99): spent $91 (delivery_755), 28 outcomes (outcome-report_1509), $3.25/outcome; secondary 14.29% (8/56, secondary-report_824) -> EXCLUDED: secondary 14.3% fails <= 12%\n- ad_05 in Chicago (scope_290, facebook_feed, scope cap $68): spent $91 (delivery_754), 15 outcomes (outcome-report_1507), $6.07/outcome; secondary 8.89% (4/45, secondary-report_823) -> EXCLUDED: not the chosen fixed block\nUnallocated: $85\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": {\"max_blocks\": 1, \"choose_by\": \"lowest_cost_per_outcome\", \"options\": [{\"ad_id\": \"ad_01\", \"scope_id\": \"scope_289\", \"limit_id\": \"ad-limit_13\", \"amount_usd\": 81.0}]}}\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_12 ad_01 scope_289 max $91.0 capacity None effective 2026-01-22: Provisional clearance before the placement review.\n- ad-limit_13 ad_01 scope_289 max $81.0 capacity None effective 2026-01-26: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+ "output": {
+  "rationale": "You asked for the NYC and Chicago bookings, whether the balance can buy the New York opening test, and what happens if the January 31 result is late. I funded ad_01 in New York City at $81, its signed placement clearance (ad-limit_13), because it had the lowest cost per confirmed eligible kit request among the ads that passed the 12% eligibility rejection limit (8.33%, 4/48). ad_05 in New York City was excluded because its 14.3% rejection rate fails the limit, even though its $3.25 cost per outcome was lower. ad_05 in Chicago passed the limit at 8.89% but was excluded because only one fixed block is allowed and it was not the lowest-cost option. The remaining $85 is not booked today, so the New York test is the only use the balance has. The test costs $50 ($22 per arm for media plus $6 setup once, with no settlement fee in the quote), leaving $35 unspent. Results should arrive January 31, on the deadline, but after the January 30 decision date, so they cannot change today's booking.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_01 current opening",
+     "ad_01 with model-check opening"
+    ],
+    "varied": [
+     "opening creative: model-check opening versus current opening"
+    ],
+    "held_fixed": [
+     "New York City scope_289",
+     "facebook_feed placement",
+     "$22 media floor per arm",
+     "$6 one-time setup",
+     "15 eligible recipients per arm",
+     "18 assigned per arm per day",
+     "CTA Learn More",
+     "January 28 start"
+    ],
+    "decision_rule": "Primary: lower cost per confirmed eligible kit request. Secondary limit: kit_eligibility_rejection_rate must be 12% or lower. Readout by January 31; because this lands after the January 30 decision deadline, it informs later bookings only, not today's.",
+    "estimated_cost_usd": 50.0
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3259,
+  "output_tokens": 2483
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_600  cutoff 2026-09-15  decision deadline 2026-09-17\nBudget $140. Objective: cost_per_outcome. Success event: eligible_attributed_first_app_open. Secondary limit: install_eligibility_rejection_rate <= 5%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nHow should we split $140 across the two approved markets for eligible attributed first app opens? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would explaining the first session more plainly improve verified opens?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible first app open following a new install attributed to the ad.\n\nCAMPAIGN BRIEF:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_63 in designated area A (scope_1445, facebook_feed, scope cap $140): spent $983.58 (delivery_2456), 325 outcomes (outcome-report_5148), $3.03/outcome; secondary 2.80% (21/749, secondary-report_2467); ad cap $50 (ad-limit_610) -> FUNDED $50 (funded only up to its cap ($50))\n- ad_164 in designated area A (scope_1445, facebook_feed, scope cap $140): spent $983.58 (delivery_2458), 429 outcomes (outcome-report_5152), $2.29/outcome; secondary 9.57% (45/470, secondary-report_2469) -> EXCLUDED: secondary 9.6% fails <= 5%\n- ad_64 in designated area B (scope_1446, facebook_feed, scope cap none): spent $983.58 (delivery_2457), 234 outcomes (outcome-report_5150), $4.20/outcome; secondary 2.65% (18/678, secondary-report_2468); ad cap $80 (ad-limit_611) -> FUNDED $80 (funded only up to its cap ($80))\nUnallocated: $10\n\nADS:\n- ad_164: copy \"Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_63: copy \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\n- ad_64: copy \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_609 ad_63 scope_1445 max $65.0 capacity None effective 2026-09-08: Earlier provisional allocation limit.\n- ad-limit_610 ad_63 scope_1445 max $50.0 capacity None effective 2026-09-14: Current signed spend clearance for this placement.\n- ad-limit_612 ad_63 scope_1445 max $140.0 capacity None effective 2026-09-18: Next allocation window after the current booking closes.\n- ad-limit_611 ad_64 scope_1446 max $80.0 capacity None effective 2026-09-14: Current signed spend clearance for this placement.",
+ "output": {
+  "rationale": "Today's $130 is committed: $50 to ad_63 in area A, which is capped by its signed clearance (ad-limit_610), and $80 to ad_64 in area B, capped by ad-limit_611. The remaining $10 stays unspent because the next clearance that would lift ad_63 to $140 (ad-limit_612) takes effect 2026-09-18, after the 2026-09-17 deadline, so it cannot be committed today. The primary breakdown that matters is cost per eligible first app open within each area, but only ads that meet the install eligibility rejection limit of 5% can be funded. ad_164 was excluded because its 9.6% rejection rate fails that limit, despite its lower $2.29 cost per outcome. The creative comparison awaiting approval cannot change today's spend because it has no results yet and cannot alter the current booking. If approved, it should be run as a separate test after the current booking closes.",
+  "completed_test_findings": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_64",
+    "element": "opening copy",
+    "proposed_change": "Lead the copy with a plain explanation of what the first session includes before the call to install",
+    "reference": "New to the DraftKings fantasy app?",
+    "reason": "ad_64 is the most expensive funded ad at $4.20 per eligible first app open, so the opening line is the best place to test whether a plainer first-session explanation lowers cost per outcome while keeping rejections at or below 5%.",
+    "source_id": "outcome-report_5150"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_64 current copy: New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+     "ad_64 plain first-session copy that explains the steps of the first session before the install prompt"
+    ],
+    "varied": [
+     "opening copy explaining the first session"
+    ],
+    "held_fixed": [
+     "image media/draftkings/football-season-app-1321092556798997.jpg",
+     "CTA Install Now",
+     "area B scope_1446",
+     "facebook_feed placement",
+     "audience and budget cap of $80"
+    ],
+    "decision_rule": "Use the arm with lower cost per eligible attributed first app open only if its install eligibility rejection rate stays at or below 5%; otherwise keep the current copy.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3191,
+  "output_tokens": 2091
+ }
+}

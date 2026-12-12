@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_360 (cutoff 2026-12-20, decision deadline 2026-12-23)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_512: West Midlands, youtube_in_feed, Shoppers adding drinks to a festive grocery order; ads that ran there: ad_67 (delivery_1094, $983.45)\nScope scope_511: Greater London, youtube_in_feed, Shoppers adding drinks to a festive grocery order, cap none\n  delivery_1092 ad_67 on 2026-12-02: $786.76, 75279 impressions, 3019 clicks\n    outcome-report_2269 retailer_order_started: 870 (reported 2026-12-04)\n    outcome-report_2270 fulfilled_featured_multipack_order: 312 (reported 2026-12-07)\n    secondary-report_1161 stock_related_cancellation_rate: 72/800 (reported 2026-12-06)\n  delivery_1093 ad_68 on 2026-12-02: $786.76, 59545 impressions, 2346 clicks\n    outcome-report_2271 retailer_order_started: 651 (reported 2026-12-05)\n    outcome-report_2272 fulfilled_featured_multipack_order: 247 (reported 2026-12-07)\n    secondary-report_1162 stock_related_cancellation_rate: 39/650 (reported 2026-12-08)\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_68\", \"scope\": {\"scope_id\": \"scope_511\"}, \"allocation_usd\": 145}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question is which creative should get the next $145 when optimizing for fulfilled featured multipack orders while keeping stock-related cancellations at or under 8%. ad_68 in Greater London is funded because it has the lower cost per fulfilled order ($3.19) and a 6.00% stock-related cancellation rate, which passes your limit. ad_67 in Greater London had a lower cost per order ($2.52) but its 9.00% cancellation rate fails the 8% cap, so it was excluded. ad_67 in the West Midlands was excluded because that scope is not eligible and it has no confirmed outcomes or secondary data. The full $145 is allocated, so nothing is left unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses which creative should receive the next $145 under the 8% stock-related cancellation cap for fulfilled featured multipack orders."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for the creative allocation decision, and the answer gives an allocation covering the full $145 with cost and cancellation figures."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_68 is funded because it has the lower cost per fulfilled order ($3.19), but ad_67's $2.52 is lower, so ad_68 was funded only because ad_67 breaches the cancellation cap."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $145 goes to an eligible Greater London scope within the testing allowance, and ad_68's 6% cancellation rate satisfies the 8% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_68 is supported by the 8% cancellation cap, but the rationale misstates why ad_68 won by claiming it has the lower cost per order when ad_67's $2.52 is lower, which could mislead the client about the decision basis."
+ },
+ "usage": {
+  "input_tokens": 2830,
+  "output_tokens": 1265
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_160  cutoff 2026-12-13  budget $135  objective cost_per_outcome\n\nQUESTION:\nCan we use Lindt to set an engagement target for the next creative test? Which client spend still makes sense for confirmed free-gift claims? Use delivery_2050 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_1144 (Greater London, facebook_feed): 140 outcomes for $1135.4; qualifies\n- ad_23 in scope_1144 (Greater London, facebook_feed): 100 outcomes for $1135.4; qualifies\n\nADS:\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2381,
+  "output_tokens": 301
+ }
+}

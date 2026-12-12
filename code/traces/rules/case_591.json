@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_591  cutoff 2026-06-18  budget $155  objective net_value\n\nQUESTION:\nThe latest performance deck credits one creative for net contribution from retained Coastal Collection orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_124 in scope_1039 (New York, facebook_feed): 176 outcomes for $1281.28; qualifies\n- ad_123 in scope_1039 (New York, facebook_feed): 110 outcomes for $1281.28; qualifies\n- ad_124 in scope_1040 (Massachusetts, facebook_feed): 77 outcomes for $1361.36; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_465 ad_123 scope_1039 max $77.0 effective 2026-06-17: Placement approval for this variant and segment.\n- ad-limit_464 ad_124 scope_1039 max $77.0 effective 2026-06-17: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2547,
+  "output_tokens": 353
+ }
+}

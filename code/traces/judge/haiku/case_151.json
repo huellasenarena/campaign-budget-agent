@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_151 (cutoff 2026-06-21, decision deadline 2026-06-24)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%; value per outcome $42.0, incentive $0\nQuestion: Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_395: Massachusetts, instagram_feed, Shoppers looking for Bose Coastal Collection stock; ads that ran there: ad_123 (delivery_916, $676.55)\nScope scope_394: New York, instagram_feed, Shoppers looking for Bose Coastal Collection stock, cap $155\n  delivery_914 ad_123 on 2026-06-07: $541.24, 51119 impressions, 1081 clicks\n    outcome-report_1858 coastal_order_placed: 432 (reported 2026-06-10)\n    outcome-report_1859 retained_eligible_coastal_collection_order: 112 (reported 2026-06-15)\n    secondary-report_983 coastal_collection_return_rate: 36/400 (reported 2026-06-15)\n  delivery_915 ad_124 on 2026-06-07: $541.24, 31673 impressions, 944 clicks\n    outcome-report_1860 coastal_order_placed: 343 (reported 2026-06-09)\n    outcome-report_1861 retained_eligible_coastal_collection_order: 77 (reported 2026-06-15)\n    secondary-report_984 coastal_collection_return_rate: 18/300 (reported 2026-06-16)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_124\", \"scope\": {\"scope_id\": \"scope_394\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_124\", \"element\": \"CTA\", \"proposed_change\": \"Keep the video-led QuietComfort creative in place and test a sharper CTA that sets expectations about availability, since the current CTA is generic.\", \"reference\": \"Check availability\", \"reason\": \"ad_124 is the funded creative and passes the return limit, so its conversion path is worth refining, but no segment-level drop-off or click data was provided to pinpoint a weak element.\", \"source_id\": \"secondary-report_984\"}, {\"ad_variant_id\": \"ad_123\", \"element\": \"headline\", \"proposed_change\": \"Rework the opening copy to lead with the Coastal Collection product rather than the open-ear feature, to reduce returns from buyers who are not committed to this model.\", \"reference\": \"Looking for the open-ear option?\", \"reason\": \"ad_123 in New York failed the return limit at 9.00%, so its copy may be attracting buyers who return orders; this is a hypothesis, not a tested result.\", \"source_id\": \"secondary-report_983\"}]\ncomparisons_json: []\nrationale: Your goal is net contribution from retained Coastal Collection orders with returns capped at 8%, so the plan funds ad_124 in New York with the full $155 budget. It is the only eligible option: its coastal collection return rate of 6.00% (18 of 300) passes the 8% limit, and it delivered 77 outcomes at $7.03 per outcome. ad_123 in New York was excluded because its return rate of 9.00% fails the limit, and ad_123 in Massachusetts was excluded because that scope has no confirmed outcomes and no eligible scope cap. Nothing is left unspent, since the full $155 goes to ad_124.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale and allocation address the question of which creative earns the $155 under the 8% return cap, choosing ad_124 on retained eligible outcomes and return rate."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks for no test, timestamp, cost shortfall, or creative brief beyond the allocation and recommendations, which are provided anyway."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_124 'delivered 77 outcomes at $7.03 per outcome' and passes the limit, which matches the evidence (541.24/77 ≈ $7.03, 18/300 = 6.00%), but it also calls ad_124 'the only eligible option' while ad_123 NY is ineligible only by return rate, so the statement is consistent; however the CTA recommendation implies a conversion path issue without data, which is flagged as unsupported, and the headline recommendation for ad_123 attributes returns to copy without evidence—this is marked as a hypothesis, so the main claims hold."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $155 goes to one eligible scope_394 block with no partial block, within the stated scope cap, and ineligible scope_395 is not funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed as a deliverable, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation of $155 to ad_124 in scope_394 is well supported by the 6.00% return rate and 77 retained outcomes, and respects the eligibility and cap rules. Minor issues are the speculative creative recommendations, which are labeled as hypotheses without data, and the rationale's phrasing that ad_123 was excluded for failing returns while ad_124 'is the only eligible option' is accurate but somewhat loose."
+ },
+ "usage": {
+  "input_tokens": 3228,
+  "output_tokens": 633
+ }
+}

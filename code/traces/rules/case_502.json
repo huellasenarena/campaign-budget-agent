@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_502  cutoff 2026-01-31  budget $120  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2294 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_01 in scope_1321 (New York City, facebook_feed): 64 outcomes for $341.72; qualifies\n- ad_05 in scope_1321 (New York City, facebook_feed): 48 outcomes for $341.72; qualifies\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2359,
+  "output_tokens": 284
+ }
+}

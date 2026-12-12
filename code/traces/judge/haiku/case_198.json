@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_198 (cutoff 2026-07-05, decision deadline 2026-07-09)\nBudget $160; objective cost_per_outcome; success event fulfilled_eligible_first_grocery_order; limit substitution_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.\n\nBrief:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1166: Atlanta, facebook_feed, First-time shoppers pricing their weekly grocery basket; ads that ran there: ad_81 (delivery_2082, $1185.9)\n  scope_1168: Chicago, facebook_feed, First-time shoppers pricing their weekly grocery basket; ads that ran there: ad_82 (delivery_2081, $1478.85)\nScope scope_1167: Atlanta, facebook_feed, First-time shoppers pricing their weekly grocery basket, cap $160\n  delivery_2079 ad_81 on 2026-06-24: $1255.65, 98595 impressions, 2415 clicks\n    outcome-report_4373 outbound_click: 2415 (reported 2026-06-25)\n    outcome-report_4367 first_grocery_cart_started: 480 (reported 2026-06-27)\n    outcome-report_4368 fulfilled_eligible_first_grocery_order: 315 (reported 2026-06-28)\n    secondary-report_2131 substitution_rate: 30/480 (reported 2026-06-28)\n  delivery_2080 ad_82 on 2026-06-24: $1255.65, 97664 impressions, 2499 clicks\n    outcome-report_4369 first_grocery_cart_started: 945 (reported 2026-06-25)\n    outcome-report_4370 fulfilled_eligible_first_grocery_order: 255 (reported 2026-06-28)\n    secondary-report_2132 substitution_rate: 75/945 (reported 2026-06-30)\nAd ad_81: \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\nAd ad_82: \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_81\", \"scope\": {\"scope_id\": \"scope_1167\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your past campaign report can't serve as a benchmark here: the evidence for this review covers only the current plan, and I have no verified figures from that earlier report. The reference extract delivery_2082 belongs to ad_81 in Atlanta scope_1166, which has no scope cap and no confirmed outcomes, so it was excluded from funding. The full $160 goes to ad_81 in Atlanta (scope_1167), which had 315 fulfilled first grocery orders at $3.99 each and a 6.25% substitution rate, within your 10% limit. ad_82 in Atlanta (scope_1167) got no money because the budget was used up by ads with a better primary metric, and ad_82 in Chicago (scope_1168) was excluded because its scope is not eligible. No budget is unspent, since the $160 is fully allocated, and no written rules changed the plan beyond the cost-per-outcome objective and the substitution limit.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses whether the past report is a usable benchmark and where to spend for fulfilled first grocery orders."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the benchmark judgment, the reference extract handling for delivery_2082, and the spend location with its cost per outcome."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures match the evidence: 315 orders at about $3.99 each ($1255.65/315), a 6.25% substitution rate (30/480), and ad_82 Atlanta's worse cost per outcome justify its exclusion."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The single $160 block sits within the cap, uses the full budget with no partial block, and satisfies the 10% substitution limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly declines the past report as a benchmark, excludes the ineligible scopes, and allocates the full $160 cap to ad_81 in eligible Atlanta scope_1167 based on accurate cost and substitution figures, with no rule violations."
+ },
+ "usage": {
+  "input_tokens": 3042,
+  "output_tokens": 1293
+ }
+}

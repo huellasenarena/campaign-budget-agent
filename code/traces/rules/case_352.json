@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_352  cutoff 2026-03-11  budget $215  objective cost_per_outcome\n\nQUESTION:\nAT&T is seeing interest from households that may have fewer than four eligible phones. Recommend a test that could qualify them earlier. Use the mature evidence to fund the approved rollout placements in Dallas–Fort Worth and Houston up to their applicable caps. Assess a separate test slot in Dallas–Fort Worth using the balance after those rollout allocations. A useful comparison requires at least $32 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_28 in scope_299 (Dallas–Fort Worth, facebook_feed): 26 outcomes for $93; qualifies\n- ad_29 in scope_299 (Dallas–Fort Worth, facebook_feed): 33 outcomes for $93; already excluded: secondary 13.1% fails <= 10%\n- ad_29 in scope_300 (Houston, facebook_feed): 21 outcomes for $93; qualifies\n\nADS:\n- ad_28: copy \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_29: copy \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_27 ad_28 scope_299 max $106.0 effective 2026-03-06: Provisional clearance before the placement review.\n- ad-limit_28 ad_28 scope_299 max $69.0 effective 2026-03-10: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2663,
+  "output_tokens": 530
+ }
+}

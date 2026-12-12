@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_528  cutoff 2026-10-17  decision deadline 2026-10-21\nBudget $130. Objective: cost_per_outcome. Success event: fulfilled_first_app_order_from_new_install. Secondary limit: seven_day_uninstall_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCAMPAIGN BRIEF:\n# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n\nPLAN AND METRICS (computed by code, final):\n- ad_97 in Colorado (scope_211, instagram_feed, scope cap $130): spent $486.92 (delivery_651), 84 outcomes (outcome-report_1358), $5.80/outcome; secondary 9.47% (63/665, secondary-report_745) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_174 in Colorado (scope_211, instagram_feed, scope cap $130): spent $486.92 (delivery_652), 147 outcomes (outcome-report_1360), $3.31/outcome; secondary 8.85% (70/791, secondary-report_746) -> FUNDED $130\n- ad_98 in Texas (scope_212, instagram_feed, scope cap none): spent $413.91 (delivery_653), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_174: copy \"Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_528:\n  arm_01 ad_97 scope_211: spend $486.92, 84 outcomes, primary 5.8, secondary 9.47%. This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04.\n  arm_02 ad_174 scope_211: spend $486.92, 147 outcomes, primary 3.31, secondary 8.85%. This is the PUMA treatment in Colorado. Added an opening line to the existing ad copy. The caption opens with “Check the PUMA app for products you can order during the drop.” The button reads “Install Now”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-09-04.\n  better on primary (cost_per_outcome): arm_02 ad_174\n  better on secondary (seven_day_uninstall_rate): arm_02 ad_174",
+ "output": {
+  "rationale": "You asked whether the proposed creative edit can be applied in Colorado before the next flight, and the answer from this test is yes: the opening-line version (ad_174) delivered first app orders at $3.31 each versus $5.80 for the control, and its seven-day uninstall rate was also lower at 8.85%, so it passes the 10% limit. Your goal was the lowest cost per fulfilled first app order from a new install, and that is the basis for the plan. The $130 budget is fully committed to ad_174 in Colorado, which is the only ad that passed both the primary comparison and the secondary limit within an eligible scope. ad_97 received no money because the budget was used up by ads with a better primary metric; its uninstall rate of 9.47% was within the limit, but its cost per outcome was higher. ad_98 received no money because its Texas scope is not eligible for this plan, and it has no confirmed outcomes and no secondary reading. Nothing is unspent, since the full $130 goes to ad_174. The Colorado test was run on a single date, so the lift is a strong signal rather than a proof, and the deadline of 2026-10-21 leaves time to act on it.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_528",
+    "varied": [
+     "opening line added to the ad caption: ad_174 opens with 'Check the PUMA app for products you can order during the drop.' versus ad_97 opening with 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.'"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement (Instagram feed, Colorado)",
+     "delivery dates (2026-09-04)",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label 'Install Now'",
+     "total arm spend ($486.92 each)"
+    ],
+    "finding": "Cost per fulfilled first app order improved from $5.80 (arm_01, ad_97, 84 outcomes) to $3.31 (arm_02, ad_174, 147 outcomes), and seven-day uninstall rate improved from 9.47% to 8.85%. Both metrics were better on arm_02 ad_174. The test isolates the opening line, so the lift can be credited to that caption change."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_174",
+    "element": "headline",
+    "proposed_change": "Keep the opening line 'Check the PUMA app for products you can order during the drop.' as the lead line of the caption in Colorado before the next flight.",
+    "reference": "Check the PUMA app for products you can order during the drop.",
+    "reason": "This opening line was the variable that produced the lower cost per outcome and uninstall rate in the completed test, so it should be carried into the flight.",
+    "source_id": "ab-test_528"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3292,
+  "output_tokens": 913
+ }
+}

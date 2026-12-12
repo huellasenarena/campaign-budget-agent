@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_407 (cutoff 2026-12-18, decision deadline 2026-12-21)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1280: Midwest, instagram_feed, Adults comparing Cozy Cottage and Country Home as gifts; ads that ran there: ad_53 (delivery_2237, $758.31)\nScope scope_1279: Northeast, instagram_feed, Adults comparing Cozy Cottage and Country Home as gifts, cap $125\n  delivery_2235 ad_50 on 2026-12-05: $686.49, 37753 impressions, 1069 clicks\n    outcome-report_4696 playset_order_placed: 364 (reported 2026-12-08)\n    outcome-report_4697 retained_eligible_playset_order: 77 (reported 2026-12-12)\n    secondary-report_2263 late_gift_delivery_rate: 21/364 (reported 2026-12-12)\n  delivery_2236 ad_51 on 2026-12-05: $686.49, 43875 impressions, 1160 clicks\n    outcome-report_4698 playset_order_placed: 427 (reported 2026-12-08)\n    outcome-report_4699 retained_eligible_playset_order: 77 (reported 2026-12-12)\n    secondary-report_2264 late_gift_delivery_rate: 21/427 (reported 2026-12-12)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\nAd ad_53: \"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_51\", \"scope\": {\"scope_id\": \"scope_1279\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which existing ad you can fund under the placement review and what to keep visible. The plan funds ad_51 in the Northeast with $125, the full scope cap, because it features the Country Home playset that the placement approval requires, and it returned 77 outcomes at $8.92 per outcome with a 4.92% late-gift delivery rate, inside the 8% limit. ad_50 was excluded under the written placement rule because it features the Cozy Cottage playset, and ad_53 was excluded because its Midwest scope is not eligible and it has no confirmed outcomes or secondary result. Keep the Country Home playset copy and its visual visible in ad_51, and keep the line about seeing what comes in the set. Whether a delivery promise callout would help late gift shoppers is not answered by these results, since no completed test compared a callout against the current copy. The full $125 is committed, so nothing is unspent, and the pending result cannot change today's booking because the plan already funds the eligible ad at its cap.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the funded ad, the copy and visual to keep, and addresses the callout question by saying it cannot be answered from existing results."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for a proposed test of whether a delivery promise callout helps late shoppers, and the answer declines to propose one, with no test design, cost, or timing offered despite the decision deadline being given."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $8.92 per outcome (686.49/77), 4.92% late-gift rate (21/427), and the Country Home basis for ad_51 agree with the evidence, and no test is credited with isolating an element."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan funds one block at the $125 scope cap, uses the eligible Northeast scope, excludes the ineligible Midwest scope, and selects the Country Home creative required by placement approval."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "The answer proposes no test for the callout question even though the request asks whether a delivery promise callout would help, leaving that question without an arm, decision rule, or cost plan."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly funds ad_51 at the $125 cap, respects the placement and scope rules, and accurately reports its figures, but it omits the proposed test the request asked for on the delivery callout, which is a gap rather than a misleading claim."
+ },
+ "usage": {
+  "input_tokens": 3169,
+  "output_tokens": 493
+ }
+}

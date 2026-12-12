@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_481  cutoff 2026-10-25  budget $140  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $140 when the client is optimizing for first completed assigned test-mode checkouts and caps the live-mode misrouting rate at 2%? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_107 in scope_572 (US Eastern, linkedin_feed): 76 outcomes for $283.2; qualifies\n- ad_108 in scope_572 (US Eastern, linkedin_feed): 56 outcomes for $283.2; qualifies\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2350,
+  "output_tokens": 235
+ }
+}

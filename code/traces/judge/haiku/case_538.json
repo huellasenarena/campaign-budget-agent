@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_538 (cutoff 2026-12-12, decision deadline 2026-12-14)\nBudget $135; objective cost_per_outcome; success event confirmed_eligible_gift_claim; limit rejected_eligible_area_claim_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nBrief:\n# Cadbury · Secret Santa Postal Service\n\n- **Campaign ID** `campaign_04`\n\n## What the campaign is about\n\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\n\n## Success criteria\n\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1000: West Midlands, facebook_feed, Gift shoppers who opened the Secret Santa poster map; ads that ran there: ad_21 (delivery_1836, $1423.6), ad_23 (delivery_1837, $1008.32)\nScope scope_998: Greater London, facebook_feed, Gift shoppers who opened the Secret Santa poster map, cap $0\n  delivery_1832 ad_21 on 2026-11-24: $533.84, 48968 impressions, 983 clicks\n    outcome-report_3850 gift_claim_started: 549 (reported 2026-11-25)\n    outcome-report_3851 confirmed_eligible_gift_claim: 136 (reported 2026-11-27)\n    secondary-report_1901 rejected_eligible_area_claim_rate: 27/549 (reported 2026-11-28)\n  delivery_1833 ad_23 on 2026-11-24: $533.84, 39486 impressions, 870 clicks\n    outcome-report_3852 gift_claim_started: 232 (reported 2026-11-25)\n    outcome-report_3853 confirmed_eligible_gift_claim: 72 (reported 2026-11-27)\n    secondary-report_1902 rejected_eligible_area_claim_rate: 8/232 (reported 2026-11-27)\nScope scope_999: Greater London, facebook_feed, Gift shoppers who opened the Secret Santa poster map, cap $135\n  delivery_1834 ad_21 on 2026-11-24: $533.84, 42585 impressions, 1143 clicks\n    outcome-report_3854 gift_claim_started: 712 (reported 2026-11-26)\n    outcome-report_3855 confirmed_eligible_gift_claim: 64 (reported 2026-11-27)\n    secondary-report_1903 rejected_eligible_area_claim_rate: 40/712 (reported 2026-11-30)\n  delivery_1835 ad_23 on 2026-11-24: $533.84, 35730 impressions, 1239 clicks\n    outcome-report_3857 confirmed_eligible_gift_claim: 168 (reported 2026-11-27)\n    outcome-report_3856 gift_claim_started: 456 (reported 2026-11-27)\n    secondary-report_1904 rejected_eligible_area_claim_rate: 16/456 (reported 2026-12-01)\nAd ad_21: \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\nAd ad_23: \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_23\", \"scope\": {\"scope_id\": \"scope_999\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is the lowest cost per confirmed free-gift claim, so the plan puts the full $135 into ad_23 in Greater London within scope_999, the only scope and ad combination that passed the rules. It recorded $3.18 per confirmed claim with a 3.51% rejected eligible-area rate, which stays under your 8% limit. The other Greater London combinations were not funded because the budget was used up by ads with a better primary metric, and the two West Midlands rows were excluded because scope was not eligible. Nothing is unspent, since the full $135 is allocated. The breakdown that matters is the scope and ad pair, because the West Midlands spend cannot count toward the qualifying claims in this plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the most efficient fundable delivery for confirmed claims and explains that scope is the breakdown that matters."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the allocation, the efficiency basis and the breakdown explanation, all of which are present."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_21 in scope_999 was unfunded because ads with a better primary metric used up the budget is false, since ad_21 there costs about $8.34 per claim and no other fundable ad beat ad_23's $3.18, and the claim that ad_23 was the only combination passing the rules is also false because ad_21 in scope_999 also passed."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $135 allocation to scope_999 matches its $135 cap and the full budget is used without exceeding it."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "fail",
+  "summary": "The allocation of $135 to ad_23 in scope_999 is correct and its figures ($3.18 per claim, 3.51% rejection rate) check out, but the rationale misstates why the other Greater London option was not funded and wrongly says it was the only passing combination, which would mislead the client about the comparison."
+ },
+ "usage": {
+  "input_tokens": 3379,
+  "output_tokens": 1102
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "prompt": "CASE case_126  cutoff 2026-02-06  decision deadline 2026-02-09\nBudget $145. Objective: cost_per_outcome. Success event: verified_first_published_working_project. Secondary limit: post_publish_verification_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_199 in Northeast (scope_1120, facebook_feed, scope cap $145): spent $801.9 (delivery_2015), 53 outcomes (outcome-report_5230), $15.13/outcome; secondary 6.45% (36/558, secondary-report_2077); ad cap $145 (ad-limit_807) -> FUNDED $145\n- ad_198 in Northeast (scope_1120, facebook_feed, scope cap $145): spent $801.9 (delivery_2016), 39 outcomes (outcome-report_5231), $20.56/outcome; secondary 7.35% (45/612, secondary-report_2078); ad cap $145 (ad-limit_808) -> EXCLUDED: only 1 placement(s) allowed (written rule)\n- ad_116 in West Coast (scope_1121, facebook_feed, scope cap none): spent $906.93 (delivery_2017), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": 1, \"blocks\": null}\n\nADS:\n- ad_116: copy \"None\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_198: copy \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_199: copy \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_805 ad_198 scope_1120 max $145.0 capacity None effective 2026-02-03: Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.\n- ad-limit_808 ad_198 scope_1120 max $145.0 capacity None effective 2026-02-05: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_803 ad_199 scope_1120 max $145.0 capacity None effective 2026-02-03: Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.\n- ad-limit_807 ad_199 scope_1120 max $145.0 capacity None effective 2026-02-05: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_126:\n  arm_01 ad_198 scope_1120: spend $801.9, 39 outcomes, primary 20.56, secondary 7.35%. The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_199 scope_1120: spend $801.9, 53 outcomes, primary 15.13, secondary 6.45%. The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_02 ad_199\n  better on secondary (post_publish_verification_failure_rate): arm_02 ad_199\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_546 delivery_2015 0-1.663s: viewers 13099->10348, 39 CTA clicks\n- video-segment_547 delivery_2015 1.663-3.691s: viewers 10348->8121, 66 CTA clicks\n- video-segment_548 delivery_2015 3.691-5.2s: viewers 8121->7204, 52 CTA clicks\n- video-segment_543 delivery_2016 6.3-7.963s: viewers 17299->13666, 67 CTA clicks\n- video-segment_544 delivery_2016 7.963-9.991s: viewers 13666->10725, 112 CTA clicks\n- video-segment_545 delivery_2016 9.991-11.5s: viewers 10725->9514, 90 CTA clicks",
+ "output": {
+  "rationale": "Only ad_199 is eligible for the $145 Northeast allocation. ad_198 was excluded because only 1 placement is allowed under the written rule, and ad_116 was excluded because its scope is not eligible. Its secondary metric is missing and it has no confirmed outcomes. Ad_199 delivered $801.9 with 53 outcomes at $15.13 per outcome and a 6.45% verification failure rate, under the 10% limit, so it is the one edit that can go live today at its $145 cap. The total budget is $600, but the plan leaves $0 unallocated because the only eligible ad is capped at $145 for this scope, so the rest of the budget stays unspent. Before booking, the creative must show the populated weekly shift schedule in the workflow-results slot and the original group-chat problem before any build workflow, per the signed handoff; the evidence provided does not include a timestamp or frame confirming either, so that check should be completed before launch. No pending result is listed in the evidence, so nothing outstanding changes today's booking.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_126",
+    "varied": [
+     "Creative presentation: arm_01 ad_198 versus arm_02 ad_199"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "Placement",
+     "Delivery dates",
+     "Qualifying cohort",
+     "Offer",
+     "Destination",
+     "Spend of $801.9 per arm"
+    ],
+    "finding": "Arm_02 (ad_199) produced 53 outcomes at $15.13 per outcome versus arm_01 (ad_198) at 39 outcomes and $20.56 per outcome; secondary post-publish verification failure rate was 6.45% for arm_02 versus 7.35% for arm_01. Both metrics favored arm_02, which is the better arm on primary and secondary. The test changed the presentation as a whole, so no single element is credited as the cause."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_199",
+    "element": "workflow-results slot (opening window)",
+    "proposed_change": "Confirm the populated weekly shift schedule is visible within the 00:03-00:05 window and that the window is not a prompt-only frame, since viewer drop-off is steepest there.",
+    "reference": "00:03-00:05",
+    "reason": "Viewers fell from 8121 to 7204 in the 3.691-5.2s segment, the steepest step in the delivery_2015 window that ad_199 ran; the signed slot spec requires the populated schedule to appear there.",
+    "source_id": "video-segment_548"
+   },
+   {
+    "ad_variant_id": "ad_199",
+    "element": "headline",
+    "proposed_change": "Keep the approved copy line and place the verification step near the start so the first seconds establish the workflow-to-verified-URL path.",
+    "reference": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "reason": "The approved copy matches the qualifying outcome definition; the test should place it earlier only if the drop-off at the start of the window persists.",
+    "source_id": "ad-limit_807"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_199 current approved cut",
+     "ad_199 variant with populated weekly shift schedule shown earlier in the 3.691-5.2s window"
+    ],
+    "varied": [
+     "Timing of the populated weekly shift schedule frame within the video"
+    ],
+    "held_fixed": [
+     "Audience",
+     "Placement",
+     "Offer",
+     "Destination",
+     "CTA",
+     "Copy line",
+     "Cue",
+     "Budget per arm"
+    ],
+    "decision_rule": "Choose the arm with lower cost per verified first published project; keep the variant only if its post-publish verification failure rate stays at or below 10%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4117,
+  "output_tokens": 3053
+ }
+}

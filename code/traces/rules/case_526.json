@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_526  cutoff 2026-10-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_98 in scope_990 (Colorado, facebook_feed): 88 outcomes for $903.87; qualifies\n- ad_97 in scope_990 (Colorado, facebook_feed): 154 outcomes for $903.87; qualifies\n- ad_98 in scope_991 (Texas, facebook_feed): 55 outcomes for $960.41; qualifies\n\nADS:\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_407 ad_97 scope_990 max $65.0 effective 2026-10-14: Placement approval for this variant and segment.\n- ad-limit_406 ad_98 scope_990 max $65.0 effective 2026-10-14: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2497,
+  "output_tokens": 559
+ }
+}

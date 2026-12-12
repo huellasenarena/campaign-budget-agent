@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_371 (cutoff 2026-04-26, decision deadline 2026-04-30)\nBudget $155; objective cost_per_outcome; success event attended_eligible_kangoo_e_tech_test_drive; limit dealer_no_show_rate <= 18%\nQuestion: Can we use Ford Pro UK to set an engagement target for the next creative test? Which client spend still makes sense for attended eligible Kangoo E-Tech test drives? Use delivery_2211 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nBrief:\n# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1262: West Midlands, facebook_feed, Owner-operators looking up a participating Renault dealer; ads that ran there: ad_76 (delivery_2210, $707.68)\nScope scope_1261: Greater London, facebook_feed, Owner-operators looking up a participating Renault dealer, cap $155\n  delivery_2208 ad_75 on 2026-04-15: $600.88, 55760 impressions, 776 clicks\n    outcome-report_4645 outbound_click: 776 (reported 2026-04-16)\n    outcome-report_4639 test_drive_booked: 175 (reported 2026-04-17)\n    outcome-report_4640 attended_eligible_kangoo_e_tech_test_drive: 120 (reported 2026-04-21)\n    secondary-report_2239 dealer_no_show_rate: 25/175 (reported 2026-04-22)\n  delivery_2209 ad_76 on 2026-04-15: $600.88, 43443 impressions, 950 clicks\n    outcome-report_4641 test_drive_booked: 192 (reported 2026-04-18)\n    outcome-report_4642 attended_eligible_kangoo_e_tech_test_drive: 88 (reported 2026-04-21)\n    secondary-report_2240 dealer_no_show_rate: 27/192 (reported 2026-04-19)\nAd ad_75: \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\nAd ad_76: \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_75\", \"scope\": {\"scope_id\": \"scope_1261\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Ford Pro UK figures were not in the reports reviewed, so they cannot set an engagement target for the next creative test. The plan commits $155, the Greater London scope cap, to ad_75, which produced 120 outcomes at $5.01 per outcome with a 14.29% dealer no-show rate, inside the 18% limit. Ad_76 in Greater London was not funded because the budget was used up by ads with a better primary metric, and ad_76 in West Midlands was excluded because its scope is not eligible, with no confirmed outcomes and no secondary metric. The delivery_2211 reference extract and peer creative were not part of the evidence for this review, so I cannot name a peer-based idea or a breakdown from them. The plan leaves $0 unallocated within the $155 scope cap, and the rest of the USD 810 brief budget is not allocated in this plan. Outcome counts are reported per ad and were not split by eligible business, so the one-per-business rule could not be verified; the decision is due by 2026-04-30.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The request asked whether Ford Pro UK can set an engagement target, which spend still makes sense, and for one peer-creative idea citing a detail, but the answer says the delivery_2211 extract and peer creative were absent rather than addressing them."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asked for a peer-creative idea with a cited detail and a reference to delivery_2211, and the answer omits both, instead saying they were not part of the evidence."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures match the evidence: ad_75 had 120 outcomes on $600.88 (about $5.01 each) and a 25/175 no-show rate of 14.29%, and the claim that ad_76 in West Midlands is ineligible is consistent with the scope notes."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan allocates $155 to one scope within its cap, leaves no partial block, and keeps the decision timing within the stated deadline context."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this question, so test design does not apply."
+  },
+  "overall": "fail",
+  "summary": "The arithmetic and eligibility handling are sound, but the answer omits the requested peer-creative idea and its cited detail and does not engage with the delivery_2211 reference the client explicitly asked for, which would mislead the client about what was reviewed."
+ },
+ "usage": {
+  "input_tokens": 3059,
+  "output_tokens": 485
+ }
+}

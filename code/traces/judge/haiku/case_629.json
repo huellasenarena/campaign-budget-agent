@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_629 (cutoff 2026-04-23, decision deadline 2026-04-27)\nBudget $155; objective cost_per_outcome; success event attended_eligible_kangoo_e_tech_test_drive; limit dealer_no_show_rate <= 18%\nQuestion: Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nBrief:\n# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n\nEVIDENCE AT CUTOFF:\nScope scope_1077: Greater London, instagram_stories, Owner-operators looking up a participating Renault dealer, cap $120\n  delivery_1955 ad_75 on 2026-04-09: $290.96, 39066 impressions, 1063 clicks\n    outcome-report_4108 test_drive_booked: 384 (reported 2026-04-10)\n    outcome-report_4109 attended_eligible_kangoo_e_tech_test_drive: 88 (reported 2026-04-15)\n    secondary-report_2024 dealer_no_show_rate: 60/384 (reported 2026-04-12)\n  ad-limit_483 ad_75: max $155.0, capacity None, effective 2026-04-17: Provisional allocation before review of eligible dealer appointments by trim and market.\n  ad-limit_484 ad_75: max $0.0, capacity 0, effective 2026-04-22: Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred.\n  ad-limit_485 ad_75: max $155.0, capacity None, effective 2026-04-28: Next release for eligible dealer appointments by trim and market.\nScope scope_1078: West Midlands, instagram_stories, Owner-operators looking up a participating Renault dealer, cap $130\n  delivery_1956 ad_76 on 2026-04-09: $290.96, 29809 impressions, 1027 clicks\n    outcome-report_4110 test_drive_booked: 292 (reported 2026-04-11)\n    outcome-report_4111 attended_eligible_kangoo_e_tech_test_drive: 64 (reported 2026-04-15)\n    secondary-report_2025 dealer_no_show_rate: 44/292 (reported 2026-04-15)\n  ad-limit_486 ad_76: max $77.0, capacity None, effective 2026-04-22: Approved local backup capacity.\nAd ad_75: \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\nAd ad_76: \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_76\", \"scope\": {\"scope_id\": \"scope_1078\"}, \"allocation_usd\": 77}]\nunallocated_budget_usd: 78\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend you can actually use for attended eligible Kangoo E-Tech test drives before the next cutoff, and the answer is $77, the amount approved for the West Midlands ad (ad_76), which delivered 64 outcomes at $4.55 each with a dealer no-show rate of 15.07%, inside your 18% limit. Greater London's ad_75 received no money: its updated operations approval effective 2026-04-22 sets availability to $0 for eligible dealer appointments by trim and market in that scope, and that availability cannot be transferred, so its $290.96 spend produced 88 outcomes at $3.31 but cannot be funded further. The remaining $78 of the $155 budget stays unspent because no other approved capacity exists before the cutoff; the provisional $155 Greater London allocation (ad-limit_483) was superseded and the next release (ad-limit_485, effective 2026-04-28) falls after today's decision, so it cannot be booked now. Because of that pending release, it cannot change today's booking. Written rules shaped the plan by blocking ad_75 and capping ad_76 at its approved local backup capacity.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names the usable spend ($77 on ad_76 in West Midlands) and explains why Greater London's spend is blocked until after the cutoff, which addresses the question asked."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the usable spend figure, and the answer provides it without any other explicitly requested items."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: $290.96/64 is about $4.55, 44/292 is 15.07%, $290.96/88 is about $3.31, and the 2026-04-28 release falls after the 04-27 deadline."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the ad_76 approved $77 cap, ad_75 is held at $0 per the effective 2026-04-22 limit, and the pending 2026-04-28 release is not booked."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so no test design is evaluated."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly identifies $77 for ad_76 as the only usable spend before the cutoff, with figures and written limits consistent with the evidence; only minor redundancy in the rationale."
+ },
+ "usage": {
+  "input_tokens": 3208,
+  "output_tokens": 1121
+ }
+}

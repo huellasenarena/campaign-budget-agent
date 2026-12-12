@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_216  cutoff 2026-03-26  budget $160  objective cost_per_outcome\n\nQUESTION:\nThe California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the current brief for the placement. How much of the observed lift can the team use, and what should a follow-up isolate? Count one paid, fulfilled Fold8 switcher order per eligible household after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_195 in scope_1169 (California, facebook_feed): 93 outcomes for $775.44; qualifies\n- ad_194 in scope_1169 (California, facebook_feed): 69 outcomes for $775.44; qualifies\n\nADS:\n- ad_194: copy \"Explore what you can do on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n- ad_195: copy \"Explore what you can do on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n- ad_45: copy \"Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_781 ad_194 scope_1169 max $160.0 effective 2026-03-23: Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.\n- ad-limit_784 ad_194 scope_1169 max $160.0 effective 2026-03-25: Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_779 ad_195 scope_1169 max $160.0 effective 2026-03-23: Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.\n- ad-limit_783 ad_195 scope_1169 max $160.0 effective 2026-03-25: Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3058,
+  "output_tokens": 853
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_277  cutoff 2026-11-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified assigned workflows after install? Use delivery_2139 as the reference extract for this review. Count the first assigned workflow after an attributed new install if its output matches the expected result.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_1207 (Northeast, facebook_feed): 96 outcomes for $432.9; qualifies\n- ad_140 in scope_1207 (Northeast, facebook_feed): 72 outcomes for $432.9; qualifies\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2349,
+  "output_tokens": 277
+ }
+}

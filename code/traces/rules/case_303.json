@@ -1,0 +1,33 @@
+{
+ "prompt": "CASE case_303  cutoff 2026-05-15  budget $150  objective cost_per_outcome\n\nQUESTION:\nProduct wants to show DailyObjects shoppers the color choices before the fit detail. With the Mumbai slot in the current placement note, can we use the existing gallery or only the in-hand shot? Give the amount and which cards should survive a refresh. A kept eligible paid and fulfilled Stack Leatherette order is one success.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_33 in scope_1225 (Mumbai, instagram_feed): 112 outcomes for $495.46; qualifies\n- ad_34 in scope_1225 (Mumbai, instagram_feed): 112 outcomes for $495.46; qualifies\n\nADS:\n- ad_153: copy \"Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_667 ad_33 scope_1225 max $150.0 effective 2026-05-11: Preliminary inventory assumed a single in-hand tile.\n- ad-limit_668 ad_33 scope_1225 max $150.0 effective 2026-05-14: Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.\n- ad-limit_670 ad_34 scope_1225 max $150.0 effective 2026-05-11: Preliminary inventory assumed a single in-hand tile.\n- ad-limit_671 ad_34 scope_1225 max $150.0 effective 2026-05-14: Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1225",
+    "reason": "Signed swipe inventory for the full Stack Leatherette gallery cannot be used by a stand-alone tile; ad_34 has only a single in-hand media file (03).",
+    "source": "ad-limit_671"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 1,
+   "choose_by": "lowest_cost_per_outcome",
+   "options": [
+    {
+     "ad_id": "ad_33",
+     "scope_id": "scope_1225",
+     "limit_id": "ad-limit_668",
+     "amount_usd": 150.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 3373,
+  "output_tokens": 1038
+ }
+}

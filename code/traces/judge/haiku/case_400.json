@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_400 (cutoff 2026-08-20, decision deadline 2026-08-23)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_902: Northeast, linkedin_feed, Data center planners comparing power and rack requirements, cap none\n  delivery_1698 ad_46 on 2025-12-06: $631.86, 44384 impressions, 1184 clicks\n    outcome-report_3568 guide_form_submitted: 432 (reported 2025-12-07)\n    outcome-report_3569 unique_confirmed_ai_factory_guide_download: 108 (reported 2025-12-09)\n    secondary-report_1767 failed_guide_delivery_rate: 24/432 (reported 2025-12-10)\n  ad-limit_324 ad_46: max $120.0, capacity None, effective 2026-08-14: Provisional allocation before review of verified response capacity for the assigned guide.\n  ad-limit_325 ad_46: max $120.0, capacity None, effective 2026-08-19: Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred.\n  ad-limit_326 ad_46: max $120.0, capacity None, effective 2026-08-24: Next release for verified response capacity for the assigned guide.\nScope scope_903: West Coast, linkedin_feed, Data center planners comparing power and rack requirements, cap $95\n  delivery_1699 ad_47 on 2025-12-06: $631.86, 50558 impressions, 1584 clicks\n    outcome-report_3570 guide_form_submitted: 576 (reported 2025-12-09)\n    outcome-report_3571 unique_confirmed_ai_factory_guide_download: 72 (reported 2025-12-09)\n    secondary-report_1768 failed_guide_delivery_rate: 33/576 (reported 2025-12-10)\n  ad-limit_327 ad_47: max $60.0, capacity None, effective 2026-08-19: Approved local backup capacity.\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_902\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks which additional spend can actually be used for unique confirmed AI factory guide downloads before the next operating cutoff, so the plan commits $120 to ad_46 in the Northeast, which is the amount the approved capacity allows today and which the plan shows at $5.85 per outcome with a 5.56% failed delivery rate, inside the 8% limit. The next release for ad_46 is effective 2026-08-24, after today's decision deadline, so it cannot change today's booking. Ad_47 on the West Coast received no money: it was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its approved backup capacity is $60 and it passed the secondary limit at 5.73%. The $120 budget is fully used by the funded ad, leaving $0 unallocated, so no spend is left over. The campaign's $800 total and $400 testing allowance were not used to change this plan, and no written rule beyond the approved ad caps and secondary limit shaped it.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses which spend can be used before the 2026-08-20 cutoff by allocating the currently approved $120 to ad_46 and explaining why the 2026-08-24 release cannot change today's booking."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation of usable spend and nothing beyond it, such as a test, creative brief, or pending-result explanation."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: ad_46 is $631.86/108 = $5.85 per outcome and 24/432 = 5.56% failed delivery, ad_47 is 33/576 = 5.73%, ad_47's $60 backup capacity matches ad-limit_327, and ad_46 beats ad_47 on cost per outcome as stated."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books only the $120 approved for ad_46 in scope_902, which is consistent with the non-transferable local availability note, and correctly excludes the 2026-08-24 release that takes effect after the 2026-08-23 decision deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "pass",
+  "summary": "The allocation of $120 to ad_46 is well supported by the evidence, the cited numbers are accurate, and the agent correctly respects the effective dates and the local-availability limit, with no misleading claims or missing requested items."
+ },
+ "usage": {
+  "input_tokens": 3163,
+  "output_tokens": 1445
+ }
+}

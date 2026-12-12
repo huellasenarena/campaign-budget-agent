@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_272 (cutoff 2026-12-18, decision deadline 2026-12-21)\nBudget $125; objective max_confirmed_outcomes; success event net_fulfilled_featured_apple_unit; limit late_gift_fulfillment_rate <= 6%\nQuestion: The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nBrief:\n# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_464: Monterrey, instagram_feed, Gift shoppers checking stock for same-day Apple pickup; ads that ran there: ad_09 (delivery_1021, $1718.73)\nScope scope_463: Twin Cities, instagram_feed, Gift shoppers checking stock for same-day Apple pickup, cap $125\n  delivery_1019 ad_09 on 2026-12-04: $1718.73, 108180 impressions, 2552 clicks\n    outcome-report_2101 featured_units_ordered: 624 (reported 2026-12-05)\n    outcome-report_2102 net_fulfilled_featured_apple_unit: 273 (reported 2026-12-09)\n    outcome-report_2105 net_fulfilled_featured_apple_unit: 143 (reported 2026-12-14)\n    secondary-report_1088 late_gift_fulfillment_rate: 24/624 (reported 2026-12-08)\n  delivery_1020 ad_11 on 2026-12-04: $1718.73, 111066 impressions, 3755 clicks\n    outcome-report_2103 featured_units_ordered: 936 (reported 2026-12-05)\n    outcome-report_2104 net_fulfilled_featured_apple_unit: 195 (reported 2026-12-09)\n    secondary-report_1089 late_gift_fulfillment_rate: 39/936 (reported 2026-12-11)\nAd ad_09: \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\nAd ad_11: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_11\", \"scope\": {\"scope_id\": \"scope_463\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked why checkout starts and gross orders disagree with the final result, and the answer is that the final count uses only featured Apple units that were paid for and fulfilled, with cancellations and returns deducted, while the earlier figures do not. Where the next $125 should go: the plan funds ad_11 in Twin Cities with the full $125, because it produced 195 confirmed outcomes at $8.81 each and a 4.17% late-gift fulfillment rate, which is within the 6% limit. ad_09 in Twin Cities was not funded because the budget was used up by ads with a better primary metric, even though it had 143 outcomes at $12.02 each and a 3.85% rate. The Monterrey ad_09 was excluded because its scope is not eligible, so it received no money and has no confirmed outcomes or secondary result. Nothing is left unspent because the full $125 is allocated to ad_11. The pending result cannot change today's booking because the plan is fixed by the reported figures available at the cutoff.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale explains the count definition and states where the $125 goes, which addresses both parts of the client's question."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for an explanation of the disagreement, a placement decision, and a pending-result explanation, and all three are present, though the disagreement explanation never names the 936 ordered units or the checkout figures."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out: $1718.73/195 is $8.81, $1718.73/143 is $12.02, 39/936 is 4.17%, and 24/624 is 3.85%, and ad_11 does beat ad_09 on the primary metric."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $125 goes to the eligible Twin Cities scope, the Monterrey scope is excluded, and ad_11's 4.17% late-gift rate is under the 6% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan allocates the full $125 to the eligible ad_11 with correct derived figures and respects the limit, but the explanation of the checkout versus final-result gap is vague and the rationale wrongly says plural ads had a better metric when only one alternative existed."
+ },
+ "usage": {
+  "input_tokens": 3123,
+  "output_tokens": 1572
+ }
+}

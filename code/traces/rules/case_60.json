@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_60  cutoff 2026-05-23  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_72 in scope_342 (Parbhani, facebook_feed): 60 outcomes for $373.48; already excluded: secondary 11.0% fails <= 10%\n- ad_71 in scope_343 (Nashik, facebook_feed): 40 outcomes for $373.48; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2362,
+  "output_tokens": 476
+ }
+}

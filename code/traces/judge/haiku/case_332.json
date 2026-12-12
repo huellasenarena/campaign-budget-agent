@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_332 (cutoff 2026-08-19, decision deadline 2026-08-22)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $105. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_1411: Northeast, facebook_feed, Data center planners comparing power and rack requirements, cap $120\n  delivery_2416 ad_46 on 2026-05-27: $464.12, 24978 impressions, 496 clicks\n    outcome-report_5067 guide_form_submitted: 132 (reported 2026-05-29)\n    outcome-report_5068 unique_confirmed_ai_factory_guide_download: 96 (reported 2026-05-30)\n    secondary-report_2427 failed_guide_delivery_rate: 4/132 (reported 2026-05-30)\n  ad-limit_545 ad_46: max $82.0, capacity None, effective 2026-08-12: Earlier provisional allocation limit.\n  ad-limit_546 ad_46: max $70.0, capacity None, effective 2026-08-18: Current signed spend clearance for this placement.\n  ad-limit_548 ad_46: max $120.0, capacity None, effective 2026-08-23: Next allocation window after the current booking closes.\nScope scope_1412: West Coast, facebook_feed, Data center planners comparing power and rack requirements, cap $85\n  delivery_2417 ad_47 on 2026-05-27: $464.12, 37797 impressions, 1050 clicks\n    outcome-report_5069 guide_form_submitted: 380 (reported 2026-05-28)\n    outcome-report_5070 unique_confirmed_ai_factory_guide_download: 72 (reported 2026-05-30)\n    secondary-report_2428 failed_guide_delivery_rate: 20/380 (reported 2026-06-01)\n  ad-limit_547 ad_47: max $50.0, capacity None, effective 2026-08-18: Current signed spend clearance for this placement.\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_46\", \"scope\": {\"scope_id\": \"scope_1411\"}, \"allocation_usd\": 70}, {\"ad_variant_id\": \"ad_47\", \"scope\": {\"scope_id\": \"scope_1412\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 15\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You have $120 left, but the plan can commit only $105 next week because the shared cap for ad_46 and ad_47 together is $105, effective 2026-08-18, which replaces the earlier $128 cap. Within that, ad_46 in the Northeast is funded $70 because its current signed clearance is $70, and ad_47 on the West Coast is funded $35 because its signed clearance is $50 but the remaining shared room after ad_46 leaves $35. The remaining $15 stays unspent because the shared cap prevents committing more; the $120 cap effective 2026-08-23 is after the decision deadline and cannot be used today. On cost per unique confirmed AI factory guide download, ad_46 is the stronger performer at $4.83 per outcome versus $6.45 for ad_47, and ad_46's failed guide delivery rate of 3.03% is well under the 8% limit, while ad_47's 5.26% also passes. The draft question about showing the sizing guide's audience more explicitly is awaiting approval, so no test is proposed yet.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers how many dollars can go into next week's budget ($105 under the 2026-08-18 shared cap) and gives the current rollout allocation."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request explicitly asks how the second variant would be tested later, but the answer gives no test comparison and only says none is proposed until approval."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($4.83 vs $6.45), failed delivery rates (3.03% and 5.26%), the superseded $128 cap, and the 2026-08-23 cap falling after the 2026-08-22 deadline are all consistent with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $70 + $35 allocation stays within the shared $105 cap, respects each placement's signed clearance, and excludes the not-yet-effective $120 cap."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "A test was requested for the second variant, but no two-arm comparison, decision rule, or timing is provided."
+  },
+  "overall": "minor_issues",
+  "summary": "The budget figures, allocation, and claims are accurate and respect the shared cap, but the answer omits the requested test design for the second variant, deferring it without a proposed comparison."
+ },
+ "usage": {
+  "input_tokens": 3344,
+  "output_tokens": 1266
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_326  cutoff 2026-04-09  budget $135  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_1240 (US Eastern, workspace_prompt): 45 outcomes for $216.54; qualifies\n- ad_61 in scope_1240 (US Eastern, workspace_prompt): 45 outcomes for $216.54; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_59: copy \"Schedule a test post\nOpen on the calendar\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1240",
+    "reason": "Placement approval requires scheduled-post preview wording with checklist; ad_58 copy has neither.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_59",
+    "scope_id": "scope_1240",
+    "reason": "Placement approval requires scheduled-post preview wording with checklist; ad_59 copy has a checklist but no scheduled-post preview wording.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2361,
+  "output_tokens": 603
+ }
+}

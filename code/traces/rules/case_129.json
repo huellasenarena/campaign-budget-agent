@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_129  cutoff 2026-02-18  budget $140  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_24 in scope_383 (United States, instagram_feed): None outcomes for $108.27; already excluded: no confirmed outcome by cutoff\n- ad_25 in scope_383 (United States, instagram_feed): 11 outcomes for $108.27; qualifies\n\nADS:\n- ad_24: copy \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_25: copy \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_84 ad_25 scope_383 max $70.0 effective 2026-02-17: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 9,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2439,
+  "output_tokens": 247
+ }
+}

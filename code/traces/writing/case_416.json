@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_416  cutoff 2026-10-21  decision deadline 2026-10-24\nBudget $140. Objective: cost_per_outcome. Success event: first_completed_assigned_test_mode_checkout. Secondary limit: live_mode_misrouting_rate <= 2%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $125. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nCAMPAIGN BRIEF:\n# Stripe · Get merchants to complete their first Payment Link checkout\n\n- **Campaign ID** `campaign_23`\n\n## What the campaign is about\n\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\n\n## Success criteria\n\n- **Primary metric** Cost per completed test checkout.\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\n\nPLAN AND METRICS (computed by code, final):\n- ad_107 in US Eastern (scope_1429, facebook_feed, scope cap none): spent $361.72 (delivery_2436), 100 outcomes (outcome-report_5108), $3.62/outcome; secondary 0.00% (0/497, secondary-report_2447); ad cap $80 (ad-limit_582) -> FUNDED $80 (funded only up to its cap ($80))\n- ad_108 in US Pacific (scope_1430, facebook_feed, scope cap none): spent $361.72 (delivery_2437), 76 outcomes (outcome-report_5110), $4.76/outcome; secondary 0.00% (0/416, secondary-report_2448); ad cap $60 (ad-limit_583) -> FUNDED $45 (funded only up to its cap ($45))\nUnallocated: $15\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [{\"ad_ids\": [\"ad_107\", \"ad_108\"], \"scope_ids\": [\"scope_1429\", \"scope_1430\"], \"max_usd\": 125.0, \"source\": \"question\"}], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_107: copy \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\n- ad_108: copy \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_581 ad_107 scope_1429 max $92.0 capacity None effective 2026-10-14: Earlier provisional allocation limit.\n- ad-limit_582 ad_107 scope_1429 max $80.0 capacity None effective 2026-10-20: Current signed spend clearance for this placement.\n- ad-limit_584 ad_107 scope_1429 max $140.0 capacity None effective 2026-10-25: Next allocation window after the current booking closes.\n- ad-limit_583 ad_108 scope_1430 max $60.0 capacity None effective 2026-10-20: Current signed spend clearance for this placement.",
+ "output": {
+  "rationale": "You can commit $125 of the $140 left to next week, because the shared cap for ad_107 and ad_108 is $125 as of 2026-10-20 and supersedes the earlier $148 from 2026-10-14. The plan funds ad_107 in US Eastern at $80, its current signed placement cap, and ad_108 in US Pacific at $45, which is the remaining shared room. Cost per outcome is the breakdown that matters: ad_107 cost $3.62 per completed test checkout against $4.76 for ad_108, and both had 0.00% live-mode misrouting, well within the 2% limit. The $15 left unspent is blocked by the shared cap, and the $140 ad-limit effective 2026-10-25 falls after the 2026-10-24 decision deadline and the cutoff, so it cannot be used today. The draft test on whether test mode should appear before the first payment interaction is still awaiting approval, so its result cannot change today's booking.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "Test mode shown before the first payment interaction",
+     "Test mode shown after the first payment interaction"
+    ],
+    "varied": [
+     "Position of the test mode prompt relative to the first payment interaction"
+    ],
+    "held_fixed": [
+     "ad_107 creative and copy",
+     "scope_1429 US Eastern placement",
+     "Assigned Payment Link test exercise",
+     "Shared $125 cap and $80 ad cap"
+    ],
+    "decision_rule": "Adopt the arm with the lower cost per first completed assigned test-mode checkout, provided live_mode_misrouting_rate stays at or below 2%; if misrouting exceeds 2% in either arm, reject that arm regardless of cost.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3216,
+  "output_tokens": 1413
+ }
+}

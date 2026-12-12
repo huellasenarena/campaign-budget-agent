@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_109  cutoff 2026-04-07  budget $135  objective cost_per_outcome\n\nQUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_366 (US Eastern, publishing_checklist): 0 outcomes for $271.52; already excluded: zero outcomes\n- ad_61 in scope_366 (US Eastern, publishing_checklist): 44 outcomes for $322.44; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_79 ad_61 scope_366 max $67.0 effective 2026-04-06: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2397,
+  "output_tokens": 452
+ }
+}

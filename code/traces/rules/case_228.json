@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_228  cutoff 2026-02-06  budget $145  objective cost_per_outcome\n\nQUESTION:\nThe Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_199 in scope_1174 (Northeast, facebook_feed): 53 outcomes for $801.9; qualifies\n- ad_198 in scope_1174 (Northeast, facebook_feed): 39 outcomes for $801.9; qualifies\n\nADS:\n- ad_116: copy \"None\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_198: copy \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_199: copy \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_811 ad_198 scope_1174 max $145.0 effective 2026-02-03: Preliminary slot spec superseded by the signed handoff. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.\n- ad-limit_814 ad_198 scope_1174 max $145.0 effective 2026-02-05: Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_809 ad_199 scope_1174 max $145.0 effective 2026-02-03: Preliminary slot spec superseded by the signed handoff. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.\n- ad-limit_813 ad_199 scope_1174 max $145.0 effective 2026-02-05: Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2992,
+  "output_tokens": 900
+ }
+}

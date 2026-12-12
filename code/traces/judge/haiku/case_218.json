@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_218 (cutoff 2026-07-05, decision deadline 2026-07-09)\nBudget $160; objective cost_per_outcome; success event fulfilled_eligible_first_grocery_order; limit substitution_rate <= 10%\nQuestion: Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.\n\nBrief:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_430: Chicago, instagram_reels, First-order shoppers comparing evening delivery slots; ads that ran there: ad_81 (delivery_969, $863.92)\nScope scope_429: Atlanta, instagram_reels, First-order shoppers comparing evening delivery slots, cap $160\n  delivery_967 ad_81 on 2026-06-16: $691.2, 62768 impressions, 2149 clicks\n    outcome-report_1980 first_grocery_cart_started: 738 (reported 2026-06-17)\n    outcome-report_1981 fulfilled_eligible_first_grocery_order: 136 (reported 2026-06-20)\n    secondary-report_1036 substitution_rate: 73/730 (reported 2026-06-19)\n  delivery_968 ad_82 on 2026-06-16: $691.2, 73534 impressions, 2440 clicks\n    outcome-report_1982 first_grocery_cart_started: 840 (reported 2026-06-19)\n    outcome-report_1983 fulfilled_eligible_first_grocery_order: 96 (reported 2026-06-20)\n    secondary-report_1037 substitution_rate: 64/800 (reported 2026-06-20)\nAd ad_81: \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\nAd ad_82: \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_81\", \"scope\": {\"scope_id\": \"scope_429\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which creative earns the next $160 while optimizing for fulfilled first grocery orders with substitution rate capped at 10%. ad_81 in Atlanta receives the full $160 because it has the lowest cost per outcome at $5.08 and its substitution rate of 10.00% is within the limit. ad_82 in Atlanta is not funded because the budget was used up by ads with a better primary metric, and its substitution rate of 8.00% passes the limit but its cost per outcome is $7.20. ad_81 in Chicago is excluded because that scope is not eligible, and it has no confirmed outcomes and no secondary metric reported. The full $160 is committed today, so nothing is left unspent. The pending result cannot change today's booking because the decision deadline is 2026-07-09 and the plan is already final.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly picks ad_81 for the next $160 in the eligible Atlanta scope, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a creative choice and allocation, with no separate test, timestamp, shortfall figure, or brief."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $5.08 and $7.20 cost-per-outcome figures and the 10.00% and 8.00% substitution rates match the evidence, but the claim of 'no confirmed outcomes' for the ineligible Chicago scope goes slightly beyond the evidence, which only says results are not listed."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books exactly one block of $160 in the eligible scope, leaves nothing unspent, and excludes the ineligible Chicago scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation to ad_81 in scope_429 is correct and respects the cap and substitution limit, with only a small overstatement about the ineligible Chicago scope's outcomes."
+ },
+ "usage": {
+  "input_tokens": 2872,
+  "output_tokens": 1119
+ }
+}

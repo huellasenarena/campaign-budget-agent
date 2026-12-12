@@ -1,0 +1,44 @@
+{
+ "prompt": "CASE case_442  cutoff 2026-06-02  budget $120  objective max_confirmed_outcomes\n\nQUESTION:\nBuild tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. There is also a 12% uninstall cap in every funded market. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_293 (Seattle, facebook_feed): 23 outcomes for $105; qualifies\n- ad_12 in scope_293 (Seattle, facebook_feed): 30 outcomes for $105; already excluded: secondary 12.1% fails <= 10%\n- ad_12 in scope_294 (Boston, facebook_feed): 18 outcomes for $105; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_18 ad_13 scope_293 max $72.0 effective 2026-05-28: Provisional clearance before the placement review.\n- ad-limit_19 ad_13 scope_293 max $62.0 effective 2026-06-01: Signed placement clearance for the current rollout.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": {
+   "max_blocks": 2,
+   "choose_by": "most_outcomes",
+   "options": [
+    {
+     "ad_id": "ad_13",
+     "scope_id": "scope_293",
+     "limit_id": "ad-limit_19",
+     "amount_usd": 60.0
+    },
+    {
+     "ad_id": "ad_12",
+     "scope_id": "scope_294",
+     "limit_id": null,
+     "amount_usd": 60.0
+    },
+    {
+     "ad_id": "ad_13",
+     "scope_id": "scope_293",
+     "limit_id": "ad-limit_19",
+     "amount_usd": 42.0
+    },
+    {
+     "ad_id": "ad_12",
+     "scope_id": "scope_294",
+     "limit_id": null,
+     "amount_usd": 58.0
+    }
+   ]
+  }
+ },
+ "usage": {
+  "input_tokens": 2802,
+  "output_tokens": 2351
+ }
+}

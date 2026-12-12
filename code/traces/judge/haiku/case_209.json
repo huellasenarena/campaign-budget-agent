@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_209 (cutoff 2026-01-15, decision deadline 2026-01-19)\nBudget $130; objective cost_per_outcome; success event attended_qualified_token_spend_demo; limit target_company_share_of_booked_demos >= 80%\nQuestion: Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.\n\nBrief:\n# Ramp · Get finance teams to attend a Ramp AI-spend demo\n\n- **Campaign ID** `campaign_12`\n\n## What the campaign is about\n\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\n\n## Success criteria\n\n- **Primary metric** Cost per attended qualified demo.\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\n\n## Budget\n\n- **Total budget** USD 770.\n- **Testing allowance** Up to USD 380 of the total.\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_426: Singapore, linkedin_feed, Controllers looking for a way to assign AI spend by team; ads that ran there: ad_54 (delivery_963, $425.46)\nScope scope_425: Northeast, linkedin_feed, Controllers looking for a way to assign AI spend by team, cap $130\n  delivery_961 ad_54 on 2026-01-03: $425.46, 28448 impressions, 829 clicks\n    outcome-report_1965 demo_booked: 285 (reported 2026-01-05)\n    outcome-report_1966 attended_qualified_token_spend_demo: 150 (reported 2026-01-09)\n    secondary-report_1030 qualified_demo_no_show_rate: 50/285 (reported 2026-01-07)\n    secondary-report_2507 target_company_share_of_booked_demos: 101/120 (reported 2026-01-11)\n    secondary-report_2506 target_company_share_of_booked_demos: 93/120 (reported 2026-01-14)\n  delivery_962 ad_55 on 2026-01-03: $425.46, 30080 impressions, 1040 clicks\n    outcome-report_1967 demo_booked: 322 (reported 2026-01-05)\n    outcome-report_1968 attended_qualified_token_spend_demo: 114 (reported 2026-01-09)\n    secondary-report_1031 qualified_demo_no_show_rate: 56/322 (reported 2026-01-07)\n    secondary-report_2508 target_company_share_of_booked_demos: 99/120 (reported 2026-01-14)\nAd ad_54: \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\nAd ad_55: \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_55\", \"scope\": {\"scope_id\": \"scope_425\"}, \"allocation_usd\": 130}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Ramp's Northeast team gets the full $130 scope cap on ad_55, the ad that bought attended Token Spend Management demos at $3.73 each and passed the 80% audited-booking check with 82.50% (99 of 120). ad_54 bought demos more cheaply at $2.84 each but its audited rate was 77.50%, below the required 80%, so it was excluded; the Singapore placement of ad_54 was excluded because it is outside the eligible scope and has no confirmed outcomes. The plan is fully allocated to the one eligible funded scope, so no budget is left unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The plan reserves ad_55, the most efficient ad that passes the 80% audited-booking check, which is what the client asked for."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer includes the reservation, the per-demo cost, and the audited rate for both ads, which covers what the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures match the evidence: $3.73 per attended demo for ad_55, $2.84 for ad_54, 99/120 (82.50%) and 93/120 (77.50%) audited rates, and ad_54's Singapore placement is correctly excluded."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $130 allocation stays within the scope cap and the full budget is used on one eligible scope, with no partial or extra blocks."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly excluded the more efficient ad_54 because its audited target-company share of 77.50% fell below the 80% threshold, reserved ad_55 at 82.50% within the $130 cap, and its rationale and figures match the evidence."
+ },
+ "usage": {
+  "input_tokens": 3043,
+  "output_tokens": 1127
+ }
+}

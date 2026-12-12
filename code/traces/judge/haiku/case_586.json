@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_586 (cutoff 2026-04-24, decision deadline 2026-04-28)\nBudget $155; objective max_confirmed_outcomes; success event attended_eligible_kangoo_e_tech_test_drive; limit dealer_no_show_rate <= 18%\nQuestion: The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\nBrief:\n# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_639: Lyon, instagram_stories, Small fleet buyers who opened a participating dealer page; ads that ran there: ad_75 (delivery_1289, $454.8)\nScope scope_638: Greater London, instagram_stories, Small fleet buyers who opened a participating dealer page, cap none\n  delivery_1287 ad_75 on 2025-10-01: $454.8, 41694 impressions, 1922 clicks\n    outcome-report_2704 test_drive_booked: 415 (reported 2025-10-04)\n    outcome-report_2705 attended_eligible_kangoo_e_tech_test_drive: 156 (reported 2025-10-07)\n    outcome-report_2708 attended_eligible_kangoo_e_tech_test_drive: 96 (reported 2025-10-11)\n    secondary-report_1356 dealer_no_show_rate: 65/415 (reported 2025-10-07)\n  delivery_1288 ad_76 on 2025-10-01: $454.8, 55548 impressions, 1541 clicks\n    outcome-report_2706 test_drive_booked: 392 (reported 2025-10-02)\n    outcome-report_2707 attended_eligible_kangoo_e_tech_test_drive: 120 (reported 2025-10-07)\n    secondary-report_1357 dealer_no_show_rate: 60/392 (reported 2025-10-06)\n  ad-limit_729 ad_75: max $145.0, capacity None, effective 2026-04-21: Earlier provisional booking quote. The signed quote supersedes it.\n  ad-limit_728 ad_75: max $139.0, capacity None, effective 2026-04-23: Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n  ad-limit_730 ad_76: max $73.0, capacity None, effective 2026-04-23: Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\nAd ad_75: \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\nAd ad_76: \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_75\", \"scope\": {\"scope_id\": \"scope_638\"}, \"allocation_usd\": 139}]\nunallocated_budget_usd: 16\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which of the two fixed reservations gives the larger qualifying count while staying under the 18% dealer no-show ceiling. The ad_75 Greater London block at $139 is the one to commit: its historical rate of 96 outcomes on $454.8 projects to 29 attended eligible test drives, against 19 for ad_76 at $73, and its 15.66% no-show rate is under the limit. Ad_76 passed the secondary check too, but it was not chosen because only one complete block is allowed and the plan selects the larger count, so it received no money because it was not the chosen fixed block. The ad_75 Lyon ad received no money because its scope was not eligible. The remaining $16 of the $155 budget stays unspent because no further complete block fits and partial blocks are not allowed. The $139 figure is the signed booking quote for ad_75, which supersedes the earlier $145 provisional quote.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale compares the two fixed reservations on projected qualifying count and checks the 18% no-show ceiling, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the allocation choice and projected count, and both are provided."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_75 has a historical rate of 96 outcomes, but the same delivery also has a 156 attended-eligible report (reported earlier, 2025-10-07), and the answer never explains why 96 is the settled figure."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one complete signed $139 block for ad_75, uses the superseding quote instead of the $145 provisional one, and leaves no partial block."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation of $139 to ad_75 in Greater London and the projected counts of 29 versus 19 are arithmetically sound and respect the one-block and signed-quote rules. The main gap is that the answer silently picks the 96-outcome report over the 156 report for the same delivery without justifying it, which the client could misread."
+ },
+ "usage": {
+  "input_tokens": 3336,
+  "output_tokens": 1254
+ }
+}

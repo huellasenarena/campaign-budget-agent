@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_211 (cutoff 2026-12-19, decision deadline 2026-12-22)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_771: Midwest, facebook_feed, Gift buyers who saved a Calico Critters playset; ads that ran there: ad_50 (delivery_1494, $4187.54), ad_51 (delivery_1495, $2966.18)\nScope scope_769: Northeast, facebook_feed, Gift buyers who saved a Calico Critters playset, cap $0\n  delivery_1490 ad_50 on 2026-12-04: $1570.38, 113535 impressions, 2228 clicks\n    outcome-report_3134 playset_order_placed: 728 (reported 2026-12-07)\n    outcome-report_3135 retained_eligible_playset_order: 308 (reported 2026-12-11)\n    secondary-report_1559 late_gift_delivery_rate: 26/728 (reported 2026-12-07)\n  delivery_1491 ad_51 on 2026-12-04: $1570.38, 80773 impressions, 2350 clicks\n    outcome-report_3136 playset_order_placed: 714 (reported 2026-12-06)\n    outcome-report_3137 retained_eligible_playset_order: 196 (reported 2026-12-11)\n    secondary-report_1560 late_gift_delivery_rate: 42/714 (reported 2026-12-10)\nScope scope_770: Northeast, facebook_feed, Gift buyers who saved a Calico Critters playset, cap $125\n  delivery_1492 ad_50 on 2026-12-04: $1570.38, 157183 impressions, 6126 clicks\n    outcome-report_3138 playset_order_placed: 1992 (reported 2026-12-07)\n    outcome-report_3139 retained_eligible_playset_order: 182 (reported 2026-12-11)\n    secondary-report_1561 late_gift_delivery_rate: 120/1992 (reported 2026-12-07)\n  delivery_1493 ad_51 on 2026-12-04: $1570.38, 104378 impressions, 4021 clicks\n    outcome-report_3140 playset_order_placed: 924 (reported 2026-12-07)\n    outcome-report_3141 retained_eligible_playset_order: 364 (reported 2026-12-11)\n    secondary-report_1562 late_gift_delivery_rate: 42/924 (reported 2026-12-07)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_51\", \"scope\": {\"scope_id\": \"scope_770\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your question asks where the next spend would go for the most efficient qualified delivery of net contribution from retained eligible playsets, which breakdown matters, and how many paid, fulfilled eligible-playset orders were kept through the return window. The plan puts the full $125 into ad_51 in the Northeast (scope_770), which reported 364 outcomes at $4.31 each and a late-gift delivery rate of 4.55%, within your 8% limit. That Northeast scope_770 row is the breakdown that matters, because the Midwest rows have no confirmed outcomes and were excluded as not eligible for this scope. The other Northeast rows were not funded because the budget was used up by ads with a better primary metric: ad_50 in scope_769 ($5.10/outcome, 308 outcomes), ad_51 in scope_769 ($8.01/outcome, 196 outcomes), and ad_50 in scope_770 ($8.63/outcome, 182 outcomes). The plan leaves $0 unspent, so the full $125 is committed today. The 364 figure is the reported outcome count for that funded row, and no pending result was given that could change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the funded row, explains which breakdown matters, and gives the 364 retained eligible playset order count the client asked for."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer includes the requested retained-order count (364), the breakdown explanation, and the late-gift rate and cost figures used to justify the allocation."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says scope_769 rows were not funded because the budget went to better-performing ads, but scope_769 has a $0 cap and is not fundable, and the Midwest scope is described as having 'no confirmed outcomes' when its results are simply not listed."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $125 goes to scope_770, which has a $125 cap, and no ineligible scope is funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The core recommendation (ad_51 in scope_770 at $4.31 per retained eligible order, 364 orders, 4.55% late-gift rate) is correct and the requested count is given. However, the stated reason for not funding scope_769 misstates the cap constraint and the Midwest evidence is mischaracterized, which could mislead the client about why alternatives were excluded."
+ },
+ "usage": {
+  "input_tokens": 3451,
+  "output_tokens": 1819
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_91 (cutoff 2026-04-07, decision deadline 2026-04-10)\nBudget $174; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nScope scope_313: US Eastern, workspace_prompt, eligible small marketing workspaces, cap $101\n  delivery_789 ad_58 on 2026-03-27: $109, 7945 impressions, 222 clicks\n    outcome-report_1578 announcement_scheduled: 53 (reported 2026-03-28)\n    outcome-report_1577 first_confirmed_two_channel_cross_post: 26 (reported 2026-03-30)\n    secondary-report_858 two_channel_publication_failure_rate: 5/53 (reported 2026-03-30)\n  delivery_791 ad_61 on 2026-03-27: $109, 8765 impressions, 300 clicks\n    outcome-report_1582 announcement_scheduled: 61 (reported 2026-03-28)\n    outcome-report_1581 first_confirmed_two_channel_cross_post: 33 (reported 2026-03-30)\n    secondary-report_860 two_channel_publication_failure_rate: 9/61 (reported 2026-03-30)\n  ad-limit_48 ad_58: max $93.0, capacity None, effective 2026-04-02: Provisional clearance before the placement review.\n  ad-limit_49 ad_58: max $83.0, capacity None, effective 2026-04-06: Signed placement clearance for the current rollout.\nScope scope_314: US Pacific, workspace_prompt, eligible small marketing workspaces, cap $64\n  delivery_790 ad_61 on 2026-03-27: $109, 8355 impressions, 261 clicks\n    outcome-report_1580 announcement_scheduled: 50 (reported 2026-03-28)\n    outcome-report_1579 first_confirmed_two_channel_cross_post: 20 (reported 2026-03-30)\n    secondary-report_859 two_channel_publication_failure_rate: 5/50 (reported 2026-03-30)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_58\", \"scope\": {\"scope_id\": \"scope_313\"}, \"allocation_usd\": 83}, {\"ad_variant_id\": \"ad_61\", \"scope\": {\"scope_id\": \"scope_314\"}, \"allocation_usd\": 64}]\nunallocated_budget_usd: 27\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which breakdown matters, what blocks the test, how much can be committed today, and why the pending result cannot change today's booking. The result that matters is cost per first confirmed two-channel cross-post, with the publication failure rate as a limit at 12% or below. Fanout's US Eastern workspace prompt (ad_58) is funded $83, the signed clearance cap, and US Pacific workspace prompt (ad_61) is funded $64, its scope cap. ad_61 in US Eastern got no money because its secondary failure rate was 14.8%, which fails the 12% limit. The plan leaves $27 unspent because no other eligible placement remains under the caps. The $93 provisional clearance for ad_58 is not signed and cannot raise today's booking. A separate US Eastern test slot would only get the leftover $27, which is below the $24-per-arm minimum for two arms, so a useful comparison is not funded today.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The response covers the rollout booking but never recommends the requested text-only workspace-prompt A/B test or explains what it would compare."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for the comparison specification, switching criteria, and whether the budget and review date support the test, and the answer gives none of these (comparisons_json is empty and the review date is not addressed)."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated figures match the evidence: ad_61 US Eastern failure rate is 9/61 (about 14.8%), the $93 clearance is provisional and unsigned, and the $83 signed clearance is effective before the cutoff."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan uses the signed $83 clearance rather than the provisional $93 and keeps each allocation within the applicable placement caps."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "A test was requested and the answer declines to propose one, so no two arms, primary metric decision rule, or timing are specified."
+  },
+  "overall": "fail",
+  "summary": "The rollout allocations are correct and well supported, but the answer omits the requested A/B test design, switching criteria, and review-date assessment, which the client explicitly asked for."
+ },
+ "usage": {
+  "input_tokens": 3213,
+  "output_tokens": 1198
+ }
+}

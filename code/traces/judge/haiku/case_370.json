@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_370 (cutoff 2026-03-25, decision deadline 2026-03-28)\nBudget $160; objective cost_per_outcome; success event retained_eligible_fold8_switcher_order; limit eligible_fold8_return_rate <= 10%\nQuestion: Which additional spend can we actually use for retained Fold8 switcher orders before the next operating cutoff? Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nBrief:\n# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_883: California, instagram_feed, Phone switchers checking whether their chats and photos will transfer, cap none\n  delivery_1668 ad_41 on 2026-02-19: $679.84, 38339 impressions, 1678 clicks\n    outcome-report_3506 featured_fold8_order_placed: 315 (reported 2026-02-22)\n    outcome-report_3507 retained_eligible_fold8_switcher_order: 168 (reported 2026-02-27)\n    secondary-report_1737 eligible_fold8_return_rate: 25/315 (reported 2026-02-28)\n  ad-limit_308 ad_41: max $160.0, capacity None, effective 2026-03-19: Provisional allocation before review of inventory for eligible Fold8 switchers.\n  ad-limit_309 ad_41: max $0.0, capacity 0, effective 2026-03-24: Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred.\n  ad-limit_310 ad_41: max $160.0, capacity None, effective 2026-03-29: Next release for inventory for eligible Fold8 switchers.\nScope scope_884: Texas, instagram_feed, Phone switchers checking whether their chats and photos will transfer, cap none\n  delivery_1669 ad_42 on 2026-02-19: $679.84, 50046 impressions, 1506 clicks\n    outcome-report_3508 featured_fold8_order_placed: 328 (reported 2026-02-21)\n    outcome-report_3509 retained_eligible_fold8_switcher_order: 120 (reported 2026-02-27)\n    secondary-report_1738 eligible_fold8_return_rate: 16/328 (reported 2026-02-26)\n  ad-limit_311 ad_42: max $80.0, capacity None, effective 2026-03-24: Approved local backup capacity.\nAd ad_41: \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\nAd ad_42: \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_42\", \"scope\": {\"scope_id\": \"scope_884\"}, \"allocation_usd\": 80}]\nunallocated_budget_usd: 80\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can be used for retained Fold8 switcher orders before the next operating cutoff, and the answer is $80: that is what the Texas ad (ad_42) can take, because its approved local backup capacity (ad-limit_311, effective 2026-03-24) caps it at $80 and it returned $5.67 per outcome with a 4.88% secondary rate, under the 10% limit. The California ad (ad_41) received $0 because its latest ad limit (ad-limit_309, effective 2026-03-24) sets availability to zero and states it cannot be transferred, which is the written rule that excluded it. Its earlier $160 provisional allocation (ad-limit_308) is superseded, and the next release (ad-limit_310) is only effective 2026-03-29, after the 2026-03-28 decision deadline, so it cannot change today's booking. The remaining $80 of the $160 budget stays unspent because no other ad has eligible capacity before the deadline. Because this plan reports cost per outcome rather than retained-order counts after returns settle, these figures should be read as the pre-return outcome measures the reports provide.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer gives a specific additional-spend figure ($80) for retained Fold8 switcher orders before the cutoff, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only for the usable additional spend, and the plan states that figure along with the unspent remainder."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The Texas $5.67 per-outcome figure is computed from 120 retained orders, but the closing caveat wrongly calls these pre-return outcome measures, which misdescribes the basis of the cited numbers."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan respects the zero-capacity, non-transferable rule in ad-limit_309 and correctly excludes the later ad-limit_310 release, which takes effect after the decision deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed in the answer."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation of $80 to ad_42 is correct and follows the written ad limits, with correct arithmetic and a correct treatment of the superseded and post-deadline limits. The only flaw is a closing caveat that mislabels the retained-order cost figures as pre-return measures, which is a small but real misstatement."
+ },
+ "usage": {
+  "input_tokens": 3222,
+  "output_tokens": 1185
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_372  cutoff 2026-07-17  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_117 in scope_886 (California, facebook_feed): 66 outcomes for $979.77; qualifies\n- ad_118 in scope_886 (California, facebook_feed): 209 outcomes for $979.77; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2341,
+  "output_tokens": 186
+ }
+}

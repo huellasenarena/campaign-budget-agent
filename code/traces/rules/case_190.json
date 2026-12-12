@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_190  cutoff 2026-07-26  budget $135  objective cost_per_outcome\n\nQUESTION:\nCan we use Gong cha Vietnam to set an engagement target for the next creative test? Which client spend still makes sense for fulfilled paid featured-drink orders? Use delivery_2071 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_1159 (Los Angeles, facebook_feed): 152 outcomes for $657.76; qualifies\n- ad_101 in scope_1159 (Los Angeles, facebook_feed): 120 outcomes for $657.76; qualifies\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2418,
+  "output_tokens": 256
+ }
+}

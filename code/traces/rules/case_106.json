@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_106  cutoff 2026-07-18  budget $150  objective cost_per_outcome\n\nQUESTION:\nCan we use Anker soundcore to set an engagement target for the next creative test? Which client spend still makes sense for retained Soundgear Clips orders? Use delivery_2014 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_117 in scope_1118 (California, facebook_feed): 195 outcomes for $1003.99; qualifies\n- ad_118 in scope_1118 (California, facebook_feed): 143 outcomes for $1003.99; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2391,
+  "output_tokens": 214
+ }
+}

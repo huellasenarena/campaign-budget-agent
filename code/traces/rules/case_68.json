@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_68  cutoff 2026-09-27  budget $125  objective cost_per_outcome\n\nQUESTION:\nCan we use New Balance to set an engagement target for the next creative test? Which client spend still makes sense for retained eligible Air Monarch IV orders? Use delivery_1977 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_92 in scope_1092 (California, facebook_feed): 195 outcomes for $885.82; qualifies\n- ad_93 in scope_1092 (California, facebook_feed): 143 outcomes for $885.82; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2371,
+  "output_tokens": 289
+ }
+}

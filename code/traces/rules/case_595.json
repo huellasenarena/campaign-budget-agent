@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_595  cutoff 2026-05-21  budget $150  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Would showing the correct parlour name first reduce location errors? Placement approval requires the shipped creative to use Panchvati, Nashik parlour wording and storefront creative. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_71 in scope_1355 (Nashik, facebook_feed): 48 outcomes for $249.36; qualifies\n- ad_72 in scope_1356 (Parbhani, facebook_feed): 48 outcomes for $249.36; qualifies\n\nADS:\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n- ad_73: copy \"Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1356",
+    "reason": "Placement approval requires Panchvati, Nashik parlour wording and storefront creative; ad_72 copy refers to Parbhani and its media file is parbhani-parlour, so it lacks the required wording.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_73",
+    "scope_id": null,
+    "reason": "Placement approval requires Panchvati, Nashik parlour wording and storefront creative; ad_73 copy has no Panchvati or Nashik reference and its media file is parbhani-parlour.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2474,
+  "output_tokens": 881
+ }
+}

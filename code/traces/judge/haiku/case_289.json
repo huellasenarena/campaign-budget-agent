@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_289 (cutoff 2026-10-09, decision deadline 2026-10-12)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_823: West Coast, facebook_feed, Developers who cloned the starter repo and opened setup; ads that ran there: ad_135 (delivery_1580, $795.84), ad_136 (delivery_1581, $563.72)\nScope scope_821: Northeast, facebook_feed, Developers who cloned the starter repo and opened setup, cap $0\n  delivery_1576 ad_135 on 2026-03-29: $298.44, 22091 impressions, 364 clicks\n    outcome-report_3316 starter_review_opened: 116 (reported 2026-03-30)\n    outcome-report_3317 first_submitted_review_of_passing_agent_change: 80 (reported 2026-04-02)\n    secondary-report_1645 first_exercise_test_failure_rate: 12/116 (reported 2026-04-02)\n  delivery_1577 ad_136 on 2026-03-29: $298.44, 32064 impressions, 848 clicks\n    outcome-report_3318 starter_review_opened: 336 (reported 2026-03-31)\n    outcome-report_3319 first_submitted_review_of_passing_agent_change: 48 (reported 2026-04-02)\n    secondary-report_1646 first_exercise_test_failure_rate: 32/336 (reported 2026-04-02)\nScope scope_822: Northeast, facebook_feed, Developers who cloned the starter repo and opened setup, cap $125\n  delivery_1578 ad_135 on 2026-03-29: $298.44, 23404 impressions, 876 clicks\n    outcome-report_3320 starter_review_opened: 244 (reported 2026-04-01)\n    outcome-report_3321 first_submitted_review_of_passing_agent_change: 44 (reported 2026-04-02)\n    secondary-report_1647 first_exercise_test_failure_rate: 24/244 (reported 2026-04-02)\n  delivery_1579 ad_136 on 2026-03-29: $298.44, 24800 impressions, 936 clicks\n    outcome-report_3322 starter_review_opened: 340 (reported 2026-03-30)\n    outcome-report_3323 first_submitted_review_of_passing_agent_change: 96 (reported 2026-04-02)\n    secondary-report_1648 first_exercise_test_failure_rate: 32/340 (reported 2026-04-04)\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_136\", \"scope\": {\"scope_id\": \"scope_822\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would buy the most efficient qualified first reviews, which breakdown matters, and what blocks the West Coast results; the answer is that the Northeast scope with the $125 cap is the only one that can be funded, and the cost per outcome in that scope is the breakdown that matters. ad_136 in the capped Northeast scope received the full $125 because it delivered 96 outcomes at $3.11 per outcome with a 9.41% secondary failure rate, which is under the 12% limit. The Northeast ads with no cap (scope_821) were not funded because the budget was used up by ads with a better primary metric, and the Northeast ad_135 in scope_822 was not funded for the same reason at $6.78 per outcome. Both West Coast ads were excluded because that scope is not eligible for funding, so their missing secondary data and unconfirmed outcomes cannot change today's booking. The plan commits the full $125 today, and no budget is unspent. The pending West Coast results cannot change today's booking because those scopes are not eligible, and the cap rules limited the plan to the capped Northeast scope.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the capped Northeast scope_822 ad_136 as the place for the spend and names cost per outcome as the breakdown that matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the most efficient qualified delivery and an explanation of which breakdown matters, and both are covered."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the uncapped Northeast scope_821 was not funded because the budget was used up, but scope_821 has a $0 cap, so it was excluded for that reason and the description 'no cap' is wrong."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $125 goes to one ad in one scope, which fits the $125 cap and the 12% failure-rate limit (9.41%)."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation and per-outcome figures check out, but the stated reason for excluding the scope_821 Northeast ads misreads a $0 cap as 'no cap' and attributes the exclusion to budget exhaustion, which would mislead the client about why those scopes were not funded."
+ },
+ "usage": {
+  "input_tokens": 3368,
+  "output_tokens": 1452
+ }
+}

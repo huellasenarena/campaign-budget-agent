@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_602 (cutoff 2026-08-28, decision deadline 2026-08-31)\nBudget $120; objective cost_per_outcome; success event verified_first_sandbox_campaign_published; limit first_sandbox_publish_failure_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nBrief:\n# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1048: Texas, facebook_feed, Marketing leads who have yet to publish their first sandbox ad; ads that ran there: ad_131 (delivery_1907, $384.1), ad_132 (delivery_1908, $384.1)\n  scope_1049: New York, facebook_feed, Marketing leads who have yet to publish their first sandbox ad; ads that ran there: ad_131 (delivery_1909, $1024.25), ad_132 (delivery_1910, $725.5)\nScope scope_1047: Texas, facebook_feed, Marketing leads who have yet to publish their first sandbox ad, cap $120\n  delivery_1905 ad_131 on 2026-04-16: $384.1, 28861 impressions, 1152 clicks\n    outcome-report_4005 sandbox_campaign_draft_created: 205 (reported 2026-04-18)\n    outcome-report_4006 verified_first_sandbox_campaign_published: 110 (reported 2026-04-20)\n    secondary-report_1974 first_sandbox_publish_failure_rate: 10/205 (reported 2026-04-22)\n  delivery_1906 ad_132 on 2026-04-16: $384.1, 44000 impressions, 1776 clicks\n    outcome-report_4007 sandbox_campaign_draft_created: 584 (reported 2026-04-18)\n    outcome-report_4008 verified_first_sandbox_campaign_published: 70 (reported 2026-04-20)\n    secondary-report_1975 first_sandbox_publish_failure_rate: 44/584 (reported 2026-04-21)\nAd ad_131: \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\nAd ad_132: \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_131\", \"scope\": {\"scope_id\": \"scope_1047\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The breakdown that matters is scope: only the Texas scope with the $120 cap is eligible for funding, so the $120 is the amount that can be committed today. The plan funds ad_131 in Texas at $3.49 per verified first campaign published, with a 4.88% publish failure rate that is within the 10% limit. ad_132 in Texas was not funded because the $120 went to ad_131, which has the better cost per outcome, even though its 7.53% failure rate also passes the limit. The New York ads and the Texas scope without a cap were excluded as not eligible, so they received no money. The remaining $390 of the $510 total is not committed because no other eligible scope is in the plan, and no pending result in the reports could change today's booking. The client's question also asked for each organization to be counted once, and the reports provided here do not show a per-organization count, so that check should be confirmed before the decision deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names scope as the breakdown that matters and recommends the most efficient eligible delivery, ad_131 in scope_1047, which answers the question asked."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks that each eligible organization be counted once, but the answer defers this check instead of performing it."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures match the evidence: $3.49 per outcome for ad_131 versus $5.49 for ad_132, and failure rates of 4.88% and 7.53%, with ad_131 correctly identified as the better cost per outcome."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan commits $120 to a single eligible capped scope, stays within the total budget, and does not fund the ineligible scopes."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation and cited numbers are accurate and respect the rules, but the answer leaves the requested once-per-organization count unperformed and defers it to the client."
+ },
+ "usage": {
+  "input_tokens": 3044,
+  "output_tokens": 1081
+ }
+}

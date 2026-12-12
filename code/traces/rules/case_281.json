@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_281  cutoff 2026-10-06  budget $125  objective cost_per_outcome\n\nQUESTION:\nThe client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_135 in scope_469 (Northeast, youtube_in_feed): 0 outcomes for $440.28; already excluded: zero outcomes\n- ad_136 in scope_469 (Northeast, youtube_in_feed): 44 outcomes for $522.84; qualifies\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_100 ad_136 scope_469 max $62.0 effective 2026-10-05: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2477,
+  "output_tokens": 376
+ }
+}

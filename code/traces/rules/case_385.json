@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_385  cutoff 2026-10-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_97 in scope_890 (Colorado, google_display): 252 outcomes for $1435.56; qualifies\n- ad_98 in scope_891 (Texas, google_display): 180 outcomes for $1435.56; qualifies\n\nADS:\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_314 ad_97 scope_890 max $130.0 effective 2026-10-09: Provisional allocation before review of eligible first-order stock while drop is live.\n- ad-limit_315 ad_97 scope_890 max $0.0 effective 2026-10-14: Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred.\n- ad-limit_316 ad_97 scope_890 max $130.0 effective 2026-10-20: Next release for eligible first-order stock while drop is live.\n- ad-limit_317 ad_98 scope_891 max $65.0 effective 2026-10-14: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_890",
+    "reason": "Ad limit note states max $0.0 effective 2026-10-14 for eligible first-order stock; availability is zero and cannot be transferred.",
+    "source": "ad-limit_315"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2553,
+  "output_tokens": 725
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "CASE case_393  cutoff 2026-01-30  decision deadline 2026-02-02\nBudget $120. Objective: cost_per_outcome. Success event: confirmed_eligible_kit_request. Secondary limit: kit_eligibility_rejection_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCAMPAIGN BRIEF:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_01 in New York City (scope_129, instagram_feed, scope cap $120): spent $464.45 (delivery_526), 60 outcomes (outcome-report_1108), $7.74/outcome; secondary 10.71% (45/420, secondary-report_615) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_144 in New York City (scope_129, instagram_feed, scope cap $120): spent $464.45 (delivery_527), 130 outcomes (outcome-report_1110), $3.57/outcome; secondary 10.89% (55/505, secondary-report_616) -> FUNDED $120\n- ad_05 in Chicago (scope_130, instagram_feed, scope cap none): spent $394.8 (delivery_528), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n- ad_144: copy \"Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"See Details\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_393:\n  arm_01 ad_01 scope_129: spend $464.45, 60 outcomes, primary 7.74, secondary 10.71%. This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.\n  arm_02 ad_144 scope_129: spend $464.45, 130 outcomes, primary 3.57, secondary 10.89%. This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free anchoring kit.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-06.\n  better on primary (cost_per_outcome): arm_02 ad_144\n  better on secondary (kit_eligibility_rejection_rate): arm_01 ad_01",
+ "output": {
+  "rationale": "You asked what the single creative edit can be credited for and where it could be repeated, and the answer is narrower than the account team's claim. The completed test changed two things at once in the treatment arm: it added an opening line to the copy and switched the button from Learn More to See Details, so the edit cannot be credited to either change alone. The treatment ad_144 delivered confirmed eligible kit requests at $3.57 each versus $7.74 for the control, but its rejection rate was slightly higher at 10.89% versus 10.71%, which is still under the 12% limit. ad_144 is the only New York City ad funded, at $120 of the $120 scope cap, because ad_01 was not funded since the budget was used up by ads with a better primary metric. ad_05 in Chicago was excluded because its scope is not eligible, so the Chicago result cannot be used to justify repeating this edit there. The full $120 is committed, so nothing is left unspent, and the pending results cannot change today's booking.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_393",
+    "varied": [
+     "Opening line added to the ad copy in arm_02 (\"Check your dresser model before requesting the free anchoring kit.\")",
+     "Button CTA changed from Learn More to See Details in arm_02"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, New York City)",
+     "Delivery dates (2025-12-06)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend ($464.45 each)"
+    ],
+    "finding": "arm_02 ad_144 was better on the primary metric (cost per outcome $3.57 vs $7.74 for arm_01 ad_01, 130 vs 60 outcomes). arm_01 ad_01 was better on the secondary metric (rejection rate 10.71% vs 10.89%). Both stayed under the 12% limit. The test does not isolate the opening line from the CTA change, so neither element can be credited alone."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3363,
+  "output_tokens": 672
+ }
+}

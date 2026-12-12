@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_90 (cutoff 2026-12-19, decision deadline 2026-12-22)\nBudget $125; objective max_confirmed_outcomes; success event net_fulfilled_featured_apple_unit; limit late_gift_fulfillment_rate <= 6%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nBrief:\n# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_684: Twin Cities, facebook_feed, Target Circle members who saved an Apple item for later; ads that ran there: ad_09 (delivery_1360, $188.62), ad_11 (delivery_1361, $188.62)\n  scope_685: Chicago, facebook_feed, Target Circle members who saved an Apple item for later; ads that ran there: ad_09 (delivery_1362, $502.98), ad_11 (delivery_1363, $356.26)\nScope scope_683: Twin Cities, facebook_feed, Target Circle members who saved an Apple item for later, cap $125\n  delivery_1358 ad_09 on 2026-12-04: $188.62, 19183 impressions, 622 clicks\n    outcome-report_2860 featured_units_ordered: 244 (reported 2026-12-06)\n    outcome-report_2861 net_fulfilled_featured_apple_unit: 38 (reported 2026-12-09)\n    secondary-report_1427 late_gift_fulfillment_rate: 8/244 (reported 2026-12-10)\n  delivery_1359 ad_11 on 2026-12-04: $188.62, 16380 impressions, 539 clicks\n    outcome-report_2862 featured_units_ordered: 238 (reported 2026-12-05)\n    outcome-report_2863 net_fulfilled_featured_apple_unit: 22 (reported 2026-12-09)\n    secondary-report_1428 late_gift_fulfillment_rate: 8/238 (reported 2026-12-09)\nAd ad_09: \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\nAd ad_11: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_09\", \"scope\": {\"scope_id\": \"scope_683\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The next spend goes to ad_09 (Apple Watch Series 12) in the Twin Cities Facebook feed scope_683, which delivered 38 confirmed outcomes at $4.96 each, the most efficient qualified delivery in this report. The breakdown that matters is ad by scope: only scope_683 had an eligible scope cap and complete reporting, while scope_684 and the Chicago scope were excluded as not eligible and have no confirmed outcomes or secondary results. The 38 is the net fulfilled featured Apple unit count for ad_09 from the outcome report, and it is the only ad-scope pair with counted units in this plan. ad_11 in the same scope was not funded because the budget was used up by ads with a better primary metric; it delivered 22 outcomes at $8.57 each. The full $125 is committed to ad_09 with $0 unallocated, and its 3.28% late gift fulfillment rate is within the 6% limit. The Chicago and scope_684 spend is not part of this plan, so the rest of the $650 total is not committed here.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the most efficient qualified delivery (ad_09 in scope_683) and explains that the ad-by-scope breakdown governs the decision."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer explains which breakdown matters and gives the net fulfilled featured Apple unit count (38 for ad_09), as requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_11 was not funded because the budget was used up by ads with a better primary metric is unsupported, since the plan allocates only ad_09 and ad_11 simply had lower efficiency ($8.57 vs $4.96)."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $125 allocation stays within the cap, uses only the eligible scope_683, and ad_09's 8/244 (3.28%) late gift fulfillment rate is under the 6% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan correctly funds ad_09 in the eligible scope with accurate unit counts, efficiency figures and fulfillment rate, but its stated reason for not funding ad_11 misstates the decision logic."
+ },
+ "usage": {
+  "input_tokens": 3201,
+  "output_tokens": 1310
+ }
+}

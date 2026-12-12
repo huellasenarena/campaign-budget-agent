@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_614  cutoff 2026-12-11  budget $135  objective cost_per_outcome\n\nQUESTION:\nA Secret Santa placement has opened in Greater London. Use the live production sign-off and the actual footage to decide which current cut can run. Explain what you would keep in a shorter version. Count only eligible gift claims confirmed for dispatch.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_1373 (Greater London, instagram_reels): 144 outcomes for $770.24; qualifies\n- ad_23 in scope_1373 (Greater London, instagram_reels): 144 outcomes for $770.24; qualifies\n\nADS:\n- ad_18: copy \"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_679 ad_21 scope_1373 max $135.0 effective 2026-12-07: The initial order called for a graphic-only creative for mute autoplay.\n- ad-limit_680 ad_21 scope_1373 max $116.0 effective 2026-12-10: Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.\n- ad-limit_682 ad_23 scope_1373 max $135.0 effective 2026-12-07: The initial order called for a graphic-only creative for mute autoplay.\n- ad-limit_683 ad_23 scope_1373 max $135.0 effective 2026-12-10: Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2798,
+  "output_tokens": 902
+ }
+}

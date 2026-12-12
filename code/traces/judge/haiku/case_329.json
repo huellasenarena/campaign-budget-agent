@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_329 (cutoff 2026-05-21, decision deadline 2026-05-23)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_495: nonparticipating parlour catchment, instagram_feed, People searching for directions to a participating parlour; ads that ran there: ad_72 (delivery_1068, $335.76)\nScope scope_493: Parbhani, instagram_feed, People searching for directions to a participating parlour, cap $150\n  delivery_1066 ad_72 on 2026-05-08: $335.76, 45384 impressions, 1071 clicks\n    outcome-report_2208 parlour_directions_tap: 325 (reported 2026-05-11)\n    outcome-report_2209 verified_eligible_in_store_purchase: 120 (reported 2026-05-13)\n    secondary-report_1135 invalid_campaign_code_rate: 26/325 (reported 2026-05-13)\nScope scope_494: Nashik, instagram_feed, People searching for directions to a participating parlour, cap none\n  delivery_1067 ad_71 on 2026-05-08: $335.76, 74340 impressions, 2839 clicks\n    outcome-report_2210 parlour_directions_tap: 450 (reported 2026-05-11)\n    outcome-report_2211 verified_eligible_in_store_purchase: 84 (reported 2026-05-13)\n    secondary-report_1136 invalid_campaign_code_rate: 30/450 (reported 2026-05-13)\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_72\", \"scope\": {\"scope_id\": \"scope_493\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked why parlour directions taps and final results disagree; the plan counts only one eligible paid in-store purchase per campaign code, verified by the store receipt, so taps are not the success measure. The $150 is committed to ad_72 in Parbhani, which has the lower cost per verified purchase at $2.80 and an invalid campaign code rate of 8.00%, within the 10% limit. ad_71 in Nashik was not funded because the budget was used up by ads with a better primary metric, and ad_72 in the nonparticipating parlour catchment was excluded because its scope is not eligible. Nothing is left unspent, since the full $150 is allocated to the funded Parbhani ad. The Nashik and excluded results cannot change today's booking, and no new test is proposed because the current evidence already decides the allocation.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale states that taps are not the success measure and gives the per-purchase allocation the client asked for, although it does not fully explain why taps and verified purchases diverge."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for where the $150 goes and a reason for the disagreement, and both are answered with an allocation and a stated metric basis."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the Nashik ad was unfunded because the budget was used up by ads with a better primary metric, but only one ad (ad_72) was funded, so the plural overstates it; the $2.80 and 8.00% figures are correct."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $150 allocation to scope_493 respects its $150 cap and the 10% invalid campaign code rate limit, and the ineligible scope_495 is excluded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested and none was proposed, so this criterion does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation to ad_72 in Parbhani is correct and its figures check out, but the rationale overstates the reason Nashik was unfunded by saying 'ads' plural when only one ad was funded, and it gives only a thin explanation of the taps-versus-purchases gap."
+ },
+ "usage": {
+  "input_tokens": 2906,
+  "output_tokens": 1264
+ }
+}

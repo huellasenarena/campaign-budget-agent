@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_331  cutoff 2026-11-21  budget $120  objective cost_per_outcome\n\nQUESTION:\nCan we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_85 in scope_1243 (Hyderabad, facebook_feed): 147 outcomes for $778.61; qualifies\n- ad_86 in scope_1243 (Hyderabad, facebook_feed): 119 outcomes for $778.61; qualifies\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2391,
+  "output_tokens": 221
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "prompt": "CASE case_387  cutoff 2026-07-04  budget $160  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_81 in scope_892 (Atlanta, facebook_feed): 152 outcomes for $694.16; qualifies\n- ad_82 in scope_892 (Atlanta, facebook_feed): 88 outcomes for $694.16; qualifies\n\nADS:\n- ad_81: copy \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_82: copy \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_81",
+     "ad_82"
+    ],
+    "scope_ids": [
+     "scope_892"
+    ],
+    "max_usd": 160,
+    "source": "question"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2339,
+  "output_tokens": 622
+ }
+}

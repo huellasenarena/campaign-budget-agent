@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_480 (cutoff 2026-04-08, decision deadline 2026-04-11)\nBudget $135; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nScope scope_955: US Eastern, composer_setup_prompt, Workspace admins preparing to publish the same update in two channels, cap $135\n  delivery_1773 ad_58 on 2025-07-31: $392.72, 32536 impressions, 1113 clicks\n    outcome-report_3725 announcement_scheduled: 320 (reported 2025-08-03)\n    outcome-report_3726 first_confirmed_two_channel_cross_post: 76 (reported 2025-08-03)\n    secondary-report_1842 two_channel_publication_failure_rate: 28/320 (reported 2025-08-05)\n  ad-limit_378 ad_58: max $135.0, capacity None, effective 2026-04-02: Provisional allocation before review of workspaces that can connect both assigned test channels.\n  ad-limit_379 ad_58: max $135.0, capacity None, effective 2026-04-07: Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.\n  ad-limit_380 ad_58: max $135.0, capacity None, effective 2026-04-12: Next release for workspaces that can connect both assigned test channels.\nScope scope_956: US Pacific, composer_setup_prompt, Workspace admins preparing to publish the same update in two channels, cap $135\n  delivery_1774 ad_61 on 2025-07-31: $392.72, 38986 impressions, 1030 clicks\n    outcome-report_3727 announcement_scheduled: 304 (reported 2025-08-01)\n    outcome-report_3728 first_confirmed_two_channel_cross_post: 52 (reported 2025-08-03)\n    secondary-report_1843 two_channel_publication_failure_rate: 28/304 (reported 2025-08-06)\n  ad-limit_381 ad_61: max $67.0, capacity None, effective 2026-04-07: Approved local backup capacity.\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_58\", \"scope\": {\"scope_id\": \"scope_955\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can actually be used for first verified two-channel cross-posts before the next operating cutoff, and the answer is $135 for the US Eastern scope through ad_58, which is the only funded line. The US Pacific scope (ad_61) received no money because the budget was used up by ads with a better primary metric, and it would cost $7.55 per outcome against $5.17 for ad_58; its own approved local capacity was capped at $67, so that $67 is not reachable from the plan today. The rest of the $135 budget is unspent because the only other available approval is capped and not committed, and the next release (ad-limit_380, effective 2026-04-12) falls after the 2026-04-11 decision deadline, so it cannot be booked today. Because the cutoff rule requires the first announcement to be confirmed live on both channels, the pending result cannot change today's booking. The ad_58 line meets the 12% publication-failure limit at 8.75%, which is why it could be funded, and the $135 amount matches the scope cap and ad-limit_379 approval effective 2026-04-07.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses which spend can be used before the cutoff, identifying the $135 ad_58 line and explaining why ad-limit_380 falls after the decision deadline."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks only which additional spend is usable, and the answer gives an allocation figure and the reasoning behind it."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that the budget was used up by ads with a better primary metric has no support in the evidence, and the rationale never explains why ad-limit_381's $67 approved capacity, effective 2026-04-07 before the deadline, is unreachable."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan keeps the $135 within the scope_955 cap, does not transfer local availability across scopes, and excludes the 2026-04-12 release that takes effect after the decision deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "Arithmetic and the ad_58 cost and failure-rate figures match the evidence, but the rationale invents a budget-competition reason for excluding ad_61 and unjustifiably dismisses its $67 approved capacity, which would mislead the client about spend that is actually usable before the deadline."
+ },
+ "usage": {
+  "input_tokens": 3104,
+  "output_tokens": 1529
+ }
+}

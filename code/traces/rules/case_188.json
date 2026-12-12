@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_188  cutoff 2026-05-15  budget $150  objective cost_per_outcome\n\nQUESTION:\nThe Mumbai DailyObjects team needs a recommendation for the mobile placement before trafficking. The product and caption are shared. Check the signed render and say what should stay if design creates a new still. Count only eligible Stack Leatherette orders paid, fulfilled, and kept after returns close.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_33 in scope_1156 (Mumbai, instagram_feed): 128 outcomes for $539.52; qualifies\n- ad_34 in scope_1156 (Mumbai, instagram_feed): 128 outcomes for $539.52; qualifies\n\nADS:\n- ad_153: copy \"Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_664 ad_33 scope_1156 max $150.0 effective 2026-05-11: The mock-up initially used a swipe gallery followed by an in-hand photo.\n- ad-limit_665 ad_33 scope_1156 max $150.0 effective 2026-05-14: Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.\n- ad-limit_661 ad_34 scope_1156 max $150.0 effective 2026-05-11: The mock-up initially used a swipe gallery followed by an in-hand photo.\n- ad-limit_662 ad_34 scope_1156 max $118.0 effective 2026-05-14: The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1156",
+    "reason": "The paid unit accepts exactly one image, but ad_33 carries eight media files (a multi-image swipe gallery).",
+    "source": "ad-limit_665"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3356,
+  "output_tokens": 994
+ }
+}

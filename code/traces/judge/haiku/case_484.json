@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_484 (cutoff 2026-09-18, decision deadline 2026-09-20)\nBudget $140; objective cost_per_outcome; success event eligible_attributed_first_app_open; limit install_eligibility_rejection_rate <= 5%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.\n\nBrief:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_958: designated area A, facebook_feed, Eligible first-time app users following football; ads that ran there: ad_63 (delivery_1776, $796.86)\n  scope_960: designated area B, facebook_feed, Eligible first-time app users following football; ads that ran there: ad_64 (delivery_1778, $796.86)\nScope scope_957: designated area A, facebook_feed, Eligible first-time app users following football, cap $140\n  delivery_1775 ad_63 on 2026-08-31: $796.86, 79465 impressions, 3284 clicks\n    outcome-report_3729 eligible_app_install: 1350 (reported 2026-09-02)\n    outcome-report_3730 eligible_attributed_first_app_open: 153 (reported 2026-09-03)\n    secondary-report_1844 install_eligibility_rejection_rate: 36/1350 (reported 2026-09-05)\nScope scope_959: designated area B, facebook_feed, Eligible first-time app users following football, cap $140\n  delivery_1777 ad_64 on 2026-08-31: $796.86, 64209 impressions, 2422 clicks\n    outcome-report_3733 eligible_app_install: 1141 (reported 2026-09-03)\n    outcome-report_3734 eligible_attributed_first_app_open: 108 (reported 2026-09-03)\n    secondary-report_1846 install_eligibility_rejection_rate: 35/1141 (reported 2026-09-03)\nAd ad_63: \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_64: \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_63\", \"scope\": {\"scope_id\": \"scope_957\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient qualified delivery for eligible attributed first app opens, and the answer is ad_63 in designated area A, the only scope that passed the limit: it produced 153 outcomes at $5.21 per outcome with a 2.67% install eligibility rejection rate, so the full $140 was funded there. Ad_63 in designated area A on scope_958 was excluded because that scope is not eligible, and ad_64 in designated area B on scope_960 was also excluded for the same reason. Ad_64 in designated area B on scope_959 was not funded because the budget was used up by ads with a better primary metric, even though it passed the secondary limit at 3.07% with 108 outcomes at $7.38 each. The full $140 is committed, so $0 is unallocated. Because the decision deadline is September 20 and the cutoff is September 18, no pending result can change today's booking. The plan is limited to the $140 scope cap, and no further spend is recommended beyond it.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which eligible scope gives the best cost per eligible first app open and explains which breakdown (scope/area with the limit check) matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the breakdown that matters and the explanation of the efficient delivery; the answer supplies the allocation, the per-outcome figures and the rejection rates, and states the deadline and cutoff timing."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_64 on scope_959 was not funded because the budget went to ads with a better primary metric, but ad_63 at $5.21 per outcome is compared with ad_64 at $7.38, which is consistent; however, it wrongly states that ad_63 on scope_957 was the only scope that passed the limit while the claim of a 'better primary metric' conflicts with no ranking shown for the excluded ineligible scopes, and it claims the excluded scopes were excluded for being ineligible without evidence beyond the listing, so the stated reasoning overreaches the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation stays within the $140 scope cap and the 5% rejection limit, and funds only the eligible scope_957 with no partial or extra blocks."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this question."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent picked the correct eligible scope (scope_957, ad_63, $5.21 per outcome, 2.67% rejection) within the cap and limit, but its explanation of why the other eligible scope was not funded and of the exclusion reasons overstates what the evidence shows."
+ },
+ "usage": {
+  "input_tokens": 2991,
+  "output_tokens": 583
+ }
+}

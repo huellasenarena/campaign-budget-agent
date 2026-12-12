@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_232 (cutoff 2026-07-22, decision deadline 2026-07-24)\nBudget $135; objective cost_per_outcome; success event fulfilled_paid_featured_tiramisu_drink_order; limit paid_pickup_cancellation_rate <= 8%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nBrief:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_441: Orange County, google_display, Nearby tea shoppers who checked the pickup menu; ads that ran there: ad_102 (delivery_985, $202.32)\nScope scope_440: Los Angeles, google_display, Nearby tea shoppers who checked the pickup menu, cap $135\n  delivery_983 ad_102 on 2026-07-11: $404.64, 33851 impressions, 585 clicks\n    outcome-report_2015 featured_drink_order_placed: 198 (reported 2026-07-13)\n    outcome-report_2018 fulfilled_paid_featured_tiramisu_drink_order: pending, settles 2026-07-25 (reported 2026-07-19)\n    outcome-report_2022 dashboard_display_count: 0 (reported 2026-07-22)\n    secondary-report_1052 paid_pickup_cancellation_rate: 11/198 (reported 2026-07-15)\n  delivery_984 ad_101 on 2026-07-11: $480.52, 46793 impressions, 636 clicks\n    outcome-report_2016 featured_drink_order_placed: 202 (reported 2026-07-13)\n    outcome-report_2017 fulfilled_paid_featured_tiramisu_drink_order: 48 (reported 2026-07-14)\n    secondary-report_1053 paid_pickup_cancellation_rate: 12/202 (reported 2026-07-14)\n  ad-limit_93 ad_101: max $67.0, capacity None, effective 2026-07-21: Current approved ceiling for this delivery line.\nAd ad_101: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nAd ad_102: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_101\", \"scope\": {\"scope_id\": \"scope_440\"}, \"allocation_usd\": 67}]\nunallocated_budget_usd: 68\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit $67 today, all to ad_101 in Los Angeles, which is the amount its approved ceiling allows (ad-limit_93, effective 2026-07-21). That ad has 48 fulfilled featured-drink outcomes at $10.01 per outcome, and its paid pickup cancellation rate of 5.94% (12/202) is within the 8% limit. ad_102 in Los Angeles received no money because it has no confirmed outcome by the cutoff (EXCLUDED: no confirmed outcome by cutoff). ad_102 in Orange County received no money because that scope is not eligible for funding (EXCLUDED: scope not eligible), and its secondary metric is also missing. The remaining $68 stays unspent because the only funded ad is capped at $67 and no other ad has a confirmed outcome, so it cannot be committed without exceeding the ceiling or the limit. A follow-up creative test is not recommended: ad_102 has zero settled outcomes in Los Angeles, but it was not funded in any eligible scope, so there is no funded base for a test that stays within the limit. Any change to the next creative should be decided before the July 24 deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The client asked whether to revise the next creative and what to do with the test, but the answer dismisses the test using a 'zero settled outcomes' reasoning that misreads the account note and never gives a clear creative revision decision."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for a cost or shortfall figure and an explanation of the pending result; the answer omits the pending ad_102 tiramisu settlement date (2026-07-25) and does not explain that it lands after the decision deadline."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The answer says ad_102 has zero settled outcomes and says the follow-up test is not recommended, but the dashboard count of zero is not a settled count and the pending tiramisu outcome settles 2026-07-25; also the $10.01 per outcome for ad_101 is cited while the rationale implies ad_102 was unfunded for having no outcome, which conflates pending with zero."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation of $67 respects the effective ceiling and the 8% cancellation limit, and it avoids the ineligible Orange County scope."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test with two arms, a single varied element, and a decision rule was proposed, and the account note's conditional for recommending one was misapplied rather than evaluated correctly."
+  },
+  "overall": "fail",
+  "summary": "The plan funds ad_101 within its ceiling and the limit, but it misreads the account note, treats a pending settlement as zero, and fails to answer the creative revision question or explain the pending tiramisu result before the deadline."
+ },
+ "usage": {
+  "input_tokens": 3211,
+  "output_tokens": 556
+ }
+}

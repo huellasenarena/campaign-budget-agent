@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_539  cutoff 2026-01-30  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_01 in scope_127 (New York City, instagram_feed): 84 outcomes for $668.01; qualifies\n- ad_143 in scope_127 (New York City, instagram_feed): 182 outcomes for $668.01; qualifies\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n- ad_143: copy \"Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2440,
+  "output_tokens": 409
+ }
+}

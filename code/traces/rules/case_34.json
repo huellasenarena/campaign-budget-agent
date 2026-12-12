@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_34  cutoff 2026-06-15  budget $0  objective cost_per_outcome\n\nQUESTION:\nSeattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_125 (Seattle, facebook_feed): 9 outcomes for $54; qualifies\n\nADS:\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2264,
+  "output_tokens": 200
+ }
+}

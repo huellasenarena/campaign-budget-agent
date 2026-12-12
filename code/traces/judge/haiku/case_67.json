@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_67 (cutoff 2026-06-19, decision deadline 2026-06-22)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%; value per outcome $42.0, incentive $0\nQuestion: The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_350: Osaka, instagram_feed, Audio shoppers comparing available Coastal Collection colors; ads that ran there: ad_123 (delivery_845, $958.08)\nScope scope_349: New York, instagram_feed, Audio shoppers comparing available Coastal Collection colors, cap $155\n  delivery_843 ad_123 on 2026-05-31: $958.08, 75144 impressions, 2093 clicks\n    outcome-report_1692 coastal_order_placed: 488 (reported 2026-06-02)\n    outcome-report_1693 retained_eligible_coastal_collection_order: 160 (reported 2026-06-08)\n    outcome-report_1696 retained_eligible_coastal_collection_order: 80 (reported 2026-06-10)\n    secondary-report_912 coastal_collection_return_rate: 28/488 (reported 2026-06-07)\n  delivery_844 ad_124 on 2026-05-31: $958.08, 48637 impressions, 882 clicks\n    outcome-report_1694 coastal_order_placed: 190 (reported 2026-06-02)\n    outcome-report_1695 retained_eligible_coastal_collection_order: 112 (reported 2026-06-08)\n    secondary-report_913 coastal_collection_return_rate: 12/190 (reported 2026-06-11)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_124\", \"scope\": {\"scope_id\": \"scope_349\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked why featured Coastal Collection orders placed and the final result disagree, and the answer is that the placed-order count does not subtract returns, while the plan counts only paid, fulfilled orders kept after returns. The $155 goes to ad_124 in New York, which delivered 112 retained outcomes at $8.55 each and a 6.32% return rate, within the 8% limit. ad_123 in New York was not funded: its budget was used up by ads with a better primary metric, even though its 5.74% return rate passed the limit and it had 80 outcomes at $11.98 each. ad_123 in Osaka was excluded because that scope is not eligible for this campaign. The full $155 is committed, so nothing is left unspent. Because the decision is final and the pending results cannot change today's booking, no further allocation is proposed here.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale explains the placed-versus-retained disagreement (returns and paid, fulfilled retention) and gives a clear allocation of the $155 to ad_124."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer provides the explanation of the disagreement, the destination of the $155, and per-outcome cost and return-rate figures the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_123's budget 'was used up by ads with a better primary metric' has no support, since the only funded ad is ad_124 and nothing in the evidence shows other ads consuming ad_123's budget, and the answer also silently uses 80 retained outcomes for ad_123 while report 1693 shows 160 with no reconciliation."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $155 stays within the scope_349 cap, Osaka is correctly excluded as ineligible, and the return-rate limit is checked for the funded ad."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so this criterion does not apply."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_124 and the per-outcome and return-rate arithmetic are sound, but the answer gives an unsupported reason for not funding ad_123 and does not address the conflicting retained-outcome reports (160 vs 80) for ad_123, which could mislead the client about the decision."
+ },
+ "usage": {
+  "input_tokens": 2960,
+  "output_tokens": 1494
+ }
+}

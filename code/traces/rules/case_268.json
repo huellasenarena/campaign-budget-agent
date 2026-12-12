@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_268  cutoff 2026-11-13  budget $130  objective cost_per_outcome\n\nQUESTION:\nThe Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed comparison, and propose a clean next edit that keeps the required screen. Credit the first verified assigned workflow result after installation, once per eligible developer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_202 in scope_1196 (Northeast, youtube_in_feed): 47 outcomes for $419.46; qualifies\n- ad_203 in scope_1196 (Northeast, youtube_in_feed): 64 outcomes for $419.46; qualifies\n\nADS:\n- ad_141: copy \"Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n- ad_202: copy \"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_203: copy \"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_827 ad_202 scope_1196 max $130.0 effective 2026-11-10: Preliminary slot spec superseded by the signed handoff. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.\n- ad-limit_831 ad_202 scope_1196 max $130.0 effective 2026-11-12: Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_829 ad_203 scope_1196 max $130.0 effective 2026-11-10: Preliminary slot spec superseded by the signed handoff. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.\n- ad-limit_832 ad_203 scope_1196 max $130.0 effective 2026-11-12: Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_202",
+    "scope_id": "scope_1196",
+    "reason": "Onboarding slot requires the actual automation setup dialog and its trigger fields; generated notes alone cannot fill it. Copy and media file name show only a workflow run and verification, with no setup dialog.",
+    "source": "ad-limit_831"
+   },
+   {
+    "ad_id": "ad_203",
+    "scope_id": "scope_1196",
+    "reason": "Onboarding slot requires the actual automation setup dialog and its trigger fields; generated notes alone cannot fill it. Copy and media file name show only a workflow run and verification, with no setup dialog.",
+    "source": "ad-limit_832"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3033,
+  "output_tokens": 1762
+ }
+}

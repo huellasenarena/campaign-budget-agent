@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_257 (cutoff 2026-09-17, decision deadline 2026-09-19)\nBudget $140; objective cost_per_outcome; success event eligible_attributed_first_app_open; limit install_eligibility_rejection_rate <= 5%\nQuestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use Battle Royale first-session explainer. Count one eligible first app open following a new install attributed to the ad.\n\nBrief:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1193: designated area B, facebook_feed, Eligible first-time app users following football; ads that ran there: ad_164 (delivery_2118, $736.08)\nScope scope_1192: designated area A, facebook_feed, Eligible first-time app users following football, cap $140\n  delivery_2116 ad_63 on 2026-08-11: $604.38, 42432 impressions, 1067 clicks\n    outcome-report_4444 eligible_app_install: 360 (reported 2026-08-12)\n    outcome-report_4445 eligible_attributed_first_app_open: 78 (reported 2026-08-14)\n    secondary-report_2164 install_eligibility_rejection_rate: 6/360 (reported 2026-08-18)\n  delivery_2117 ad_64 on 2026-08-11: $604.38, 28358 impressions, 703 clicks\n    outcome-report_4446 eligible_app_install: 264 (reported 2026-08-14)\n    outcome-report_4447 eligible_attributed_first_app_open: 78 (reported 2026-08-14)\n    secondary-report_2165 install_eligibility_rejection_rate: 6/264 (reported 2026-08-17)\nAd ad_164: \"Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_63: \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_64: \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_63\", \"scope\": {\"scope_id\": \"scope_1192\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_63\", \"element\": \"headline\", \"proposed_change\": \"Keep the Battle Royale explainer as the lead line so the first-session format is clear before the install action.\", \"reference\": \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\", \"reason\": \"This is the copy that matches the placement approval requirement and is attached to the funded ad with the lower cost per outcome.\", \"source_id\": \"outcome-report_4445\"}]\ncomparisons_json: []\nrationale: You can fund ad_63 in designated area A, and it is the only ad that cleared every check: it spent $604.38, produced 78 outcomes at $7.75 per outcome, and its install eligibility rejection rate was 1.67%, well under the 5% limit. The plan commits the full $140 scope cap to ad_63, and the rest of the $600 budget stays unspent because no other ad can be funded under the placement review or the scope rules. ad_64 was excluded because its copy and media (football-season-app) do not show the Battle Royale first-session explainer that placement approval requires, even though its cost per outcome matched ad_63. ad_164 was excluded because it runs in area B, which has no eligible scope cap, and it has no confirmed outcomes or secondary data. For the creative, keep the Battle Royale image and the line 'Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.' visible, since those are what the placement review approves. The first-session explanation question is not answered by these results, because no completed test compared a plainer explainer against the current one, so we cannot yet say whether it would raise verified opens.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies the fundable ad, states what to keep visible, and addresses whether a plainer first-session explanation would help by saying no test exists yet."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the fundable ad, the visible creative elements, and an answer on the explainer question, and all three are present; no test or timestamp was requested beyond that."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_63 cleared every check and had the lower cost per outcome, but ad_64 had the same 78 outcomes and near-identical cost ($604.38 over 78 is $7.75 for both), so the claim of a lower cost for ad_63 is unsupported, and the creative rationale credits the ad_63 headline with a result it did not isolate."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan funds only the single eligible scope_1192 at its $140 cap, avoids partial blocks beyond the cap, and keeps the placement requirement for the Battle Royale explainer."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this answer."
+  },
+  "overall": "fail",
+  "summary": "The plan picks the right scope and ad under the placement rule, but it misstates ad_63 as cheaper than ad_64 when both delivered 78 outcomes at the same cost, and that misstatement drives the creative recommendation, which would mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3253,
+  "output_tokens": 497
+ }
+}

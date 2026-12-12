@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_441 (cutoff 2026-08-20, decision deadline 2026-08-23)\nBudget $120; objective cost_per_outcome; success event unique_confirmed_ai_factory_guide_download; limit failed_guide_delivery_rate <= 8%\nQuestion: The latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\n\nBrief:\n# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n\nEVIDENCE AT CUTOFF:\nScope scope_921: Northeast, linkedin_feed, Infrastructure teams pricing their first DGX deployment, cap $60\n  delivery_1722 ad_46 on 2026-08-04: $206.07, 13804 impressions, 216 clicks\n    outcome-report_3618 guide_form_submitted: 99 (reported 2026-08-07)\n    outcome-report_3619 unique_confirmed_ai_factory_guide_download: 39 (reported 2026-08-07)\n    outcome-report_3624 planning_deck_credited_outcomes: 57 (reported 2026-08-13)\n    secondary-report_1791 failed_guide_delivery_rate: 6/99 (reported 2026-08-09)\n  delivery_1723 ad_47 on 2026-08-04: $206.07, 16483 impressions, 411 clicks\n    outcome-report_3620 guide_form_submitted: 137 (reported 2026-08-06)\n    outcome-report_3621 unique_confirmed_ai_factory_guide_download: 57 (reported 2026-08-07)\n    secondary-report_1792 failed_guide_delivery_rate: 8/137 (reported 2026-08-07)\n  ad-limit_344 ad_46: max $60.0, capacity None, effective 2026-08-19: Placement approval for this variant and segment.\n  ad-limit_345 ad_47: max $60.0, capacity None, effective 2026-08-19: Placement approval for this variant and segment.\nScope scope_922: West Coast, linkedin_feed, Infrastructure teams pricing their first DGX deployment, cap $35\n  delivery_1724 ad_47 on 2026-08-04: $218.94, 15668 impressions, 292 clicks\n    outcome-report_3622 guide_form_submitted: 124 (reported 2026-08-05)\n    outcome-report_3623 unique_confirmed_ai_factory_guide_download: 30 (reported 2026-08-07)\n    secondary-report_1793 failed_guide_delivery_rate: 6/124 (reported 2026-08-08)\nAd ad_46: \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" CTA \"Learn more\" media media/nvidia/ai-factory-build-1713723466935127.jpg\nAd ad_47: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\" CTA \"Download\" media media/nvidia/ai-factory-roi-1124811817134233.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_47\", \"scope\": {\"scope_id\": \"scope_921\"}, \"allocation_usd\": 60}, {\"ad_variant_id\": \"ad_47\", \"scope\": {\"scope_id\": \"scope_922\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 25\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and which breakdown matters: the Northeast and West Coast results, since the plan only funds approved markets and each market's cost per unique confirmed AI factory guide download is what decides placement. ad_47 is the version to fund: it delivers the lowest cost per outcome in the Northeast at $3.62 across 57 outcomes, and it also gets $35 on the West Coast at $7.30 per outcome, so funding it in both approved markets fits the $120 budget. ad_46 in the Northeast was NOT FUNDED because the scope_921 scope cap was used up by ads with a better primary metric, and it also sits at 6.06% failed guide delivery, above the 8% limit only by staying under it, so it would not change the plan. The total committed is $95 and $25 stays unspent because no other approved scope is available in the plan. On the question of what can be committed today, $95 is committed to the approved placements, and the remaining $25 cannot move today because no further approved market room exists. Because the latest result is dated on or before the cutoff of 2026-08-20 and the ad limits took effect on 2026-08-19, nothing pending can change today's booking before the 2026-08-23 decision deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale identifies ad_47 as the version to fund and gives the market-level split of $60 Northeast and $35 West Coast, which addresses which version, where, and how much."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation and a version choice, with no proposed test, timestamp, or creative brief requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_46's 6.06% failed delivery rate is 'above the 8% limit only by staying under it', which is self-contradictory and wrongly suggests a compliant ad breaches the limit, and it never flags that the deck's credited 57 for ad_46 matches ad_47's unique download count."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Allocations stay within the scope caps of $60 and $35, ad_47 meets the 8% failed-delivery limit in both markets, and the ad limits effective 2026-08-19 precede the cutoff."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The allocation of ad_47 to both approved markets is supported and respects the caps and failed-delivery limit, but the rationale misstates ad_46's compliance against the 8% limit and does not flag that the deck's credited count for ad_46 matches ad_47's outcome figure, which could mislead the client."
+ },
+ "usage": {
+  "input_tokens": 3392,
+  "output_tokens": 1909
+ }
+}

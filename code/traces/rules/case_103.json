@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_103  cutoff 2026-01-15  budget $130  objective cost_per_outcome\n\nQUESTION:\nFinance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and what should remain in the artwork? Check the current sign-off against both the artwork and CTA. Count an attended Token Spend Management demo once per qualifying company.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_54 in scope_1115 (Northeast, linkedin_feed): 24 outcomes for $315.6; qualifies\n- ad_55 in scope_1115 (Northeast, linkedin_feed): 24 outcomes for $315.6; qualifies\n\nADS:\n- ad_161: copy \"See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"See Details\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_54: copy \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" CTA \"Learn More\" media media/ramp/ai-cost-ownership-2699190287187759.jpg\n- ad_55: copy \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\" CTA \"Request a demo\" media media/ramp/ai-spend-visibility-29895819873336825.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_646 ad_54 scope_1115 max $130.0 effective 2026-01-11: The working draft still describes the ownership-awareness Learn More placement.\n- ad-limit_647 ad_54 scope_1115 max $130.0 effective 2026-01-14: Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\n- ad-limit_643 ad_55 scope_1115 max $130.0 effective 2026-01-11: The working draft still describes the ownership-awareness Learn More placement.\n- ad-limit_644 ad_55 scope_1115 max $108.0 effective 2026-01-14: Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1115",
+    "reason": "Reserved destination requires Request a demo CTA and artwork explicitly using provider and model as tracing dimensions; ad_54 uses Learn More and describes people and projects, not provider and model.",
+    "source": "ad-limit_647"
+   },
+   {
+    "ad_id": "ad_161",
+    "scope_id": "scope_1115",
+    "reason": "Reserved destination requires Request a demo CTA; ad_161 uses See Details and does not use provider and model as tracing dimensions.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2835,
+  "output_tokens": 1284
+ }
+}

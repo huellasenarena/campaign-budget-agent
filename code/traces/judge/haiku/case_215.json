@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_215 (cutoff 2026-07-04, decision deadline 2026-07-08)\nBudget $160; objective cost_per_outcome; success event fulfilled_eligible_first_grocery_order; limit substitution_rate <= 10%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.\n\nBrief:\n# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_780: Atlanta, facebook_feed, Shoppers checking available slots for a first grocery order; ads that ran there: ad_81 (delivery_1511, $479.75), ad_82 (delivery_1512, $479.75)\n  scope_782: Chicago, facebook_feed, Shoppers checking available slots for a first grocery order; ads that ran there: ad_81 (delivery_1515, $1279.4), ad_82 (delivery_1516, $906.2)\nScope scope_781: Atlanta, facebook_feed, Shoppers checking available slots for a first grocery order, cap $160\n  delivery_1513 ad_81 on 2026-06-18: $479.75, 31869 impressions, 1090 clicks\n    outcome-report_3181 first_grocery_cart_started: 205 (reported 2026-06-19)\n    outcome-report_3182 fulfilled_eligible_first_grocery_order: 50 (reported 2026-06-22)\n    secondary-report_1582 substitution_rate: 15/205 (reported 2026-06-25)\n  delivery_1514 ad_82 on 2026-06-18: $479.75, 41321 impressions, 1170 clicks\n    outcome-report_3183 first_grocery_cart_started: 265 (reported 2026-06-21)\n    outcome-report_3184 fulfilled_eligible_first_grocery_order: 115 (reported 2026-06-22)\n    secondary-report_1583 substitution_rate: 20/265 (reported 2026-06-23)\nAd ad_81: \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\nAd ad_82: \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_82\", \"scope\": {\"scope_id\": \"scope_781\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient qualified delivery for fulfilled first grocery orders, and the plan funds ad_82 in Atlanta at $160, which is the full budget. It has the lowest cost per fulfilled first grocery order at $4.17 across the eligible scope, with 115 qualifying outcomes and a 7.55% substitution rate that stays under the 10% limit. The breakdown that matters is the scope (city and ZIP-eligible delivery) because outcomes are counted per eligible customer within it. ad_81 in Atlanta (scope_781) was NOT FUNDED because the budget was used up by ads with a better primary metric; it had $9.60 per outcome and a 7.32% substitution rate. ad_81 and ad_82 in Atlanta under scope_780 were EXCLUDED because the scope was not eligible, and both Chicago ads (scope_782) were EXCLUDED for the same reason, so they have no confirmed outcomes here. None of the $160 is unspent, and no pending result can change today's booking, so the decision holds through the deadline on July 8.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The plan funds the most efficient eligible delivery (ad_82 in scope_781) and explains the scope breakdown as the one that matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asked which breakdown matters and for per-eligible-customer counting, and the rationale addresses both."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($4.17 vs $9.60), outcome counts (115 vs 50), substitution rates (7.55% vs 7.32%) and report dates all match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $160 allocation fits the scope cap, uses one block, avoids ineligible scopes, and the decision is timed before the July 8 deadline."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed, so there is nothing to grade."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation to ad_82 in scope_781 is correct and the figures check out. The only issue is wording: the rationale says ad_81 was unfunded because the budget went to ads with a better metric in the plural, though only one ad is funded, and it cites ZIP-level eligibility the evidence does not show."
+ },
+ "usage": {
+  "input_tokens": 3077,
+  "output_tokens": 1333
+ }
+}

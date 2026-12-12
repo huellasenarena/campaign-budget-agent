@@ -1,0 +1,35 @@
+{
+ "prompt": "CASE case_47  cutoff 2026-04-10  decision deadline 2026-04-13\nBudget $135. Objective: cost_per_outcome. Success event: first_confirmed_two_channel_cross_post. Secondary limit: two_channel_publication_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCAMPAIGN BRIEF:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_58 in US Eastern (scope_177, workspace_home_prompt, scope cap $135): spent $453.12 (delivery_599), 48 outcomes (outcome-report_1254), $9.44/outcome; secondary 11.24% (40/356, secondary-report_691) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_162 in US Eastern (scope_177, workspace_home_prompt, scope cap $135): spent $453.12 (delivery_600), 104 outcomes (outcome-report_1256), $4.36/outcome; secondary 10.75% (40/372, secondary-report_692) -> FUNDED $135\n- ad_61 in US Pacific (scope_178, workspace_home_prompt, scope cap none): spent $385.16 (delivery_601), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_162: copy \"Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n\nCOMPLETED A/B TESTS:\n- ab-test_47:\n  arm_01 ad_58 scope_177: spend $453.12, 48 outcomes, primary 9.44, secondary 11.24%. This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-10-11.\n  arm_02 ad_162 scope_177: spend $453.12, 104 outcomes, primary 4.36, secondary 10.75%. This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-10-11.\n  better on primary (cost_per_outcome): arm_02 ad_162\n  better on secondary (two_channel_publication_failure_rate): arm_02 ad_162",
+ "output": {
+  "rationale": "You asked what can be claimed about the improvement in first verified two-channel cross-posts and where it could be repeated. The A/B test supports a narrow claim: in US Eastern on workspace home prompt, ad_162 with the opening line \"Open the preview and check both publishing destinations.\" delivered $4.36 per confirmed cross-post versus $9.44 for the control, and its publication failure rate was also lower (10.75% versus 11.24%, both within the 12% limit). The test changed only the opening line, so that edit is the credited change, but it was tested in one scope and has not been shown to repeat in US Pacific. The budget of $135 goes entirely to ad_162 in US Eastern, which is the only ad that passed both the primary ranking and the secondary limit in an eligible scope. ad_58 is not funded because the budget was used up by ads with a better primary metric, and ad_61 is excluded because its scope, US Pacific, is not eligible under the scope cap rules. The remaining $0 is unspent because the plan allocates the full $135 available to the funded ad. No new test is proposed because the decision does not depend on more evidence today.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_47",
+    "varied": [
+     "opening line of caption: control 'Schedule a test post' versus treatment 'Open the preview and check both publishing destinations.'"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label 'Schedule a test post'",
+     "total arm spend $453.12",
+     "scope US Eastern",
+     "workspace home prompt",
+     "run date 2025-10-11"
+    ],
+    "finding": "Treatment arm_02 (ad_162) improved cost per confirmed cross-post from $9.44 (48 outcomes) to $4.36 (104 outcomes) and lowered the two-channel publication failure rate from 11.24% to 10.75%. Both metrics favored arm_02. Because only the opening line changed, the improvement can be credited to that edit within this test, but it applies only to US Eastern on workspace home prompt."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3220,
+  "output_tokens": 717
+ }
+}

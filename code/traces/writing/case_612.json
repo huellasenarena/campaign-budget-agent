@@ -1,0 +1,70 @@
+{
+ "prompt": "CASE case_612  cutoff 2026-03-13  decision deadline 2026-03-17\nBudget $145. Objective: cost_per_outcome. Success event: four_distinct_lines_active_and_ports_complete. Secondary limit: number_transfer_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nAT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_196 in Dallas–Fort Worth (scope_1371, instagram_feed, scope cap $145): spent $599.76 (delivery_2360), 19 outcomes (outcome-report_5228), $31.57/outcome; secondary 7.35% (25/340, secondary-report_2371); ad cap $145 (ad-limit_801) -> EXCLUDED: written rule (ad-limit_801): Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.\n- ad_197 in Dallas–Fort Worth (scope_1371, instagram_feed, scope cap $145): spent $599.76 (delivery_2361), 26 outcomes (outcome-report_5229), $23.07/outcome; secondary 6.45% (24/372, secondary-report_2372); ad cap $145 (ad-limit_802) -> EXCLUDED: written rule (ad-limit_802): Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.\n- ad_151 in Houston (scope_1372, instagram_feed, scope cap none): spent $327.6 (delivery_2362), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $145\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_196\", \"scope_id\": \"scope_1371\", \"reason\": \"Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.\", \"source\": \"ad-limit_801\"}, {\"ad_id\": \"ad_197\", \"scope_id\": \"scope_1371\", \"reason\": \"Signed price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen; the delivered copy shows the four-line qualifier but no starting monthly price, so the condition is not verified.\", \"source\": \"ad-limit_802\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_151: copy \"Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_196: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n- ad_197: copy \"Check which of your household’s unlocked phones qualify before transferring four lines.\" CTA \"Shop Now\" media media/att/bring-your-phone-video-1001434886017838.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_797 ad_196 scope_1371 max $145.0 capacity None effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.\n- ad-limit_801 ad_196 scope_1371 max $145.0 capacity None effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_799 ad_197 scope_1371 max $145.0 capacity None effective 2026-03-10: Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.\n- ad-limit_802 ad_197 scope_1371 max $145.0 capacity None effective 2026-03-12: Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_612:\n  arm_01 ad_197 scope_1371: spend $599.76, 26 outcomes, primary 23.07, secondary 6.45%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_196 scope_1371: spend $599.76, 19 outcomes, primary 31.57, secondary 7.35%. The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_01 ad_197\n  better on secondary (number_transfer_failure_rate): arm_01 ad_197\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_540 delivery_2360 1.7-2.883s: viewers 11585->9152, 35 CTA clicks\n- video-segment_541 delivery_2360 2.883-4.326s: viewers 9152->7182, 59 CTA clicks\n- video-segment_542 delivery_2360 4.326-5.4s: viewers 7182->6371, 47 CTA clicks\n- video-segment_537 delivery_2361 7.2-8.607s: viewers 12526->9895, 40 CTA clicks\n- video-segment_538 delivery_2361 8.607-10.323s: viewers 9895->7766, 66 CTA clicks\n- video-segment_539 delivery_2361 10.323-11.6s: viewers 7766->6889, 53 CTA clicks",
+ "output": {
+  "rationale": "The outcome that matters is cost per household with all four distinct lines active and required number transfers complete within seven days of the click, and the transfer failure rate must stay at or below 10%. Nothing can be committed today: the $145 reserve stays unspent because both Dallas-Fort Worth ads (ad_196 and ad_197) are excluded, since the delivered copy shows the four-line qualifier but no legible starting monthly price, as required by ad-limit_801 and ad-limit_802, and ad_151 is out of scope because Houston is not eligible. The earlier ad-limit_797 and ad-limit_799 notes are superseded by the signed handoff effective 2026-03-12, and the rate-card renewal is still pending, so no pending result can change today's booking before the 2026-03-17 deadline. Historically ad_197 delivered $23.07 per outcome and 6.45% transfer failure versus $31.57 and 7.35% for ad_196, but both arms also differ in CTA, so the gap cannot be credited to one element.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_612",
+    "varied": [
+     "presentation",
+     "CTA (ad_196 'Learn More' vs ad_197 'Shop Now')"
+    ],
+    "held_fixed": [
+     "randomized eligible audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination",
+     "video media file"
+    ],
+    "finding": "ad_197 (arm_01) was better on both metrics: cost per outcome $23.07 vs $31.57 for ad_196 (arm_02), and number transfer failure rate 6.45% vs 7.35%, with both under the 10% limit. Spend was $599.76 in each arm with 26 vs 19 outcomes. The CTA difference is confounded with the presentation, so no single element is credited."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_197",
+    "element": "video opening",
+    "proposed_change": "Show the starting monthly price on screen in the opening seconds alongside the four-line qualifier, so the price-led slot condition can be verified before any further spend.",
+    "reference": "00:07-00:09",
+    "reason": "Viewers fell from 12,526 to 9,895 in this segment, the steepest early drop in the delivered cut, so an earlier legible price and qualifier could address the loss.",
+    "source_id": "video-segment_537"
+   },
+   {
+    "ad_variant_id": "ad_196",
+    "element": "video second beat",
+    "proposed_change": "Keep the four-line qualifier on screen through the middle of the video, since this segment produced the most CTA clicks in the cut.",
+    "reference": "00:02-00:04",
+    "reason": "This segment produced 59 CTA clicks from 9,152 to 7,182 viewers, the highest click count in the ad_196 cut.",
+    "source_id": "video-segment_541"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_197 current delivered cut",
+     "ad_197 with starting monthly price and four-line qualifier legible on screen in the opening"
+    ],
+    "varied": [
+     "on-screen starting monthly price in the opening seconds"
+    ],
+    "held_fixed": [
+     "CTA 'Shop Now'",
+     "copy line 'Check which of your household's unlocked phones qualify before transferring four lines.'",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "video media file"
+    ],
+    "decision_rule": "Prefer the arm with lower cost per household with four lines active and ports complete as the primary metric, provided its number transfer failure rate stays at or below 10% as the secondary limit; keep the current cut if the difference is not clear or the limit is breached.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4777,
+  "output_tokens": 2578
+ }
+}

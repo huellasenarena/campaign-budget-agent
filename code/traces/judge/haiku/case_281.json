@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_281 (cutoff 2026-10-06, decision deadline 2026-10-09)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_470: West Coast, youtube_in_feed, Developers who cloned the starter repo and opened setup; ads that ran there: ad_135 (delivery_1030, $220.16)\nScope scope_469: Northeast, youtube_in_feed, Developers who cloned the starter repo and opened setup, cap none\n  delivery_1028 ad_135 on 2026-09-22: $440.28, 36623 impressions, 1080 clicks\n    outcome-report_2121 starter_review_opened: 512 (reported 2026-09-26)\n    outcome-report_2124 first_submitted_review_of_passing_agent_change: pending, settles 2026-10-05 (reported 2026-10-03)\n    outcome-report_2128 dashboard_display_count: 0 (reported 2026-10-06)\n    outcome-report_2125 first_submitted_review_of_passing_agent_change: 0 (reported 2026-10-06)\n    secondary-report_1097 first_exercise_test_failure_rate: 52/512 (reported 2026-09-28)\n  delivery_1029 ad_136 on 2026-09-22: $522.84, 30261 impressions, 1105 clicks\n    outcome-report_2122 starter_review_opened: 344 (reported 2026-09-26)\n    outcome-report_2123 first_submitted_review_of_passing_agent_change: 44 (reported 2026-09-29)\n    secondary-report_1098 first_exercise_test_failure_rate: 36/344 (reported 2026-09-28)\n  ad-limit_100 ad_136: max $62.0, capacity None, effective 2026-10-05: Current approved ceiling for this delivery line.\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_136\", \"scope\": {\"scope_id\": \"scope_469\"}, \"allocation_usd\": 62}]\nunallocated_budget_usd: 63\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_135\", \"element\": \"headline\", \"proposed_change\": \"Replace the broad 'Review your agent's work, faster' opener with copy that names the exercise check, so viewers know the first step is passing the assigned change's tests.\", \"reference\": \"Review your agent’s work, faster.\", \"reason\": \"ad_135 recorded 0 outcomes in the Northeast, while ad_136's copy names the passing-test step and funded 44 outcomes; the change aligns the message with the qualifying event.\", \"source_id\": null}]\ncomparisons_json: []\nrationale: You can commit $62 today, all to ad_136 in the Northeast, which is funded only up to its approved $62 ceiling; the remaining $63 stays unspent because no other ad qualified to receive it. ad_136 is the only ad funded because it recorded 44 outcomes at $11.88 each with a 10.47% first-exercise test failure rate, within the 12% limit. ad_135 in the Northeast was EXCLUDED: zero outcomes, and ad_135 in the West Coast was EXCLUDED: scope not eligible, so neither receives money. The client's question about the test is answered below: no follow-up test is proposed now, because the Northeast ad_135 zero-outcome count is not shown as settled in the report and no funded ad is available to test. The reported figures are fixed at the cutoff, so any outcome that settles before the decision deadline of 2026-10-09 cannot change today's $62 booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The response states the committable amount and addresses the client's question about whether to run a follow-up test on ad_135."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The commitment figure, the funded and excluded ads, and a response on the test are all present, and the request did not ask for other items."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says the Northeast ad_135 zero count is not shown as settled, but outcome-report_2125 reports 0 on 2026-10-06, after the 2026-10-05 settlement date of the pending report, so the settled-zero condition appears met."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $62 booking matches the ad-limit ceiling effective 2026-10-05, uses a single block, and makes no partial or excess allocation."
+  },
+  "test_design": {
+   "verdict": "fail",
+   "note": "Because the account note's condition (settled count of zero) appears satisfied, the response should have proposed a two-arm ad_135 follow-up test with a decision rule but proposed none."
+  },
+  "overall": "fail",
+  "summary": "The plan's $62 commitment and constraint handling are correct, but it wrongly withholds the conditional ad_135 follow-up test by calling a zero count that was reported after its settlement date unsettled, which would mislead the client about next steps."
+ },
+ "usage": {
+  "input_tokens": 3291,
+  "output_tokens": 1383
+ }
+}

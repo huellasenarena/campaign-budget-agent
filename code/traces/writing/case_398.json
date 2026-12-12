@@ -1,0 +1,23 @@
+{
+ "prompt": "CASE case_398  cutoff 2026-10-07  decision deadline 2026-10-10\nBudget $125. Objective: cost_per_outcome. Success event: first_submitted_review_of_passing_agent_change. Secondary limit: first_exercise_test_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nWhich additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCAMPAIGN BRIEF:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nPLAN AND METRICS (computed by code, final):\n- ad_135 in Northeast (scope_900, facebook_feed, scope cap none): spent $446.95 (delivery_1696), 110 outcomes (outcome-report_3565), $4.06/outcome; secondary 9.72% (49/504, secondary-report_1765); ad cap $125 (ad-limit_321) -> FUNDED $125\n- ad_136 in West Coast (scope_901, facebook_feed, scope cap $75): spent $446.95 (delivery_1697), 80 outcomes (outcome-report_3567), $5.59/outcome; secondary 10.34% (39/377, secondary-report_1766); ad cap $62 (ad-limit_323) -> NOT FUNDED: the budget was used up by ads with a better primary metric\nUnallocated: $0\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_320 ad_135 scope_900 max $125.0 capacity None effective 2026-10-01: Provisional allocation before review of worker slots for the assigned tests and review exercise.\n- ad-limit_321 ad_135 scope_900 max $125.0 capacity None effective 2026-10-06: Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.\n- ad-limit_322 ad_135 scope_900 max $125.0 capacity None effective 2026-10-11: Next release for worker slots for the assigned tests and review exercise.\n- ad-limit_323 ad_136 scope_901 max $62.0 capacity None effective 2026-10-06: Approved local backup capacity.",
+ "output": {
+  "rationale": "You asked which additional spend can actually be used for first submitted reviews of passing agent changes before the next operating cutoff, and the plan answers that with $125 funded to ad_135 in the Northeast, where it costs $4.06 per outcome and its secondary failure rate is 9.72%, inside the 12% limit. The West Coast ad_136 received no money because it is NOT FUNDED: the budget was used up by ads with a better primary metric, even though its approved local backup capacity was $62. The remaining budget is unspent, because the only other ad's allocation is capped by an ad limit note that is not transferable and the plan allocates the full $125 with $0 unallocated. The cap on ad_135 is set by the operations approval effective 2026-10-06 (ad-limit_321), and the 2026-10-11 release (ad-limit_322) is after the cutoff, so it cannot change today's booking. The client's total budget is $660 with a $330 testing allowance, but this plan is limited to the $125 requested for this review cycle.",
+  "completed_test_findings": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_135",
+    "element": "video opening",
+    "proposed_change": "Lead with the starter exercise demo instead of the multi-model pitch so viewers see the passing-test step early.",
+    "reference": "Review demos, not diffs.",
+    "reason": "The copy promises a faster review, and the opening should show the first step a developer takes in the exercise.",
+    "source_id": null
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 2947,
+  "output_tokens": 499
+ }
+}

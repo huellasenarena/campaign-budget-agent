@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_383  cutoff 2026-11-17  budget $120  objective cost_per_outcome\n\nQUESTION:\nThe client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $120. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_85 in scope_1417 (Hyderabad, facebook_feed): 216 outcomes for $456.88; qualifies\n- ad_86 in scope_1418 (Pune, facebook_feed): 168 outcomes for $456.88; qualifies\n\nADS:\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_557 ad_85 scope_1417 max $82.0 effective 2026-11-10: Earlier provisional allocation limit.\n- ad-limit_558 ad_85 scope_1417 max $70.0 effective 2026-11-16: Current signed spend clearance for this placement.\n- ad-limit_560 ad_85 scope_1417 max $120.0 effective 2026-11-21: Next allocation window after the current booking closes.\n- ad-limit_559 ad_86 scope_1418 max $50.0 effective 2026-11-16: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_85",
+     "ad_86"
+    ],
+    "scope_ids": [
+     "scope_1417",
+     "scope_1418"
+    ],
+    "max_usd": 120.0,
+    "source": "question: shared cap published and effective 2026-11-16 (supersedes $128 effective 2026-11-10)"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2706,
+  "output_tokens": 555
+ }
+}

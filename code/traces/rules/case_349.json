@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_349  cutoff 2026-02-20  budget $140  objective cost_per_outcome\n\nQUESTION:\nPostman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_24 in scope_507 (United States, linkedin_feed): 126 outcomes for $631.08; already excluded: secondary 77.5% fails >= 80%\n- ad_25 in scope_507 (United States, linkedin_feed): 90 outcomes for $631.08; qualifies\n\nADS:\n- ad_24: copy \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" CTA \"Download\" media media/postman/api-platform-guide-908447204974668.jpg\n- ad_25: copy \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\" CTA \"Download\" media media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2448,
+  "output_tokens": 350
+ }
+}

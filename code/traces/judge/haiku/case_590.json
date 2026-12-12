@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_590 (cutoff 2026-08-29, decision deadline 2026-09-01)\nBudget $120; objective cost_per_outcome; success event verified_first_sandbox_campaign_published; limit first_sandbox_publish_failure_rate <= 10%\nQuestion: Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nBrief:\n# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_641: New York, linkedin_feed, New advertiser teams who opened the setup checklist; ads that ran there: ad_131 (delivery_1292, $496.4)\nScope scope_640: Texas, linkedin_feed, New advertiser teams who opened the setup checklist, cap $120\n  delivery_1290 ad_131 on 2026-08-16: $397.12, 22575 impressions, 457 clicks\n    outcome-report_2711 sandbox_campaign_draft_created: 216 (reported 2026-08-17)\n    outcome-report_2712 verified_first_sandbox_campaign_published: 80 (reported 2026-08-20)\n    secondary-report_1359 first_sandbox_publish_failure_rate: 21/210 (reported 2026-08-20)\n  delivery_1291 ad_132 on 2026-08-16: $397.12, 26412 impressions, 827 clicks\n    outcome-report_2713 sandbox_campaign_draft_created: 409 (reported 2026-08-17)\n    outcome-report_2714 verified_first_sandbox_campaign_published: 60 (reported 2026-08-20)\n    secondary-report_1360 first_sandbox_publish_failure_rate: 32/400 (reported 2026-08-20)\nAd ad_131: \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\nAd ad_132: \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_131\", \"scope\": {\"scope_id\": \"scope_640\"}, \"allocation_usd\": 120}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The next $120 goes to ad_131 in Texas, which had the lowest cost per verified first sandbox campaign published at $4.96 per outcome across 80 outcomes. Its first sandbox publish failure rate is 10.00% (21 of 210), which sits exactly at your 10% limit, so it passes. Ad_132 in Texas is not funded because the budget was used up by ads with a better primary metric, even though its $6.62 per outcome and 8.00% failure rate both pass your limit. The New York ad_131 is excluded because its scope is not eligible, so its $496.40 spend and missing outcomes do not count toward this plan. The full $120 is allocated with nothing unspent, and the Texas scope cap of $120 bounds the amount this ad can receive before the September 1 decision deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names one creative and scope to receive the next $120 and gives a rationale based on cost per verified first sandbox campaign published and the failure-rate limit."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the creative that earns the next $120, and the answer provides the allocation, the per-outcome costs, and the failure-rate figures for both eligible ads."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated $4.96 and $6.62 per-outcome costs, the 10.00% and 8.00% failure rates, and the $496.40 New York spend all match the evidence, and the ranking by primary metric is correct."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation is a single $120 block within the Texas scope cap, the 10% failure-rate limit is met (10% at the limit passes), and the New York ineligible scope is excluded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "pass",
+  "summary": "The agent picks ad_131 in the eligible Texas scope, which has the lowest cost per verified first sandbox campaign published and meets the failure-rate limit. The figures, the exclusion of the ineligible New York scope, and the single $120 allocation are all consistent with the evidence and the stated rules."
+ },
+ "usage": {
+  "input_tokens": 2910,
+  "output_tokens": 1120
+ }
+}

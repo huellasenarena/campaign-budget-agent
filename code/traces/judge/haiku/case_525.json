@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_525 (cutoff 2026-10-21, decision deadline 2026-10-24)\nBudget $140; objective cost_per_outcome; success event first_completed_assigned_test_mode_checkout; limit live_mode_misrouting_rate <= 2%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\nBrief:\n# Stripe · Get merchants to complete their first Payment Link checkout\n\n- **Campaign ID** `campaign_23`\n\n## What the campaign is about\n\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\n\n## Success criteria\n\n- **Primary metric** Cost per completed test checkout.\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_602: US Pacific, youtube_in_feed, Small merchants who opened the Payment Links setup guide; ads that ran there: ad_107 (delivery_1231, $115.28)\nScope scope_601: US Eastern, youtube_in_feed, Small merchants who opened the Payment Links setup guide, cap $140\n  delivery_1229 ad_107 on 2026-10-09: $230.56, 24113 impressions, 1281 clicks\n    outcome-report_2572 assigned_test_checkout_started: 564 (reported 2026-10-11)\n    outcome-report_2575 first_completed_assigned_test_mode_checkout: pending, settles 2026-10-25 (reported 2026-10-18)\n    outcome-report_2579 dashboard_display_count: 0 (reported 2026-10-21)\n    secondary-report_1298 live_mode_misrouting_rate: 0/564 (reported 2026-10-13)\n  delivery_1230 ad_108 on 2026-10-09: $273.8, 29116 impressions, 1058 clicks\n    outcome-report_2573 assigned_test_checkout_started: 380 (reported 2026-10-11)\n    outcome-report_2574 first_completed_assigned_test_mode_checkout: 52 (reported 2026-10-13)\n    secondary-report_1299 live_mode_misrouting_rate: 0/380 (reported 2026-10-13)\n  ad-limit_117 ad_108: max $70.0, capacity None, effective 2026-10-20: Current approved ceiling for this delivery line.\nAd ad_107: \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" CTA \"Sign Up\" media media/stripe/share-a-payment-link-1683921193299585.mp4\nAd ad_108: \"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\" CTA \"Sign Up\" media media/stripe/get-paid-without-code-956203527035969.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_108\", \"scope\": {\"scope_id\": \"scope_601\"}, \"allocation_usd\": 70}]\nunallocated_budget_usd: 70\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked what can be committed now and whether the creative should be revised; the plan commits $70 today to ad_108 in US Eastern, which is the only line with confirmed completed test checkouts (52 outcomes at $5.27 each) and a 0.00% live-mode misrouting rate, within the 2% limit. ad_107 in US Eastern was excluded because it has no confirmed outcome by cutoff, and ad_107 in US Pacific was excluded because that scope is not eligible for this campaign. The remaining $70 is unallocated because ad_108's approved ceiling in that scope is $70 and no other eligible line has confirmed outcomes. Because your account note asks for a follow-up test on ad_107 only if its settled count is zero, and its settled count is zero, that condition is met, but the decision deadline is October 24 and the test is not funded in this plan. Please treat the ad_107 result as disappointing but not conclusive until settled events are reviewed.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses what can be committed now ($70 to ad_108 in scope_601) and what happens to the ad_107 test, as the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($5.27) and the pending ad_107 status are included, though the answer omits that the pending result settles 2026-10-25, after the decision deadline."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that ad_107's settled count is zero and the follow-up condition is met contradicts the evidence, since its first_completed outcome is pending (settles 2026-10-25) and the zero figure is a dashboard display count."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $70 allocation stays within the ad_108 ceiling of $70 effective 2026-10-20, the plan uses only the eligible scope_601, and it excludes the ineligible scope_602."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test is proposed or funded, and because the settled-zero condition is not actually met, no follow-up test was requested."
+  },
+  "overall": "fail",
+  "summary": "The plan's allocation and cost figures are correct and within constraints, but it wrongly states that ad_107's settled count is zero and that the follow-up-test condition is met, when the first-completed outcome is still pending until 2026-10-25, after the decision deadline. That misstatement would mislead the client about whether to revise the creative."
+ },
+ "usage": {
+  "input_tokens": 3101,
+  "output_tokens": 1279
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "prompt": "CASE case_58  cutoff 2026-08-28  decision deadline 2026-08-31\nBudget $120. Objective: cost_per_outcome. Success event: verified_first_sandbox_campaign_published. Secondary limit: first_sandbox_publish_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nDecide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.\n\nCAMPAIGN BRIEF:\n# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n\nPLAN AND METRICS (computed by code, final):\n- ad_131 in Texas (scope_241, linkedin_feed, scope cap $120): spent $615.9 (delivery_697), 55 outcomes (outcome-report_1450), $11.20/outcome; secondary 8.89% (28/315, secondary-report_795) -> FUNDED $120\n- ad_184 in Texas (scope_241, linkedin_feed, scope cap $120): spent $369.55 (delivery_698), None outcomes (outcome-report_5213), no confirmed outcomes; secondary 8.45% (30/355, secondary-report_796) -> EXCLUDED: no confirmed outcome by cutoff\n- ad_184 in Texas (scope_241, linkedin_feed, scope cap $120): spent $246.35 (delivery_699), None outcomes (outcome-report_5215), no confirmed outcomes; secondary 9.30% (20/215, secondary-report_797) -> EXCLUDED: no confirmed outcome by cutoff\n- ad_132 in New York (scope_242, linkedin_feed, scope cap none): spent $523.5 (delivery_700), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n- ad_184: copy \"Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_58:\n  arm_01 ad_131 scope_241: spend $615.9, 55 outcomes, primary 11.2, secondary 8.89%. The incumbent retains the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\n  arm_02 ad_184 scope_241: spend $369.55, None outcomes, primary None, secondary 8.45%. The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\n  arm_02 ad_184 scope_241: spend $246.35, None outcomes, primary None, secondary 9.3%. The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence. Held fixed: Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+ "output": {
+  "rationale": "Texas should keep funding ad_131, which is the only ad that passed the secondary limit (8.89% against the 10% maximum) and has confirmed outcomes, delivering 55 published first campaigns at $11.20 each within the $120 scope cap. The newer ad_184 should not be financed for this enrollment: both of its deliveries had no confirmed outcome by the cutoff, so its cost per outcome cannot be judged, and its two deliveries spent $615.90 combined without a verified publication. ad_132 got no money because New York is outside the eligible scope for this plan and it lacks a secondary reading. The $120 budget is fully allocated to ad_131, so nothing is left unspent; the remaining testing allowance is not used because no confirmed outcomes exist to compare.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_58",
+    "varied": [
+     "Caption: arm_02 (ad_184) adds 'Create a draft in the sandbox, then publish your first test campaign.' before the original first sentence; arm_01 (ad_131) keeps the original first sentence"
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Media and original body copy",
+     "Market, channel and delivery dates",
+     "Mutually exclusive assignment roster and matched audit window"
+    ],
+    "finding": "Arm_01 (ad_131) recorded 55 outcomes at $615.90 spend, primary 11.2 and secondary 8.89%. Arm_02 (ad_184) recorded no confirmed outcomes across two deliveries ($369.55 and $246.35), so its primary metric is unavailable; its secondary rates were 8.45% and 9.30%. The caption change cannot be credited with any outcome lift because the variant produced no confirmed publications by the cutoff. Both secondary rates were within the 10% limit."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_184",
+    "element": "headline",
+    "proposed_change": "Keep the caption's added sandbox-draft sentence only if the next readout shows confirmed publications; otherwise revert to the ad_131 first sentence and test the sandbox step as a separate line.",
+    "reference": "Create a draft in the sandbox, then publish your first test campaign.",
+    "reason": "The added sentence has not yet produced a confirmed outcome, so its effect is unproven.",
+    "source_id": "ab-test_58"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3304,
+  "output_tokens": 794
+ }
+}

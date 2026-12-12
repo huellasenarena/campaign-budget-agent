@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_575  cutoff 2026-05-14  budget $150  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_34 in scope_1029 (Mumbai, instagram_feed): 160 outcomes for $521.36; qualifies\n- ad_33 in scope_1029 (Mumbai, instagram_feed): 112 outcomes for $521.36; qualifies\n- ad_34 in scope_1030 (Delhi NCR, instagram_feed): 88 outcomes for $553.92; qualifies\n\nADS:\n- ad_33: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\n- ad_34: copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_451 ad_33 scope_1029 max $75.0 effective 2026-05-13: Placement approval for this variant and segment.\n- ad-limit_450 ad_34 scope_1029 max $75.0 effective 2026-05-13: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2796,
+  "output_tokens": 856
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_533  cutoff 2026-03-24  budget $160  objective cost_per_outcome\n\nQUESTION:\nHow should we split $160 across the two approved markets for retained Fold8 switcher orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would showing the exact workflow earlier change qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_41 in scope_1442 (California, instagram_stories): 242 outcomes for $1121.01; qualifies\n- ad_45 in scope_1442 (California, instagram_stories): 330 outcomes for $1121.01; already excluded: secondary 15.0% fails <= 10%\n- ad_42 in scope_1443 (Texas, instagram_stories): 165 outcomes for $1121.01; qualifies\n\nADS:\n- ad_41: copy \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_42: copy \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n- ad_45: copy \"Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_605 ad_41 scope_1442 max $75.0 effective 2026-03-17: Earlier provisional allocation limit.\n- ad-limit_606 ad_41 scope_1442 max $60.0 effective 2026-03-23: Current signed spend clearance for this placement.\n- ad-limit_608 ad_41 scope_1442 max $160.0 effective 2026-03-28: Next allocation window after the current booking closes.\n- ad-limit_607 ad_42 scope_1443 max $90.0 effective 2026-03-23: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2809,
+  "output_tokens": 375
+ }
+}

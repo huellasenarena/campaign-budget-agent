@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_05  cutoff 2026-12-07  budget $182  objective cost_per_outcome\n\nQUESTION:\nCadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_19 in scope_88 (Greater London, facebook_feed): 24 outcomes for $73; already excluded: secondary 20.0% fails <= 11%\n- ad_23 in scope_88 (Greater London, facebook_feed): 22 outcomes for $77; qualifies\n- ad_22 in scope_88 (Greater London, facebook_feed): 19 outcomes for $72; already excluded: secondary pending or missing\n- ad_18 in scope_88 (Greater London, facebook_feed): 17 outcomes for $71; qualifies\n- ad_21 in scope_88 (Greater London, facebook_feed): 14 outcomes for $56; qualifies\n- ad_23 in scope_117 (West Midlands, facebook_feed): 26 outcomes for $67; already excluded: secondary 18.8% fails <= 11%\n- ad_21 in scope_117 (West Midlands, facebook_feed): 22 outcomes for $53; qualifies\n- ad_19 in scope_117 (West Midlands, facebook_feed): 19 outcomes for $57; already excluded: secondary pending or missing\n- ad_18 in scope_117 (West Midlands, facebook_feed): 17 outcomes for $68; qualifies\n- ad_22 in scope_117 (West Midlands, facebook_feed): 13 outcomes for $58; qualifies\n\nADS:\n- ad_18: copy \"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_19: copy \"Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_22: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 2,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3048,
+  "output_tokens": 345
+ }
+}

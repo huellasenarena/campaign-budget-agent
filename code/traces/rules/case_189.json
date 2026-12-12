@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_189  cutoff 2026-11-13  budget $130  objective cost_per_outcome\n\nQUESTION:\nGitHub wants to fund the Northeast workflow with the lowest cost per verified first completion. Check the practice-organization audit before booking. Use its latest published snapshot even if reconciliation is pending. Count a new install’s first verified assigned workflow if its output matches the expected result. The audited rate must be at least 82%. Divide audited first workflow starts in the developer’s assigned practice organization by all audited first workflow starts after attributed installs. The audit includes starts that never reach verification. If the latest audit is pending, defer that ad and use the settled eligible alternative if available.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_139 in scope_415 (Northeast, youtube_in_feed): 84 outcomes for $559.38; qualifies\n- ad_140 in scope_415 (Northeast, youtube_in_feed): 108 outcomes for $559.38; already excluded: secondary pending or missing\n\nADS:\n- ad_139: copy \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_140: copy \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_415",
+    "max_usd": 130,
+    "source": "question"
+   }
+  ],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2456,
+  "output_tokens": 735
+ }
+}

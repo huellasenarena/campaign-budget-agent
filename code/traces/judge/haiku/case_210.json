@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_210 (cutoff 2026-10-06, decision deadline 2026-10-09)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_428: West Coast, youtube_in_feed, Developers who cloned the starter repo and opened setup; ads that ran there: ad_135 (delivery_966, $293.9)\nScope scope_427: Northeast, youtube_in_feed, Developers who cloned the starter repo and opened setup, cap none\n  delivery_964 ad_135 on 2026-09-24: $587.85, 43184 impressions, 1337 clicks\n    outcome-report_1972 starter_review_opened: 640 (reported 2026-09-26)\n    outcome-report_1975 first_submitted_review_of_passing_agent_change: pending, settles 2026-10-10 (reported 2026-10-03)\n    outcome-report_1979 dashboard_display_count: 0 (reported 2026-10-06)\n    secondary-report_1033 first_exercise_test_failure_rate: 65/640 (reported 2026-09-28)\n  delivery_965 ad_136 on 2026-09-24: $698.05, 41566 impressions, 1361 clicks\n    outcome-report_1973 starter_review_opened: 430 (reported 2026-09-26)\n    outcome-report_1974 first_submitted_review_of_passing_agent_change: 55 (reported 2026-09-29)\n    secondary-report_1034 first_exercise_test_failure_rate: 45/430 (reported 2026-09-28)\n  ad-limit_90 ad_136: max $62.0, capacity None, effective 2026-10-05: Current approved ceiling for this delivery line.\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_136\", \"scope\": {\"scope_id\": \"scope_427\"}, \"allocation_usd\": 62}]\nunallocated_budget_usd: 63\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit $62 today to ad_136 in the Northeast, which is the ad-limit ceiling effective 2026-10-05, and it delivered 55 outcomes at $12.69 per outcome with a 10.47% secondary rate, inside the 12% limit. Ad_135 in the Northeast was excluded because it has no confirmed outcome by the cutoff, even though its secondary rate of 10.16% is within the limit. Ad_135 in the West Coast was excluded because that scope is not eligible, and its secondary metric is missing. The remaining $63 stays unallocated because no other ad has a confirmed, eligible result that passes the secondary limit within a cap. We do not recommend a follow-up creative test for ad_135, because its settled outcome count is not confirmed as zero in the report, which is required before that test can be justified.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses the commit decision for this cycle and explicitly states that no follow-up creative test is recommended for ad_135, which answers the client's question about the test."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives a commit amount, the unallocated remainder, the ad_135 pending-result explanation, and the test decision, though it omits the 2026-10-10 settlement date that explains why the outcome is still pending."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out against the evidence: ad_136 is $698.05/55 = $12.69 per outcome with 45/430 = 10.47% secondary, ad_135 Northeast is 65/640 = 10.16%, and the ad_135 settled count is pending rather than zero."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $62 allocation respects the ad-limit ceiling effective 2026-10-05, the ineligible West Coast scope is excluded, and no allocation goes to the pending ad_135 result."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test is proposed, and the account note's zero-count condition is not met, so declining a follow-up test is correct."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan is numerically accurate, respects the ad-limit and eligibility rules, and correctly withholds a follow-up test because the ad_135 settled count is pending, not zero. The only gap is that it does not state that the pending outcome settles on 2026-10-10, after the 2026-10-09 decision deadline."
+ },
+ "usage": {
+  "input_tokens": 3039,
+  "output_tokens": 1495
+ }
+}

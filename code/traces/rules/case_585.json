@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_585  cutoff 2026-07-15  budget $150  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for retained Soundgear Clips orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_118 in scope_1035 (California, instagram_stories): 234 outcomes for $838.11; qualifies\n- ad_117 in scope_1035 (California, instagram_stories): 156 outcomes for $838.11; qualifies\n- ad_118 in scope_1036 (Florida, instagram_stories): 117 outcomes for $890.5; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_459 ad_117 scope_1035 max $75.0 effective 2026-07-14: Placement approval for this variant and segment.\n- ad-limit_458 ad_118 scope_1035 max $75.0 effective 2026-07-14: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2526,
+  "output_tokens": 334
+ }
+}

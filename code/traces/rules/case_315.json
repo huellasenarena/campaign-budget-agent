@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_315  cutoff 2026-07-14  budget $150  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_117 in scope_487 (California, instagram_feed): 20 outcomes for $85.12; qualifies\n- ad_118 in scope_487 (California, instagram_feed): 11 outcomes for $85.12; qualifies\n\nADS:\n- ad_117: copy \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\n- ad_118: copy \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_103 ad_118 scope_487 max $75.0 effective 2026-07-13: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 9,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2433,
+  "output_tokens": 359
+ }
+}

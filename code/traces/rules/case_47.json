@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_47  cutoff 2026-04-10  budget $135  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_177 (US Eastern, workspace_home_prompt): 48 outcomes for $453.12; qualifies\n- ad_162 in scope_177 (US Eastern, workspace_home_prompt): 104 outcomes for $453.12; qualifies\n\nADS:\n- ad_162: copy \"Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2336,
+  "output_tokens": 187
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_141 (cutoff 2026-07-26, decision deadline 2026-07-28)\nBudget $135; objective cost_per_outcome; success event fulfilled_paid_featured_tiramisu_drink_order; limit paid_pickup_cancellation_rate <= 8%\nQuestion: Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nBrief:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_388: Orange County, facebook_feed, Customers who viewed tiramisu tea at a participating shop; ads that ran there: ad_102 (delivery_905, $1123.4)\nScope scope_387: Los Angeles, facebook_feed, Customers who viewed tiramisu tea at a participating shop, cap $135\n  delivery_903 ad_102 on 2026-07-08: $898.7, 43549 impressions, 1213 clicks\n    outcome-report_1834 featured_drink_order_placed: 516 (reported 2026-07-10)\n    outcome-report_1835 fulfilled_paid_featured_tiramisu_drink_order: 210 (reported 2026-07-11)\n    secondary-report_972 paid_pickup_cancellation_rate: 45/500 (reported 2026-07-11)\n  delivery_904 ad_101 on 2026-07-08: $898.7, 41174 impressions, 1686 clicks\n    outcome-report_1836 featured_drink_order_placed: 795 (reported 2026-07-09)\n    outcome-report_1837 fulfilled_paid_featured_tiramisu_drink_order: 160 (reported 2026-07-11)\n    secondary-report_973 paid_pickup_cancellation_rate: 45/750 (reported 2026-07-11)\nAd ad_101: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nAd ad_102: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_101\", \"scope\": {\"scope_id\": \"scope_387\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is the lowest cost per fulfilled paid featured tiramisu drink order while keeping paid pickup cancellations at or below 8%, so the full $135 goes to ad_101 in Los Angeles. It is the only option that passed the cancellation limit, at a 6.00% rate, and it produced 160 outcomes at $5.62 each. ad_102 in Los Angeles was excluded because its 9.00% cancellation rate fails the limit, and ad_102 in Orange County was excluded because that scope is not eligible and has no confirmed outcomes. Nothing is left unspent because the single eligible ad absorbs the full budget.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The agent allocates the full $135 to ad_101 in scope_387 and explains the choice in terms of cost per fulfilled paid featured-drink order under the 8% cancellation cap, which matches the question."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation under the cap, with no proposed test, timestamp, creative brief, or pending-result explanation required."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_101 had a 6.00% cancellation rate and $5.62 per outcome, but 45/750 is 6.00% and $898.7/160 is $5.62, so those figures match; however the claim that ad_102 was excluded for failing the cap at 9.00% is wrong because 45/500 is 9.00%, which does fail, so that is supported, and the claim that ad_101 was the only option passing the limit is also consistent, making the rationale accurate on these figures."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation is a single block of $135 in an eligible scope within the cap, and no ineligible scope_388 is funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this question."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly funds ad_101 in Los Angeles, the only eligible ad passing the 8% cancellation cap, with cost per fulfilled order of $5.62 matching the evidence, and it correctly excludes ad_102 and the ineligible Orange County scope."
+ },
+ "usage": {
+  "input_tokens": 2917,
+  "output_tokens": 527
+ }
+}

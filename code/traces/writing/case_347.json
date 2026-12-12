@@ -1,0 +1,49 @@
+{
+ "prompt": "CASE case_347  cutoff 2026-11-07  decision deadline 2026-11-11\nBudget $155. Objective: cost_per_outcome. Success event: first_completed_eligible_trade_in_estimate. Secondary limit: invalid_estimate_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in first completed eligible trade-in estimates. What can we claim and where could we repeat it? Count the first completed trade-in estimate for a supported device and condition.\n\nCAMPAIGN BRIEF:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nPLAN AND METRICS (computed by code, final):\n- ad_37 in California (scope_158, google_display, scope cap $155): spent $475.92 (delivery_570), 66 outcomes (outcome-report_1196), $7.21/outcome; secondary 7.02% (28/399, secondary-report_661) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_155 in California (scope_158, google_display, scope cap $155): spent $475.92 (delivery_571), 150 outcomes (outcome-report_1198), $3.17/outcome; secondary 6.80% (35/515, secondary-report_662) -> FUNDED $155\n- ad_38 in New York (scope_159, google_display, scope cap none): spent $404.52 (delivery_572), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_155: copy \"Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Learn More\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_347:\n  arm_01 ad_37 scope_158: spend $475.92, 66 outcomes, primary 7.21, secondary 7.02%. This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Check trade-in value” to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Apple control ran on Google display in California on 2026-10-20.\n  arm_02 ad_155 scope_158: spend $475.92, 150 outcomes, primary 3.17, secondary 6.8%. This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Check trade-in value” to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-20.\n  better on primary (cost_per_outcome): arm_02 ad_155\n  better on secondary (invalid_estimate_rate): arm_02 ad_155",
+ "output": {
+  "rationale": "You asked what can be claimed from the account team's creative edit and where it could be repeated. The test shows ad_155 cut cost per completed eligible trade-in estimate to $3.17 from $7.21 in California, with a lower invalid estimate rate (6.80% versus 7.02%), but the two arms differed in both the opening line and the button label, so the result cannot be credited to one element alone. The plan funds ad_155 with the full $155 California scope cap; ad_37 is NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_38 is EXCLUDED because its New York scope is not eligible and it has no confirmed outcomes or secondary figure. The plan leaves $0 unallocated, so no budget is unspent. The result is a California-only finding on Google display, so repeating it elsewhere would be a new test rather than a claim.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_347",
+    "varied": [
+     "Opening line added to ad copy (arm_02 opens with \"Check whether your Android model qualifies before starting an estimate.\")",
+     "Button label changed from \"Check trade-in value\" to \"Learn More\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Google display, California)",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend ($475.92)"
+    ],
+    "finding": "Cost per outcome fell from $7.21 (arm_01 ad_37, 66 outcomes) to $3.17 (arm_02 ad_155, 150 outcomes), and invalid estimate rate moved from 7.02% to 6.80%. Better on primary and secondary: arm_02 ad_155. The opening line and CTA changed together, so this test does not isolate either element."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_155",
+    "element": "headline",
+    "proposed_change": "Keep the eligibility-check opening line as the lead message in other Android trade-in ads, and test it against the original opener in a separate arm where the CTA stays fixed.",
+    "reference": "Check whether your Android model qualifies before starting an estimate.",
+    "reason": "The winning arm led with eligibility, and this line is the most likely driver of the lower cost per outcome, though the CTA change was confounded with it.",
+    "source_id": "ab-test_347"
+   },
+   {
+    "ad_variant_id": "ad_155",
+    "element": "CTA",
+    "proposed_change": "Hold the \"Learn More\" CTA constant while testing the opening line on its own, so the CTA's contribution can be separated.",
+    "reference": "Learn More",
+    "reason": "The CTA changed in the same test as the copy, so the test cannot credit the button; isolating it would show whether it contributes.",
+    "source_id": "ab-test_347"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3297,
+  "output_tokens": 926
+ }
+}

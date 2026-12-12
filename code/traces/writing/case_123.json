@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_123  cutoff 2026-07-25  decision deadline 2026-07-27\nBudget $135. Objective: cost_per_outcome. Success event: fulfilled_paid_featured_tiramisu_drink_order. Secondary limit: paid_pickup_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nCAMPAIGN BRIEF:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nPLAN AND METRICS (computed by code, final):\n- ad_102 in Los Angeles (scope_217, instagram_feed, scope cap $135): spent $606.06 (delivery_660), 78 outcomes (outcome-report_1376), $7.77/outcome; secondary 6.60% (28/424, secondary-report_755) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_176 in Los Angeles (scope_217, instagram_feed, scope cap $135): spent $606.06 (delivery_661), 162 outcomes (outcome-report_1378), $3.74/outcome; secondary 7.50% (36/480, secondary-report_756) -> FUNDED $135\n- ad_101 in Orange County (scope_218, instagram_feed, scope cap none): spent $515.16 (delivery_662), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n- ad_176: copy \"Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"Learn More\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_123:\n  arm_01 ad_102 scope_217: spend $606.06, 78 outcomes, primary 7.77, secondary 6.6%. This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.\n  arm_02 ad_176 scope_217: spend $606.06, 162 outcomes, primary 3.74, secondary 7.5%. This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.\n  better on primary (cost_per_outcome): arm_02 ad_176\n  better on secondary (paid_pickup_cancellation_rate): arm_01 ad_102",
+ "output": {
+  "rationale": "You asked what you can claim from the account team's credit for the improvement and where to repeat it. In the test, ad_176 cut cost per fulfilled paid featured-drink order to $3.74 from $7.77 for ad_102, but it also raised paid pickup cancellations to 7.50% from 6.60%; both results stay within the 8% limit, so the edit is credible as a primary-metric gain. The test changed two things at once: the added opening line and the Learn More button, so the claim should credit the combined edit, not the opening line alone. ad_176 received the full $135 scope cap and is the only ad funded; ad_102 was NOT FUNDED because the budget was used up by ads with a better primary metric, and ad_101 was EXCLUDED because its scope was not eligible. The $135 budget is fully allocated with $0 unspent, and no budget is held back for a pending result, since ad_101 has no confirmed outcomes and cannot change today's booking. Repeat the edit only where the scope is eligible and the paid pickup cancellation rate stays within 8%.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_123",
+    "varied": [
+     "added opening line to ad copy (Picking up one tiramisu tea? Check which drinks your shop has available.)",
+     "CTA label changed from none to Learn More"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement (Instagram feed)",
+     "delivery dates (2026-07-12)",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend ($606.06)",
+     "scope_217 Los Angeles"
+    ],
+    "finding": "Cost per fulfilled paid featured-drink order improved from $7.77 (arm_01 ad_102, 78 outcomes) to $3.74 (arm_02 ad_176, 162 outcomes); better on primary (cost_per_outcome): arm_02 ad_176. Paid pickup cancellation rate rose from 6.60% to 7.50%, still within the 8% limit; better on secondary (paid_pickup_cancellation_rate): arm_01 ad_102. The opening line and Learn More button changed together, so the test cannot credit the copy opening line alone."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_176",
+    "element": "headline",
+    "proposed_change": "Keep the opening line that asks the shopper to check which drinks their shop has available, and repeat it in other eligible scopes before changing the body copy.",
+    "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.",
+    "reason": "The opening line was part of the edit that lowered cost per fulfilled paid featured-drink order to $3.74 in Los Angeles, and the secondary metric stayed within 8%.",
+    "source_id": "ab-test_123"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3461,
+  "output_tokens": 922
+ }
+}

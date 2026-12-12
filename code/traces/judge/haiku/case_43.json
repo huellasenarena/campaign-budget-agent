@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_43 (cutoff 2026-03-24, decision deadline 2026-03-27)\nBudget $160; objective cost_per_outcome; success event retained_eligible_fold8_switcher_order; limit eligible_fold8_return_rate <= 10%\nQuestion: Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nBrief:\n# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n\nEVIDENCE AT CUTOFF:\nScope scope_333: California, instagram_feed, Fold8 shoppers who opened the Smart Switch guide, cap $160\n  delivery_820 ad_41 on 2026-03-13: $82.98, 4901 impressions, 146 clicks\n    outcome-report_1639 featured_fold8_order_placed: 56 (reported 2026-03-14)\n    outcome-report_1642 retained_eligible_fold8_switcher_order: pending, settles 2026-03-23 (reported 2026-03-21)\n    outcome-report_1643 retained_eligible_fold8_switcher_order: 20 (reported 2026-03-24)\n    secondary-report_889 eligible_fold8_return_rate: 4/56 (reported 2026-03-21)\n  delivery_821 ad_42 on 2026-03-13: $82.98, 8662 impressions, 252 clicks\n    outcome-report_1640 featured_fold8_order_placed: 81 (reported 2026-03-14)\n    outcome-report_1641 retained_eligible_fold8_switcher_order: 11 (reported 2026-03-21)\n    secondary-report_890 eligible_fold8_return_rate: 6/81 (reported 2026-03-22)\n  ad-limit_71 ad_42: max $80.0, capacity None, effective 2026-03-23: Current approved ceiling for this delivery line.\nAd ad_41: \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\nAd ad_42: \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_41\", \"scope\": {\"scope_id\": \"scope_333\"}, \"allocation_usd\": 160}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You can commit the full $160 today to the California Instagram feed line for ad_41, the Galaxy Z Fold8 group-chat ad, which has the lower cost per outcome at $4.15 across 20 confirmed outcomes, and the plan leaves nothing unallocated. The plan is measured against your primary goal of cost per retained Fold8 switcher order and passes the secondary limit with a 7.14% eligible Fold8 return rate, under the 10% ceiling. Ad_42, the Quick Share ad, was not funded because the budget was used up by ads with a better primary metric, even though it has 11 confirmed outcomes, clears the 9-outcome minimum, and is also under the return limit at 7.41%; its $7.54 cost per outcome is the reason it lost the allocation. Ad_42's approved ceiling of $80 from the cutoff would also have capped any funding for it. No pending result appears in the evidence, so nothing outstanding could change today's booking, and no budget is left unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the full $160 can be committed today and explains which ad receives it and why."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The plan gives the cost per outcome, confirmed outcome count, return-rate check against the 10% limit, and the 9-outcome threshold the client asked for."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that no pending result appears in the evidence is false, since outcome-report_1642 for ad_41 is pending and settles 2026-03-23, and the agent never reconciles it with the 20-outcome report."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $160 goes to a single eligible line, the 9-outcome minimum is met, and the ad_42 $80 ceiling is correctly treated as a cap on any ad_42 funding."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested and none is proposed."
+  },
+  "overall": "fail",
+  "summary": "The allocation arithmetic and return-rate figures check out, and the plan answers the question, but the rationale wrongly states that no pending result exists when ad_41 has an unsettled retained-order report, which could mislead the client about the basis for committing the full budget."
+ },
+ "usage": {
+  "input_tokens": 3032,
+  "output_tokens": 1525
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_222  cutoff 2026-12-19  decision deadline 2026-12-22\nBudget $125. Objective: net_value. Success event: retained_eligible_playset_order. Secondary limit: late_gift_delivery_rate <= 8%.\nPrimary metric: higher is better. Secondary metric: lower is better.\nValue per outcome $26.0; incentive cost $0.\n\nCLIENT QUESTION:\nReview the A/B report for net contribution from retained eligible playsets. Can the team apply the proposed creative edit in Northeast before the next flight? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCAMPAIGN BRIEF:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nPLAN AND METRICS (computed by code, final):\n- ad_50 in Northeast (scope_171, instagram_feed, scope cap $125): spent $742.62 (delivery_590), 84 outcomes (outcome-report_1236), $8.84/outcome; secondary 7.14% (18/252, secondary-report_681) -> FUNDED $125\n- ad_159 in Northeast (scope_171, instagram_feed, scope cap $125): spent $742.62 (delivery_591), 138 outcomes (outcome-report_1238), $5.38/outcome; secondary pending until 2026-12-23 (secondary-report_682) -> EXCLUDED: secondary pending or missing\n- ad_51 in Midwest (scope_172, instagram_feed, scope cap none): spent $631.26 (delivery_592), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_159: copy \"Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_222:\n  arm_01 ad_50 scope_171: spend $742.62, 84 outcomes, primary 1441.38, secondary 7.14%. This is the Barnes & Noble control in Northeast. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”. Arm B contains the change. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026-12-05.\n  arm_02 ad_159 scope_171: spend $742.62, 138 outcomes, primary 2845.38, secondary None%. This is the Barnes & Noble treatment in Northeast. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”. Added an opening line to the existing ad copy. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble treatment ran on Instagram feed in Northeast on 2026-12-05.\n  better on primary (net_value): arm_02 ad_159",
+ "output": {
+  "rationale": "Your question is whether the Northeast creative edit can run before the next flight, and the report shows the edited ad (ad_159) returned more net value per the primary metric, but its late-delivery rate is still pending until 2026-12-23, after the decision deadline, so it could not be funded. ad_50 was funded at $125 because its late-gift delivery rate was 7.14%, within the 8% limit, and it produced 84 confirmed retained eligible playset orders at $8.84 each. ad_159 was excluded because its secondary result was pending at the cutoff, and ad_51 was excluded because Midwest is not an eligible scope and it has no confirmed outcomes, so the $0 unallocated budget reflects no other ad passing all checks.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_222",
+    "varied": [
+     "Opening line added to the ad caption (Shopping-for-a-fan line in arm_01 vs delivery-check line in arm_02)"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed, Northeast)",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (Shop now)",
+     "Total arm spend ($742.62)"
+    ],
+    "finding": "The edited opener in arm_02 (ad_159) produced 138 outcomes and a primary net value of 2845.38 versus 84 outcomes and 1441.38 for the control arm_01 (ad_50), so arm_02 is better on net_value. The secondary metric for arm_02 is not yet available, so the test does not confirm the edit meets the late-delivery limit."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_159",
+    "element": "opening line / caption hook",
+    "proposed_change": "Keep the delivery-check opening line that led the edited arm and use it as the lead copy for the next Northeast flight once its late-delivery result clears the limit.",
+    "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+    "reason": "The edited opener drove 138 outcomes and higher net value than the control in the same spend, but the copy's delivery focus should be validated against the late-delivery limit before it scales.",
+    "source_id": "secondary-report_682"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3307,
+  "output_tokens": 749
+ }
+}

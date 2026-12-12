@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_176  cutoff 2026-03-28  budget $160  objective cost_per_outcome\n\nQUESTION:\nCan we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2064 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_41 in scope_1154 (California, facebook_feed): 195 outcomes for $1205.36; qualifies\n- ad_42 in scope_1154 (California, facebook_feed): 143 outcomes for $1205.36; qualifies\n\nADS:\n- ad_41: copy \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_42: copy \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2389,
+  "output_tokens": 579
+ }
+}

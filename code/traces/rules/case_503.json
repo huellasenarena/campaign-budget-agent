@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_503  cutoff 2026-10-09  budget $125  objective cost_per_outcome\n\nQUESTION:\nThe account team credits a single creative edit for the improvement in first submitted reviews of passing agent changes. What can we claim and where could we repeat it? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_135 in scope_246 (Northeast, linkedin_feed): 48 outcomes for $324.68; qualifies\n- ad_186 in scope_246 (Northeast, linkedin_feed): 104 outcomes for $324.68; qualifies\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n- ad_186: copy \"Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Learn More\" media media/cursor/review-agent-work-faster-1594766782215046.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2461,
+  "output_tokens": 297
+ }
+}

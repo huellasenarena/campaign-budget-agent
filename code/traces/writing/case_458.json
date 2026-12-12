@@ -1,0 +1,42 @@
+{
+ "prompt": "CASE case_458  cutoff 2026-12-19  decision deadline 2026-12-22\nBudget $125. Objective: net_value. Success event: retained_eligible_playset_order. Secondary limit: late_gift_delivery_rate <= 8%.\nPrimary metric: higher is better. Secondary metric: lower is better.\nValue per outcome $26.0; incentive cost $0.\n\nCLIENT QUESTION:\nReview the A/B report for net contribution from retained eligible playsets. Can the team apply the proposed creative edit in Northeast before the next flight? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCAMPAIGN BRIEF:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nPLAN AND METRICS (computed by code, final):\n- ad_50 in Northeast (scope_169, instagram_feed, scope cap $125): spent $728.28 (delivery_587), 98 outcomes (outcome-report_1230), $7.43/outcome; secondary 7.14% (43/602, secondary-report_678) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_159 in Northeast (scope_169, instagram_feed, scope cap $125): spent $728.28 (delivery_588), 161 outcomes (outcome-report_1232), $4.52/outcome; secondary 7.08% (48/678, secondary-report_679) -> FUNDED $125\n- ad_51 in Midwest (scope_170, instagram_feed, scope cap none): spent $619.08 (delivery_589), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_159: copy \"Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_458:\n  arm_01 ad_50 scope_169: spend $728.28, 98 outcomes, primary 1819.72, secondary 7.14%. This is the Barnes & Noble control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026-12-02.\n  arm_02 ad_159 scope_169: spend $728.28, 161 outcomes, primary 3457.72, secondary 7.08%. This is the Barnes & Noble treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble treatment ran on Instagram feed in Northeast on 2026-12-02.\n  better on primary (net_value): arm_02 ad_159\n  better on secondary (late_gift_delivery_rate): arm_02 ad_159",
+ "output": {
+  "rationale": "You asked for the net contribution from retained eligible playsets, whether the Northeast creative edit can go live before the next flight, and what blocks it; the plan answers each of these. Net value is the success measure: ad_159 produced 161 outcomes at $4.52 each and a 7.08% late-gift delivery rate, which stays under the 8% limit, so it received the $125 Northeast allocation. ad_50 was not funded because its budget was used up by ads with a better primary metric, and its 7.14% late-gift rate is also under the limit. ad_51 was excluded because its Midwest scope is not eligible, and it has no confirmed outcomes. The $0 unallocated balance means no budget is left over. The requested creative edit can be applied to ad_159 in Northeast because the A/B test already shows its opening line improved both measures; no pending result can change today's booking.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_458",
+    "varied": [
+     "Opening line added to ad copy: 'Check when the Cozy Cottage playset can arrive before ordering.' (arm_02) versus the original caption opening (arm_01)"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed)",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label",
+     "Total arm spend ($728.28)",
+     "Northeast scope, run on 2026-12-02"
+    ],
+    "finding": "arm_02 (ad_159) beat arm_01 (ad_50) on net_value, with a primary of 3457.72 versus 1819.72 and 161 versus 98 outcomes. It also beat arm_01 on late_gift_delivery_rate, 7.08% versus 7.14%, where lower is better. Because the test isolates the opening line, the gain is credited to that line."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_159",
+    "element": "headline",
+    "proposed_change": "Keep the opening line 'Check when the Cozy Cottage playset can arrive before ordering.' as the lead of the Northeast caption, with the rest of the copy unchanged.",
+    "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+    "reason": "The completed test shows this opening line produced 161 outcomes at $4.52 each versus 98 at $7.43 for the control, with a lower late-gift rate.",
+    "source_id": "ab-test_458"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3465,
+  "output_tokens": 809
+ }
+}

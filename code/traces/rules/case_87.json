@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_87  cutoff 2026-06-02  budget $130  objective cost_per_outcome\n\nQUESTION:\nCan we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_13 in scope_360 (Seattle, facebook_feed): None outcomes for $77.87; already excluded: no confirmed outcome by cutoff\n- ad_12 in scope_360 (Seattle, facebook_feed): 13 outcomes for $77.87; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_77 ad_12 scope_360 max $65.0 effective 2026-06-01: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 11,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2408,
+  "output_tokens": 320
+ }
+}

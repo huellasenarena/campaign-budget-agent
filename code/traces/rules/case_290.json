@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_290  cutoff 2026-05-06  budget $160  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_127 in scope_824 (Northeast, instagram_feed): 216 outcomes for $1167.48; qualifies\n- ad_128 in scope_825 (Midwest, instagram_feed): 162 outcomes for $1167.48; qualifies\n\nADS:\n- ad_127: copy \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-15s-1419606686685883.mp4\n- ad_128: copy \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\" CTA \"Shop Now\" media media/hersheys/creme-bars-6s-1071196952278470.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_252 ad_127 scope_824 max $160.0 effective 2026-04-30: Provisional allocation before review of participating retailer stock for featured flavors.\n- ad-limit_253 ad_127 scope_824 max $0.0 effective 2026-05-05: Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.\n- ad-limit_254 ad_127 scope_824 max $160.0 effective 2026-05-11: Next release for participating retailer stock for featured flavors.\n- ad-limit_255 ad_128 scope_825 max $80.0 effective 2026-05-05: Approved local backup capacity.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_824",
+    "reason": "Ad limit note sets availability to zero ($0.0) effective 2026-05-05 for participating retailer stock, and availability cannot be transferred.",
+    "source": "ad-limit_253"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2607,
+  "output_tokens": 561
+ }
+}

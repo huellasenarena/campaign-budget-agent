@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_513  cutoff 2026-07-24  budget $135  objective cost_per_outcome\n\nQUESTION:\nLA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today. If the placement is blocked, tell the designer what to preserve for a later approved run. Credit each paid featured-drink order once after fulfillment.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_102 in scope_1323 (Los Angeles, facebook_feed): 138 outcomes for $736.08; qualifies\n- ad_101 in scope_1323 (Los Angeles, facebook_feed): 138 outcomes for $736.08; already excluded: secondary 8.9% fails <= 8%\n\nADS:\n- ad_101: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\n- ad_102: copy \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n- ad_106: copy \"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\" CTA \"Learn More\" media media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_655 ad_101 scope_1323 max $135.0 effective 2026-07-20: The earlier pickup brief requested a single Da Hong Pao cup.\n- ad-limit_656 ad_101 scope_1323 max $135.0 effective 2026-07-23: The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.\n- ad-limit_658 ad_102 scope_1323 max $135.0 effective 2026-07-20: The earlier pickup brief requested a single Da Hong Pao cup.\n- ad-limit_659 ad_102 scope_1323 max $135.0 effective 2026-07-23: Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_1323",
+    "reason": "ad-limit_659 (2026-07-23) requires the current pickup card to show both matcha presentations, including the green-topped cup, and excludes single-serve oolong artwork. ad_102 copy offers a single Da Hong Pao oolong or matcha cup, so it does not meet this requirement.",
+    "source": "ad-limit_659"
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_1323",
+    "reason": "ad-limit_656 (2026-07-23) requires the current pickup card to show both matcha presentations, including the green-topped cup, and excludes single-serve oolong artwork. ad_101 copy offers a single Da Hong Pao oolong or matcha cup, so it does not meet this requirement.",
+    "source": "ad-limit_656"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2901,
+  "output_tokens": 1463
+ }
+}

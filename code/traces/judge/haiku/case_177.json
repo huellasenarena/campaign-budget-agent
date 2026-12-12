@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_177 (cutoff 2026-12-16, decision deadline 2026-12-19)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nScope scope_408: Northeast, youtube_in_feed, Adults comparing Cozy Cottage and Country Home as gifts, cap $125\n  delivery_935 ad_50 on 2026-12-05: $119.68, 7396 impressions, 319 clicks\n    outcome-report_1907 playset_order_placed: 99 (reported 2026-12-07)\n    outcome-report_1910 retained_eligible_playset_order: pending, settles 2026-12-15 (reported 2026-12-13)\n    outcome-report_1911 retained_eligible_playset_order: 22 (reported 2026-12-16)\n    secondary-report_1004 late_gift_delivery_rate: 6/99 (reported 2026-12-08)\n  delivery_936 ad_51 on 2026-12-05: $119.68, 6548 impressions, 358 clicks\n    outcome-report_1908 playset_order_placed: 88 (reported 2026-12-08)\n    outcome-report_1909 retained_eligible_playset_order: 13 (reported 2026-12-12)\n    secondary-report_1005 late_gift_delivery_rate: 5/88 (reported 2026-12-09)\n  ad-limit_89 ad_51: max $62.0, capacity None, effective 2026-12-15: Current approved ceiling for this delivery line.\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_50\", \"scope\": {\"scope_id\": \"scope_408\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, the full $125 can be committed today, and the entire amount goes to ad_50 in the Northeast, which is the only funded line. For net contribution from retained eligible playsets, the breakdown that matters is cost per confirmed outcome: ad_50 delivered 22 confirmed outcomes at $5.44 each, while ad_51 delivered 13 at $9.21 each. Both ads clear your 11-outcome minimum, and ad_50 passed the late gift delivery limit at 6.06%, under the 8% cap. Ad_51 received no money because the budget was used up by ads with a better primary metric, and its current approved ceiling of $62 also limits it. No budget is unspent, since the plan leaves $0 unallocated, and no pending result is reported in the evidence that would block today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The agent directly answers the yes/no commitment question and gives a plan for the full $125 before the booking deadline."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a commitment decision and net-contribution basis, and the answer supplies cost-per-outcome figures and the 11-outcome check."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost-per-outcome figures ($5.44 and $9.21) and the 6.06% late-delivery rate match the evidence, though the claim that no pending result blocks booking is not fully supported because outcome-report_1910 is pending for ad_50 and its settled value is never shown."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation meets the request's requirement of at least 11 confirmed outcomes before funding, and the 8% late-delivery limit is respected."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan answers the commitment question and its figures check out, with one minor gap: it asserts no pending result blocks booking without showing that the ad_50 pending outcome (1910) has settled."
+ },
+ "usage": {
+  "input_tokens": 3002,
+  "output_tokens": 1732
+ }
+}

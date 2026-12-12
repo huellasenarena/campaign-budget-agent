@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_448  cutoff 2026-10-18  budget $130  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2255 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_97 in scope_1292 (Colorado, facebook_feed): 140 outcomes for $822.9; qualifies\n- ad_98 in scope_1292 (Colorado, facebook_feed): 100 outcomes for $822.9; qualifies\n\nADS:\n- ad_97: copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\n- ad_98: copy \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2339,
+  "output_tokens": 265
+ }
+}

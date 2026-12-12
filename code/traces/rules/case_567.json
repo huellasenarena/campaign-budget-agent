@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_567  cutoff 2026-11-05  budget $155  objective cost_per_outcome\n\nQUESTION:\nWhich additional spend can we actually use for first completed eligible trade-in estimates before the next operating cutoff? Count the first completed trade-in estimate for a supported device and condition.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_37 in scope_1025 (California, instagram_feed): 126 outcomes for $1049.22; qualifies\n- ad_38 in scope_1026 (New York, instagram_feed): 72 outcomes for $1049.22; qualifies\n\nADS:\n- ad_37: copy \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\n- ad_38: copy \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_442 ad_37 scope_1025 max $155.0 effective 2026-10-30: Provisional allocation before review of supported trade-in devices before the price list changes.\n- ad-limit_443 ad_37 scope_1025 max $155.0 effective 2026-11-04: Updated operations approval for supported trade-in devices before the price list changes. Availability is local and cannot be transferred.\n- ad-limit_444 ad_37 scope_1025 max $155.0 effective 2026-11-10: Next release for supported trade-in devices before the price list changes.\n- ad-limit_445 ad_38 scope_1026 max $77.0 effective 2026-11-04: Approved local backup capacity.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2565,
+  "output_tokens": 593
+ }
+}

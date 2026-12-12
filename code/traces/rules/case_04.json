@@ -1,0 +1,34 @@
+{
+ "prompt": "CASE case_04  cutoff 2026-05-26  budget $165  objective cost_per_outcome\n\nQUESTION:\nStore ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_14 in scope_69 (Seattle, facebook_feed): 19 outcomes for $64; already excluded: secondary 18.4% fails <= 14%\n- ad_16 in scope_69 (Seattle, facebook_feed): 17 outcomes for $67; qualifies\n- ad_15 in scope_69 (Seattle, facebook_feed): 13 outcomes for $76; already excluded: secondary pending or missing\n- ad_13 in scope_69 (Seattle, facebook_feed): 10 outcomes for $62; qualifies\n- ad_12 in scope_69 (Seattle, facebook_feed): 6 outcomes for $68; qualifies\n- ad_13 in scope_103 (Boston, facebook_feed): 18 outcomes for $80; already excluded: secondary 17.2% fails <= 14%\n- ad_12 in scope_103 (Boston, facebook_feed): 17 outcomes for $73; qualifies\n- ad_15 in scope_103 (Boston, facebook_feed): 12 outcomes for $78; already excluded: secondary pending or missing\n- ad_16 in scope_103 (Boston, facebook_feed): 11 outcomes for $55; qualifies\n- ad_14 in scope_103 (Boston, facebook_feed): 7 outcomes for $72; qualifies\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n- ad_14: copy \"Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\" CTA \"Install Now\" media media/starbucks/payment-and-rewards-1154833236943632.mp4\n- ad_15: copy \"Need a coffee break? We've got you. Order in the app and pick the time that works for you.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n- ad_16: copy \"Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\" CTA \"Install Now\" media media/starbucks/payment-and-rewards-1154833236943632.mp4",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_103",
+    "reason": "Boston is closed for this buy",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_14",
+    "scope_id": "scope_103",
+    "reason": "Boston is closed for this buy",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_16",
+    "scope_id": "scope_103",
+    "reason": "Boston is closed for this buy",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2981,
+  "output_tokens": 788
+ }
+}

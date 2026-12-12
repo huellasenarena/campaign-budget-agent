@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_443 (cutoff 2026-09-16, decision deadline 2026-09-18)\nBudget $140; objective cost_per_outcome; success event eligible_attributed_first_app_open; limit install_eligibility_rejection_rate <= 5%\nQuestion: Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.\n\nBrief:\n# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n\nEVIDENCE AT CUTOFF:\nScope scope_923: designated area A, facebook_feed, Eligible adults viewing the lineup guide for a first contest, cap $140\n  delivery_1725 ad_63 on 2026-08-30: $986.15, 68726 impressions, 2381 clicks\n    outcome-report_3625 eligible_app_install: 708 (reported 2026-09-01)\n    outcome-report_3626 eligible_attributed_first_app_open: 231 (reported 2026-09-02)\n    secondary-report_1794 install_eligibility_rejection_rate: 18/708 (reported 2026-09-02)\n  ad-limit_346 ad_63: max $140.0, capacity None, effective 2026-09-10: Provisional allocation before review of campaign delivery in eligible adult exercise areas.\n  ad-limit_347 ad_63: max $140.0, capacity None, effective 2026-09-15: Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.\n  ad-limit_348 ad_63: max $140.0, capacity None, effective 2026-09-19: Next release for campaign delivery in eligible adult exercise areas.\nScope scope_924: designated area B, facebook_feed, Eligible adults viewing the lineup guide for a first contest, cap $140\n  delivery_1726 ad_64 on 2026-08-30: $986.15, 84759 impressions, 3059 clicks\n    outcome-report_3627 eligible_app_install: 936 (reported 2026-09-02)\n    outcome-report_3628 eligible_attributed_first_app_open: 165 (reported 2026-09-02)\n    secondary-report_1795 install_eligibility_rejection_rate: 18/936 (reported 2026-09-03)\n  ad-limit_349 ad_64: max $70.0, capacity None, effective 2026-09-15: Approved local backup capacity.\nAd ad_63: \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\" CTA \"Install Now\" media media/draftkings/battle-royale-app-1697032385453118.jpg\nAd ad_64: \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\" CTA \"Install Now\" media media/draftkings/football-season-app-1321092556798997.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_63\", \"scope\": {\"scope_id\": \"scope_923\"}, \"allocation_usd\": 140}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can be used for eligible attributed first app opens before the next cutoff, and the answer is $140 on ad_63 in designated area A, which is the amount the approved limit allows and the plan funds today. Ad_64 in area B is not funded because the budget was used up by ads with a better primary metric, even though its approved local backup cap is $70 and its secondary rate of 1.92% is within the 5% limit. Ad_63 costs $4.27 per outcome against ad_64's $5.98, and both stay under the 5% install eligibility rejection limit, so ad_63 is the stronger use of the spend. Ad_63's allocation is capped at $140 by its approved limit, and the scope cap also stops it there, so the budget is fully allocated with $0 unallocated. The next release, ad-limit_348, is effective 2026-09-19 and is after the decision deadline, so it cannot change today's booking; the same applies to any later result for ad_64, since its backup capacity is only dated 2026-09-15 and it was not funded in this plan.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The request asks which additional spend can actually be used before the next cutoff, and the answer ignores that ad_63's ad-limit_347 (effective 2026-09-15) is local and cannot be transferred, while ad_64's $70 backup is also available on 2026-09-15, so the plan does not reason about which area's spend is actually usable."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asks for a cost or shortfall figure and an explanation of the pending result, but the rationale gives no explicit shortfall and does not mention that the ad_63 install-to-open pending evidence is reported 2026-09-02 while the 2026-09-15 limit is pending."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_64 was not funded because ads with better primary metric used up the budget, yet the plan funds only $140 of the $140 budget and ad_64's $70 cap was available, so the claim that the budget was used up is contradicted by the allocation of $140 total versus $140 budget with the ad_64 option ignored; also $4.27 and $5.98 are not checked against the evidence cost per outcome for ad_64 being 986.15/165 which is $5.98, consistent, but the statement that ad_63 is stronger misses that ad_63 is in a different area."
+  },
+  "constraints_respected": {
+   "verdict": "fail",
+   "note": "The plan's allocation to ad_63 relies on ad-limit_347 which is local and cannot be transferred, and the answer treats the next release ad-limit_348 as irrelevant without checking whether ad_64's local backup at $70 could be booked alongside, violating the local-availability reading of the limits."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this request."
+  },
+  "overall": "fail",
+  "summary": "The plan funds only ad_63 in area A at $140 and dismisses ad_64's approved $70 local backup on a primary-metric argument that conflicts with the budget and local availability rules, and it does not address the requested shortfall figure or pending result explanation."
+ },
+ "usage": {
+  "input_tokens": 3121,
+  "output_tokens": 697
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_211  cutoff 2026-12-19  budget $125  objective net_value\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_50 in scope_769 (Northeast, facebook_feed): 308 outcomes for $1570.38; qualifies\n- ad_51 in scope_769 (Northeast, facebook_feed): 196 outcomes for $1570.38; qualifies\n- ad_50 in scope_770 (Northeast, facebook_feed): 182 outcomes for $1570.38; qualifies\n- ad_51 in scope_770 (Northeast, facebook_feed): 364 outcomes for $1570.38; qualifies\n\nADS:\n- ad_50: copy \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\n- ad_51: copy \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2449,
+  "output_tokens": 183
+ }
+}

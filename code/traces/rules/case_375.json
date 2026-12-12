@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_375  cutoff 2026-02-04  budget $145  objective cost_per_outcome\n\nQUESTION:\nThe client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $130. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_113 in scope_1415 (Northeast, youtube_in_feed): 102 outcomes for $664.2; qualifies\n- ad_114 in scope_1416 (West Coast, youtube_in_feed): 66 outcomes for $664.2; qualifies\n\nADS:\n- ad_113: copy \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n- ad_114: copy \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\" CTA \"None\" media media/lovable/tools-that-fit-15s-2671352843267916.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_553 ad_113 scope_1415 max $94.0 effective 2026-01-28: Earlier provisional allocation limit.\n- ad-limit_554 ad_113 scope_1415 max $82.0 effective 2026-02-03: Current signed spend clearance for this placement.\n- ad-limit_556 ad_113 scope_1415 max $145.0 effective 2026-02-08: Next allocation window after the current booking closes.\n- ad-limit_555 ad_114 scope_1416 max $63.0 effective 2026-02-03: Current signed spend clearance for this placement.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [
+   {
+    "ad_ids": [
+     "ad_113",
+     "ad_114"
+    ],
+    "scope_ids": [
+     "scope_1415",
+     "scope_1416"
+    ],
+    "max_usd": 130.0,
+    "source": "question"
+   }
+  ],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2675,
+  "output_tokens": 437
+ }
+}

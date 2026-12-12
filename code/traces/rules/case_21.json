@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_21  cutoff 2026-09-30  budget $154  objective cost_per_outcome\n\nQUESTION:\nNike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_93 in scope_08 (New York, facebook_feed): 19 outcomes for $80; already excluded: secondary 17.4% fails <= 10%\n- ad_94 in scope_08 (New York, facebook_feed): 17 outcomes for $80; qualifies\n- ad_96 in scope_08 (New York, facebook_feed): 13 outcomes for $77; already excluded: secondary pending or missing\n- ad_92 in scope_08 (New York, facebook_feed): 9 outcomes for $55; qualifies\n- ad_96 in scope_68 (California, facebook_feed): 18 outcomes for $60; already excluded: secondary 18.2% fails <= 10%\n- ad_92 in scope_68 (California, facebook_feed): 16 outcomes for $63; qualifies\n- ad_93 in scope_68 (California, facebook_feed): 14 outcomes for $63; already excluded: secondary pending or missing\n- ad_94 in scope_68 (California, facebook_feed): 11 outcomes for $80; qualifies\n\nADS:\n- ad_92: copy \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_93: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"See available sizes\" media media/nike/air-monarch-work-3422506447952881.jpg\n- ad_94: copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" CTA \"Shop Now\" media media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\n- ad_96: copy \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" CTA \"Shop Now\" media media/nike/air-monarch-work-3422506447952881.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2786,
+  "output_tokens": 371
+ }
+}

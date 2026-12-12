@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_287 (cutoff 2026-05-23, decision deadline 2026-05-25)\nBudget $150; objective cost_per_outcome; success event verified_eligible_in_store_purchase; limit invalid_campaign_code_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2151 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nBrief:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1215: Parbhani, facebook_feed, People checking directions to the local Amul parlour; ads that ran there: ad_72 (delivery_2151, $312.76)\n  scope_1218: Nashik, facebook_feed, People checking directions to the local Amul parlour; ads that ran there: ad_71 (delivery_2150, $390.04)\nScope scope_1216: Parbhani, facebook_feed, People checking directions to the local Amul parlour, cap $150\n  delivery_2148 ad_72 on 2026-05-12: $331.12, 56632 impressions, 780 clicks\n    outcome-report_4516 outbound_click: 780 (reported 2026-05-13)\n    outcome-report_4510 parlour_directions_tap: 160 (reported 2026-05-13)\n    outcome-report_4511 verified_eligible_in_store_purchase: 60 (reported 2026-05-15)\n    secondary-report_2191 invalid_campaign_code_rate: 12/160 (reported 2026-05-18)\nScope scope_1217: Nashik, facebook_feed, People checking directions to the local Amul parlour, cap $150\n  delivery_2149 ad_71 on 2026-05-12: $331.12, 41824 impressions, 745 clicks\n    outcome-report_4512 parlour_directions_tap: 247 (reported 2026-05-15)\n    outcome-report_4513 verified_eligible_in_store_purchase: 44 (reported 2026-05-15)\n    secondary-report_2192 invalid_campaign_code_rate: 19/247 (reported 2026-05-17)\nAd ad_71: \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\nAd ad_72: \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_72\", \"scope\": {\"scope_id\": \"scope_1216\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The earlier report does not give a usable benchmark for this client: the reference extract delivery_2151 shows $312.76 spent on the Parbhani scope with no confirmed receipt-verified outcomes and no secondary reading, so it was excluded as scope not eligible. The breakdown that matters is outcomes by campaign scope, and the funded result is Parbhani scope_1216 for ad_72, with 60 verified outcomes at $5.52 per outcome and a 7.50% invalid campaign code rate, inside the 10% limit. The full $150 is committed to that ad today, so no budget is left unspent. Nashik ad_71 in scope_1217 was not funded because the budget was used up by ads with a better primary metric, even though its 44 outcomes at $7.53 and 7.69% invalid rate passed the secondary limit. Nashik ad_71 in scope_1218 was excluded because scope not eligible, with no confirmed outcomes.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the past report is a usable benchmark and identifies the Parbhani scope_1216 ad_72 as the place to spend for verified eligible purchases."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a benchmark judgment and a spend recommendation, and both are present; no test or timestamp was requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says delivery_2151 had no confirmed receipt-verified outcomes and no secondary reading, but the evidence lists no results for that ineligible scope, so zero outcomes is unsupported and misstates the benchmark."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation of $150 matches the cap for scope_1216, the ineligible scopes are not funded, and the funded ad meets the 10% invalid campaign code limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "fail",
+  "summary": "The allocation to scope_1216 ad_72 and the cost and invalid-rate arithmetic are sound, but the rationale asserts that the reference extract delivery_2151 had zero verified outcomes and no secondary reading when the evidence reports no results for that ineligible scope, and that misstatement sits at the center of the benchmark question."
+ },
+ "usage": {
+  "input_tokens": 3084,
+  "output_tokens": 1313
+ }
+}

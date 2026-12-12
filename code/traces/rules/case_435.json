@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_435  cutoff 2026-07-03  budget $160  objective cost_per_outcome\n\nQUESTION:\nThe Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_221 in scope_1289 (Atlanta, instagram_feed): 82 outcomes for $664.08; qualifies\n- ad_220 in scope_1289 (Atlanta, instagram_feed): 110 outcomes for $664.08; qualifies\n\nADS:\n- ad_220: copy \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\" CTA \"Shop Now\" media media/amazon/grocery-fiber-staples-1651592216504856.mp4\n- ad_221: copy \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n- ad_83: copy \"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\" CTA \"Shop Now\" media media/amazon/grocery-feeding-a-household-1075967455322605.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_943 ad_220 scope_1289 max $160.0 effective 2026-06-30: Preliminary slot spec superseded by the signed handoff. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.\n- ad-limit_946 ad_220 scope_1289 max $160.0 effective 2026-07-02: Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_941 ad_221 scope_1289 max $160.0 effective 2026-06-30: Preliminary slot spec superseded by the signed handoff. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.\n- ad-limit_945 ad_221 scope_1289 max $160.0 effective 2026-07-02: Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1289",
+    "reason": "The pantry-restock placement requires the solo kitchen-counter sequence, and the family table version cannot substitute. ad_221 uses the feeding-a-household asset, which matches the family table version, so it is not cleared for this placement.",
+    "source": "ad-limit_945"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3070,
+  "output_tokens": 1426
+ }
+}

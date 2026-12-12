@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_473 (cutoff 2026-11-05, decision deadline 2026-11-09)\nBudget $155; objective cost_per_outcome; success event first_completed_eligible_trade_in_estimate; limit invalid_estimate_rate <= 8%\nQuestion: Which additional spend can we actually use for first completed eligible trade-in estimates before the next operating cutoff? Count the first completed trade-in estimate for a supported device and condition.\n\nBrief:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nEVIDENCE AT CUTOFF:\nScope scope_951: California, instagram_feed, Phone owners comparing the upgrade price after trade-in, cap $70\n  delivery_1769 ad_37 on 2026-10-15: $789.53, 69680 impressions, 2677 clicks\n    outcome-report_3717 trade_in_estimate_started: 609 (reported 2026-10-17)\n    outcome-report_3718 first_completed_eligible_trade_in_estimate: 98 (reported 2026-10-18)\n    secondary-report_1838 invalid_estimate_rate: 28/609 (reported 2026-10-21)\n  ad-limit_370 ad_37: max $155.0, capacity None, effective 2026-10-30: Provisional allocation before review of supported trade-in devices before the price list changes.\n  ad-limit_371 ad_37: max $0.0, capacity 0, effective 2026-11-04: Updated operations approval for supported trade-in devices before the price list changes. Availability is local and cannot be transferred.\n  ad-limit_372 ad_37: max $155.0, capacity None, effective 2026-11-10: Next release for supported trade-in devices before the price list changes.\nScope scope_952: New York, instagram_feed, Phone owners comparing the upgrade price after trade-in, cap none\n  delivery_1770 ad_38 on 2026-10-15: $789.53, 62754 impressions, 2320 clicks\n    outcome-report_3719 trade_in_estimate_started: 646 (reported 2026-10-16)\n    outcome-report_3720 first_completed_eligible_trade_in_estimate: 56 (reported 2026-10-18)\n    secondary-report_1839 invalid_estimate_rate: 34/646 (reported 2026-10-20)\n  ad-limit_373 ad_38: max $77.0, capacity None, effective 2026-11-04: Approved local backup capacity.\nAd ad_37: \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\nAd ad_38: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_38\", \"scope\": {\"scope_id\": \"scope_952\"}, \"allocation_usd\": 77}]\nunallocated_budget_usd: 78\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can actually be used for first completed eligible trade-in estimates before the next operating cutoff, and the answer is that only $77 can be committed today, to ad_38 in New York. The approved backup capacity for that ad is capped at $77 effective 2026-11-04, and that is the only spendable amount right now. ad_37 in California received $0 because its updated operations approval sets the maximum at $0 effective 2026-11-04 and states that availability is local and cannot be transferred, so it was excluded under that written rule. The $78 that remains unallocated stays unspent because no other ad currently has approved capacity, and the plan does not move it to another scope. The $155 budget, $70 scope cap and 8% invalid-estimate limit were applied as written: ad_38 runs at $14.10 per outcome with a 5.26% secondary rate, which is within the limit. The ad_37 release of $155 effective 2026-11-10 falls after the cutoff and the decision deadline of 2026-11-09, so it cannot change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which additional spend is usable before the cutoff ($77 for ad_38) and explains why the other amounts are not usable."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for the spendable allocation and does not explicitly ask for any further items."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: $789.53/56 is $14.10 per outcome, 34/646 is 5.26%, and $155 minus $77 leaves $78 unallocated, all consistent with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan honors the non-transferable $0 local restriction on ad_37, excludes the $155 release effective 2026-11-10 that falls after the decision deadline, and keeps ad_38 within the 8% invalid-estimate limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed in the answer."
+  },
+  "overall": "pass",
+  "summary": "The agent's allocation of $77 to ad_38 is correctly derived from the written capacity rules, with accurate derived metrics and no violated constraints."
+ },
+ "usage": {
+  "input_tokens": 3138,
+  "output_tokens": 1128
+ }
+}

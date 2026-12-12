@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_371  cutoff 2026-04-26  budget $155  objective cost_per_outcome\n\nQUESTION:\nCan we use Ford Pro UK to set an engagement target for the next creative test? Which client spend still makes sense for attended eligible Kangoo E-Tech test drives? Use delivery_2211 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_1261 (Greater London, facebook_feed): 120 outcomes for $600.88; qualifies\n- ad_76 in scope_1261 (Greater London, facebook_feed): 88 outcomes for $600.88; qualifies\n\nADS:\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2403,
+  "output_tokens": 324
+ }
+}

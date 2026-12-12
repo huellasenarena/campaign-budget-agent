@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_296 (cutoff 2026-06-17, decision deadline 2026-06-20)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%\nQuestion: We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nScope scope_1402: New York, instagram_stories, Audio shoppers checking whether the Coastal finish can ship locally, cap $155\n  delivery_2402 ad_123 on 2026-06-05: $1090.08, 96056 impressions, 2967 clicks\n    outcome-report_5039 coastal_order_placed: 936 (reported 2026-06-06)\n    outcome-report_5040 retained_eligible_coastal_collection_order: 240 (reported 2026-06-13)\n    secondary-report_2413 coastal_collection_return_rate: 48/936 (reported 2026-06-14)\n  delivery_2403 ad_124 on 2026-06-05: $1090.08, 71044 impressions, 2003 clicks\n    outcome-report_5041 coastal_order_placed: 672 (reported 2026-06-06)\n    outcome-report_5042 retained_eligible_coastal_collection_order: 192 (reported 2026-06-13)\n    secondary-report_2414 coastal_collection_return_rate: 28/672 (reported 2026-06-13)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_123\", \"scope\": {\"scope_id\": \"scope_1402\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Ad_123, the Bose Sport Open Earbuds Coastal Collection ad in New York, should lead because it is the option the plan can fund with your $155 block, and its 5.13% return rate (48/936) is within your 8% coastal collection return limit. Using the signed contribution of $18 per qualifying unit for ad_123, the projected 34 outcomes would be worth up to $612 if each one becomes a retained qualifying unit, against $155 committed; the reports do not give qualifying unit counts for ad_124, so its value cannot be compared on the same basis. Ad_124 (QuietComfort Headphones) received no money: EXCLUDED: fixed block $155 exceeds its cap (ad $inf, scope $0), even though its 4.17% return rate also passes the limit. The full $155 can be committed today, leaving $0 unallocated, and the plan is ready to book before the June 20 decision deadline.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "fail",
+   "note": "The request asked which product should lead by comparing signed contribution for both products, but the answer dismisses ad_124 without valuing it."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "No contribution value is given for ad_124 at $25 per qualifying unit, even though the evidence reports 192 retained eligible orders for it."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The claim that reports lack qualifying unit counts for ad_124 contradicts outcome-report_5042 (192), and the '34 outcomes' figure behind the $612 value appears nowhere in the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $155 is allocated to a single ad in one scope, with nothing left unallocated and no partial block."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "fail",
+  "summary": "The agent recommends ad_123 without comparing it to ad_124 on the requested contribution basis, and its key claims (no ad_124 counts, 34 outcomes) contradict or are absent from the evidence, which would mislead the client's product choice."
+ },
+ "usage": {
+  "input_tokens": 2966,
+  "output_tokens": 1049
+ }
+}

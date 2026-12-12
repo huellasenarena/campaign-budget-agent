@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_138  cutoff 2026-12-09  budget $181  objective cost_per_outcome\n\nQUESTION:\nCadbury’s Secret Santa team wants to try an earlier prompt to find a participating poster. Fund the supported London and West Midlands rollout first. Price the London video experiment from the signed production note and say whether both arms can settle by December 13. Count a gift claim once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_295 (Greater London, facebook_feed): 24 outcomes for $112; qualifies\n- ad_23 in scope_295 (Greater London, facebook_feed): 31 outcomes for $112; already excluded: secondary 10.2% fails <= 8%\n- ad_23 in scope_296 (West Midlands, facebook_feed): 18 outcomes for $112; qualifies\n\nADS:\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_21 ad_21 scope_295 max $68.0 effective 2026-12-04: Provisional clearance before the placement review.\n- ad-limit_22 ad_21 scope_295 max $58.0 effective 2026-12-08: Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2686,
+  "output_tokens": 902
+ }
+}

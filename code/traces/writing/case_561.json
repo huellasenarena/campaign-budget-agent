@@ -1,0 +1,41 @@
+{
+ "prompt": "CASE case_561  cutoff 2026-12-19  decision deadline 2026-12-22\nBudget $145. Objective: cost_per_outcome. Success event: fulfilled_featured_multipack_order. Secondary limit: stock_related_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nReview the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.\n\nCAMPAIGN BRIEF:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_67 in Greater London (scope_187, instagram_feed, scope cap $145): spent $641.41 (delivery_614), 98 outcomes (outcome-report_1284), $6.54/outcome; secondary 7.29% (49/672, secondary-report_706) -> FUNDED $145\n- ad_166 in Greater London (scope_187, instagram_feed, scope cap $145): spent $641.41 (delivery_615), 161 outcomes (outcome-report_1286), $3.98/outcome; secondary pending until 2026-12-23 (secondary-report_707) -> EXCLUDED: secondary pending or missing\n- ad_68 in West Midlands (scope_188, instagram_feed, scope cap none): spent $545.16 (delivery_616), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_166: copy \"Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nCOMPLETED A/B TESTS:\n- ab-test_561:\n  arm_01 ad_67 scope_187: spend $641.41, 98 outcomes, primary 6.54, secondary 7.29%. This is the Red Bull control in Greater London. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” The button reads “Learn more”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull control ran on Instagram feed in Greater London on 2026-12-05.\n  arm_02 ad_166 scope_187: spend $641.41, 161 outcomes, primary 3.98, secondary None%. This is the Red Bull treatment in Greater London. Added an opening line to the existing ad copy. The caption opens with “Check participating retailers for the featured multipack before the holidays.” The button reads “Learn more”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull treatment ran on Instagram feed in Greater London on 2026-12-05.\n  better on primary (cost_per_outcome): arm_02 ad_166",
+ "output": {
+  "rationale": "Your question is whether the team can apply the proposed creative edit in Greater London before the next flight. The test favored the new opening line on cost per fulfilled multipack order ($3.98 versus $6.54), but its secondary stock-related cancellation rate is still pending until 2026-12-23, after the cutoff and past the decision deadline, so it cannot be confirmed as within the 8% limit. The funded ad ad_67 passed the limit at 7.29% and took the full $145 scope cap, while ad_166 was excluded because its secondary result was pending at the cutoff. The West Midlands ad ad_68 was excluded because its scope is not eligible and it has no confirmed outcomes, so the $0 unallocated balance reflects that no eligible ad could be funded within the limit.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_561",
+    "varied": [
+     "Opening line added to the existing ad copy in Greater London (arm_02 ad_166 opens with 'Check participating retailers for the featured multipack before the holidays.')"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Instagram feed)",
+     "Delivery dates (2026-12-05)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label ('Learn more')",
+     "Total arm spend ($641.41)"
+    ],
+    "finding": "Primary cost per fulfilled multipack order: arm_01 ad_67 $6.54 (98 outcomes) versus arm_02 ad_166 $3.98 (161 outcomes); better on primary (cost_per_outcome): arm_02 ad_166. Secondary stock-related cancellation rate: arm_01 7.29% (49/672); arm_02 pending until 2026-12-23, so no secondary comparison is available at the cutoff. The test isolates the opening line; credit goes to that copy change, not to any other element."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_166",
+    "element": "headline",
+    "proposed_change": "Lead the caption with the retailer-check line 'Check participating retailers for the featured multipack before the holidays.' before the existing body copy, once the secondary result clears the 8% limit.",
+    "reference": "Check participating retailers for the featured multipack before the holidays.",
+    "reason": "In the completed test this opening line produced 161 fulfilled orders at $3.98 each versus $6.54 for the control, though the secondary limit is still pending.",
+    "source_id": "ab-test_561"
+   }
+  ],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3149,
+  "output_tokens": 827
+ }
+}

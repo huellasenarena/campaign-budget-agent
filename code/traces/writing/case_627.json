@@ -1,0 +1,69 @@
+{
+ "prompt": "CASE case_627  cutoff 2026-11-13  decision deadline 2026-11-16\nBudget $130. Objective: cost_per_outcome. Success event: first_verified_assigned_workflow_after_install. Secondary limit: workflow_verification_failure_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed comparison, and propose a clean next edit that keeps the required screen. Credit the first verified assigned workflow result after installation, once per eligible developer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCAMPAIGN BRIEF:\n# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_202 in Northeast (scope_1377, youtube_in_feed, scope cap $130): spent $419.46 (delivery_2369), 47 outcomes (outcome-report_5240), $8.92/outcome; secondary 8.20% (25/305, secondary-report_2380); ad cap $130 (ad-limit_837) -> EXCLUDED: only 1 placement(s) allowed (written rule)\n- ad_203 in Northeast (scope_1377, youtube_in_feed, scope cap $130): spent $419.46 (delivery_2370), 64 outcomes (outcome-report_5241), $6.55/outcome; secondary 8.16% (24/294, secondary-report_2381); ad cap $130 (ad-limit_838) -> FUNDED $130\n- ad_141 in West Coast (scope_1378, youtube_in_feed, scope cap none): spent $516.3 (delivery_2371), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": 1, \"blocks\": null}\n\nADS:\n- ad_141: copy \"Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo\" CTA \"Download\" media media/github/one-patch-every-repo-1029248403561261.mp4\n- ad_202: copy \"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n- ad_203: copy \"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\" CTA \"Download\" media media/github/automate-release-notes-1123269653856922.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_833 ad_202 scope_1377 max $130.0 capacity None effective 2026-11-10: Preliminary slot spec superseded by the signed handoff. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.\n- ad-limit_837 ad_202 scope_1377 max $130.0 capacity None effective 2026-11-12: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n- ad-limit_835 ad_203 scope_1377 max $130.0 capacity None effective 2026-11-10: Preliminary slot spec superseded by the signed handoff. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.\n- ad-limit_838 ad_203 scope_1377 max $130.0 capacity None effective 2026-11-12: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\n\nCOMPLETED A/B TESTS:\n- ab-test_627:\n  arm_01 ad_202 scope_1377: spend $419.46, 47 outcomes, primary 8.92, secondary 8.2%. The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  arm_02 ad_203 scope_1377: spend $419.46, 64 outcomes, primary 6.55, secondary 8.16%. The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment. Held fixed: Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\n  better on primary (cost_per_outcome): arm_02 ad_203\n  better on secondary (workflow_verification_failure_rate): arm_02 ad_203\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_573 delivery_2369 2.7-3.819s: viewers 6659->5260, 26 CTA clicks\n- video-segment_574 delivery_2369 3.819-5.184s: viewers 5260->4128, 44 CTA clicks\n- video-segment_575 delivery_2369 5.184-6.2s: viewers 4128->3662, 35 CTA clicks\n- video-segment_576 delivery_2370 8.7-9.627s: viewers 7468->5899, 30 CTA clicks\n- video-segment_577 delivery_2370 9.627-10.758s: viewers 5899->4630, 50 CTA clicks\n- video-segment_578 delivery_2370 10.758-11.6s: viewers 4630->4107, 40 CTA clicks",
+ "output": {
+  "rationale": "Ad_203 is funded the full $130 today because it has the lowest cost per outcome ($6.55) and a secondary rate of 8.16%, under the 12% limit. Ad_202 was excluded because only 1 placement is allowed under the written rule, and ad_141 was excluded because its scope is not eligible. No budget is unspent: the plan allocates all $130 and the unallocated amount is $0. The served cut must show the generated draft with its Highlights section visible to meet the signed handoff in ad-limit_838 (effective 2026-11-12); the earlier 2026-11-10 spec is superseded, and a setup modal does not count. The reports as of the 2026-11-13 cutoff show no pending result, so nothing outstanding can change today's booking. The $130 budget is the amount committed in this plan.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_627",
+    "varied": [
+     "ad_202 (arm_01) vs ad_203 (arm_02) presentation, per the planned comparison"
+    ],
+    "held_fixed": [
+     "eligible randomized audience",
+     "placement",
+     "delivery dates and qualifying cohort",
+     "offer and destination",
+     "copy, CTA and media file as listed in the catalog"
+    ],
+    "finding": "Arm_02 (ad_203) is better on primary cost per outcome: $6.55 vs $8.92 (64 vs 47 outcomes on $419.46 each). Arm_02 is also better on secondary workflow verification failure rate: 8.16% vs 8.20%. The catalog lists identical copy, CTA and media for both ads, so this test does not isolate a specific creative element."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_203",
+    "element": "output-verification frame",
+    "proposed_change": "Bring the generated draft with its Highlights section on screen inside this window, keeping the same media file, caption and CTA.",
+    "reference": "00:09-00:11",
+    "reason": "This window drew the most CTA clicks (50) in the ad_203 delivery, and the signed handoff requires the Highlights section to be visible.",
+    "source_id": "video-segment_577"
+   },
+   {
+    "ad_variant_id": "ad_203",
+    "element": "video opening",
+    "proposed_change": "Shorten the lead-in before the output-verification frame so the viewer reaches the generated draft sooner.",
+    "reference": "00:08-00:10",
+    "reason": "This window had the largest viewer loss in the ad_203 delivery (7468 to 5899), so a faster path to the required output screen may keep more viewers.",
+    "source_id": "video-segment_576"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_203 current cut (Highlights visible in the 00:09-00:11 window)",
+     "ad_203 edited cut (Highlights frame moved earlier, shorter lead-in)"
+    ],
+    "varied": [
+     "timing of the Highlights output-verification frame and length of the lead-in"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "youtube_in_feed placement",
+     "delivery dates",
+     "offer",
+     "destination",
+     "CTA",
+     "cue",
+     "copy",
+     "media file apart from the edit"
+    ],
+    "decision_rule": "Primary metric is cost per first verified workflow, lower is better. The edited arm wins only if its workflow verification failure rate stays at or below 12% (the secondary limit); otherwise keep the current cut.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4201,
+  "output_tokens": 3440
+ }
+}

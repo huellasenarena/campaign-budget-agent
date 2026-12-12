@@ -1,0 +1,33 @@
+{
+ "prompt": "CASE case_404  cutoff 2026-12-16  decision deadline 2026-12-19\nBudget $145. Objective: cost_per_outcome. Success event: fulfilled_featured_multipack_order. Secondary limit: stock_related_cancellation_rate <= 8%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nHow should we split $145 across the two approved markets for fulfilled featured multipack orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should retailer availability appear before the festive montage?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each paid order for the featured multipack once it is fulfilled.\n\nCAMPAIGN BRIEF:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_67 in Greater London (scope_1427, instagram_feed, scope cap $145): spent $1137.92 (delivery_2433), 168 outcomes (outcome-report_5102), $6.77/outcome; secondary 5.33% (32/600, secondary-report_2444); ad cap $87 (ad-limit_578) -> FUNDED $87 (funded only up to its cap ($87))\n- ad_70 in Greater London (scope_1427, instagram_feed, scope cap $145): spent $1137.92 (delivery_2435), 232 outcomes (outcome-report_5106), $4.90/outcome; secondary 13.04% (120/920, secondary-report_2446) -> EXCLUDED: secondary 13.0% fails <= 8%\n- ad_68 in West Midlands (scope_1428, instagram_feed, scope cap $145): spent $1137.92 (delivery_2434), 112 outcomes (outcome-report_5104), $10.16/outcome; secondary 4.88% (32/656, secondary-report_2445); ad cap $83 (ad-limit_579) -> FUNDED $58\nUnallocated: $0\n\nADS:\n- ad_67: copy \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\n- ad_68: copy \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n- ad_70: copy \"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_577 ad_67 scope_1427 max $67.0 capacity None effective 2026-12-09: Earlier provisional allocation limit.\n- ad-limit_578 ad_67 scope_1427 max $87.0 capacity None effective 2026-12-15: Current signed spend clearance for this placement.\n- ad-limit_580 ad_67 scope_1427 max $145.0 capacity None effective 2026-12-20: Next allocation window after the current booking closes.\n- ad-limit_579 ad_68 scope_1428 max $83.0 capacity None effective 2026-12-15: Current signed spend clearance for this placement.",
+ "output": {
+  "rationale": "Your $145 is split $87 to Greater London for ad_67 and $58 to the West Midlands for ad_68, so the full budget is committed with nothing unallocated. London's $87 is set by the current signed clearance (ad-limit_578, effective 2026-12-15), and the West Midlands receives the $58 that remains under the $145 scope cap rather than its $83 clearance. ad_70 in Greater London received no money because it was EXCLUDED: its secondary stock-related cancellation rate of 13.0% fails the 8% limit, even though its $4.90 cost per outcome was the lowest. ad_67 and ad_68 both passed the secondary limit, so they are not the only passing ads. The retailer-availability-before-montage comparison is awaiting approval and cannot change today's spend, because a pending result cannot alter today's booking and the next allocation window (ad-limit_580) opens on 2026-12-20, after the 2026-12-19 decision deadline.",
+  "completed_test_findings": [],
+  "creative_recommendations": [],
+  "proposed_tests": [
+   {
+    "arms": [
+     "Current ad_67 creative with festive montage first",
+     "Variant with retailer availability line placed before the festive montage"
+    ],
+    "varied": [
+     "Order of retailer availability line versus festive montage"
+    ],
+    "held_fixed": [
+     "Greater London scope_1427",
+     "instagram_feed placement",
+     "Learn more CTA",
+     "Budget cap $87 under ad-limit_578",
+     "Video asset media/red-bull/festive-plans-1-1141689365129194.mp4"
+    ],
+    "decision_rule": "Run only after approval and after the decision deadline if needed; adopt the variant only if its cost per fulfilled featured multipack order is lower than the current arm's and its stock_related_cancellation_rate stays at or below 8%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3170,
+  "output_tokens": 1858
+ }
+}

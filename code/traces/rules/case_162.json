@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_162  cutoff 2026-04-24  budget $155  objective cost_per_outcome\n\nQUESTION:\nThe Renault client is opening a Greater London consideration slot. Use its signed creative and destination conditions to decide which existing unit to reserve. Say what the caption and button need to retain. Credit an eligible business once it attends a Kangoo E-Tech drive in the featured trim.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_75 in scope_1146 (Greater London, google_display): 72 outcomes for $455.64; qualifies\n- ad_76 in scope_1146 (Greater London, google_display): 72 outcomes for $455.64; qualifies\n\nADS:\n- ad_169: copy \"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"See Details\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_75: copy \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\" CTA \"Learn More\" media media/renault/discover-kangoo-28046608111677272.jpg\n- ad_76: copy \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\" CTA \"Book Now\" media media/renault/kangoo-electric-test-drive-958576530566999.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_685 ad_75 scope_1146 max $155.0 effective 2026-04-20: The provisional layout was for the direct dealer calendar with an E-Tech artwork label.\n- ad-limit_686 ad_75 scope_1146 max $155.0 effective 2026-04-23: The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.\n- ad-limit_688 ad_76 scope_1146 max $155.0 effective 2026-04-20: The provisional layout was for the direct dealer calendar with an E-Tech artwork label.\n- ad-limit_689 ad_76 scope_1146 max $155.0 effective 2026-04-23: Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_1146",
+    "reason": "The consideration page requires the Learn More CTA; ad_76 uses Book Now.",
+    "source": "ad-limit_689"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2854,
+  "output_tokens": 894
+ }
+}

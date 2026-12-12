@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_436 (cutoff 2026-12-17, decision deadline 2026-12-20)\nBudget $145; objective cost_per_outcome; success event fulfilled_featured_multipack_order; limit stock_related_cancellation_rate <= 8%\nQuestion: Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.\n\nBrief:\n# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\nEVIDENCE AT CUTOFF:\nScope scope_919: Greater London, youtube_in_feed, Grocery shoppers who opened the retailer finder for a festive pack, cap $15\n  delivery_1720 ad_67 on 2026-11-08: $1344.72, 137419 impressions, 2402 clicks\n    outcome-report_3614 retailer_order_started: 738 (reported 2026-11-09)\n    outcome-report_3615 fulfilled_featured_multipack_order: 234 (reported 2026-11-13)\n    secondary-report_1789 stock_related_cancellation_rate: 41/738 (reported 2026-11-12)\n  ad-limit_340 ad_67: max $145.0, capacity None, effective 2026-12-11: Provisional allocation before review of featured multipacks in the local fulfillment window.\n  ad-limit_341 ad_67: max $0.0, capacity 0, effective 2026-12-16: Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.\n  ad-limit_342 ad_67: max $145.0, capacity None, effective 2026-12-21: Next release for featured multipacks in the local fulfillment window.\nScope scope_920: West Midlands, youtube_in_feed, Grocery shoppers who opened the retailer finder for a festive pack, cap none\n  delivery_1721 ad_68 on 2026-11-08: $1344.72, 122242 impressions, 4086 clicks\n    outcome-report_3616 retailer_order_started: 819 (reported 2026-11-09)\n    outcome-report_3617 fulfilled_featured_multipack_order: 156 (reported 2026-11-13)\n    secondary-report_1790 stock_related_cancellation_rate: 52/819 (reported 2026-11-12)\n  ad-limit_343 ad_68: max $72.0, capacity None, effective 2026-12-16: Approved local backup capacity.\nAd ad_67: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-1-1141689365129194.mp4\nAd ad_68: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" CTA \"Learn more\" media media/red-bull/festive-plans-2-4732549503647523.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_68\", \"scope\": {\"scope_id\": \"scope_920\"}, \"allocation_usd\": 72}]\nunallocated_budget_usd: 73\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can actually be used for fulfilled featured multipack orders before the next operating cutoff, so the answer is $72 for the West Midlands ad (ad_68), which is the only amount the plan can commit today. Greater London's ad_67 got no money because its ad limit note (ad-limit_341) set availability to $0 effective 2026-12-16 and states that availability is local and cannot be transferred. The $145 release listed for 2026-12-21 (ad-limit_342) is after today's cutoff, so it cannot be booked now, and the pending result cannot change today's booking. The client asked to count each paid order for the featured multipack once it is fulfilled, and the plan's ranking is based on that: ad_68 has a cost of $8.62 per outcome and a secondary cancellation rate of 6.35%, which is within the 8% limit. The $73 that remains unallocated stays unspent because no other ad has eligible capacity today under the written rules.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which spend is usable before the cutoff, identifies the West Midlands amount, and explains why the Greater London and 2026-12-21 releases cannot be used."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for the additional usable spend and the fulfilled-order counting basis, and the answer gives the $72 figure and references the fulfilled-order outcome; no other explicit items are requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_68's cost is $8.62 per outcome, but $1344.72 over 156 fulfilled orders is about $8.62 only if the full spend is attributed; the stated 6.35% cancellation rate is wrong since 52/819 is about 6.35% (correct), yet the rationale also claims 'no other ad has eligible capacity today' while ad_67 has a pending $145 limit effective 2026-12-11 that was superseded, so the exclusion reasoning is partly unsupported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan respects the rule that the 2026-12-21 release cannot be booked before the cutoff and that local availability cannot be transferred from Greater London."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this case."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan answers the question with a $72 West Midlands allocation and respects the written availability and timing limits, but the rationale's cost-per-outcome and ad_67 eligibility reasoning is only partly supported by the evidence, so the claims need tightening."
+ },
+ "usage": {
+  "input_tokens": 3113,
+  "output_tokens": 554
+ }
+}

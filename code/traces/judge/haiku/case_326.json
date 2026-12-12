@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_326 (cutoff 2026-04-09, decision deadline 2026-04-12)\nBudget $135; objective cost_per_outcome; success event first_confirmed_two_channel_cross_post; limit two_channel_publication_failure_rate <= 12%\nQuestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nBrief:\n# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1241: US Pacific, workspace_prompt, Teams checking the preview before publishing to both channels; ads that ran there: ad_59 (delivery_2183, $228.54)\nScope scope_1240: US Eastern, workspace_prompt, Teams checking the preview before publishing to both channels, cap $135\n  delivery_2181 ad_58 on 2026-02-11: $216.54, 20925 impressions, 419 clicks\n    outcome-report_4581 announcement_scheduled: 186 (reported 2026-02-13)\n    outcome-report_4582 first_confirmed_two_channel_cross_post: 45 (reported 2026-02-14)\n    secondary-report_2218 two_channel_publication_failure_rate: 18/186 (reported 2026-02-15)\n  delivery_2182 ad_61 on 2026-02-11: $216.54, 23223 impressions, 351 clicks\n    outcome-report_4583 announcement_scheduled: 183 (reported 2026-02-13)\n    outcome-report_4584 first_confirmed_two_channel_cross_post: 45 (reported 2026-02-14)\n    secondary-report_2219 two_channel_publication_failure_rate: 15/183 (reported 2026-02-15)\nAd ad_58: \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none\nAd ad_59: \"Schedule a test post\nOpen on the calendar\nScheduling checklist\" CTA \"Schedule a test post\" media none\nAd ad_61: \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_61\", \"scope\": {\"scope_id\": \"scope_1240\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Only ad_61 is funded, with $135 spent under the US Eastern scope cap, because it is the one creative that uses scheduled-post preview wording together with a checklist, which the placement review requires. It delivered 45 confirmed outcomes at $4.81 each and a 8.20% two-channel publication failure rate, within the 12% limit. Keep the visible copy on the scheduled post preview and the scheduling checklist, and yes, the instruction should point to the preview and both publishing statuses so that a workspace counts only once its first announcement is confirmed live on both assigned channels. ad_58 was excluded because its copy has neither the preview wording nor a checklist, despite matching outcomes and a similar cost per outcome, and it also breached the limit at 9.68%... wait, it was within the limit; it was excluded for the written placement rule only. ad_59 was excluded because its US Pacific scope is not eligible, and it has no confirmed outcomes and no secondary reading, and it also lacks the preview wording. The full $135 scope cap is committed, so $0 is unallocated and no further budget is spent. The pending result cannot change today's booking because the decision deadline is 2026-04-12 and no confirmed outcome is available yet to reallocate.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale names the single fundable ad, ad_61, states what copy to keep visible, and confirms that the instruction should point to the preview and both publishing statuses."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the ad choice, the visible copy, the instruction wording and the outcome and failure figures the request asked for."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cited figures check out: ad_61 is $216.54 over 45 outcomes (about $4.81), its failure rate is 15/183 (8.20%), and ad_58's 18/186 is 9.68%, within the limit; the rationale's stray 'wait' self-correction is confusing but its final statement is accurate."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "Only ad_61 is booked, at $135 under the scope_1240 cap, and it is the only ad using the required scheduled-post preview wording with a checklist."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent picks the correct ad, respects the placement rule and cap, and its figures check out. The one minor problem is that it says ad_59 has no confirmed outcomes when its results are simply not listed, and the rationale contains a messy mid-sentence correction."
+ },
+ "usage": {
+  "input_tokens": 3048,
+  "output_tokens": 1215
+ }
+}

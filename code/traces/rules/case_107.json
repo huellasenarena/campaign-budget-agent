@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_107  cutoff 2026-03-27  budget $160  objective cost_per_outcome\n\nQUESTION:\nSamsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_41 in scope_160 (California, facebook_feed): 80 outcomes for $582.48; qualifies\n- ad_156 in scope_160 (California, facebook_feed): 40 outcomes for $349.44; qualifies\n- ad_156 in scope_160 (California, facebook_feed): 128 outcomes for $233.04; qualifies\n\nADS:\n- ad_156: copy \"See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_41: copy \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\n- ad_42: copy \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2504,
+  "output_tokens": 435
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_02  cutoff 2026-01-17  budget $171  objective cost_per_outcome\n\nQUESTION:\nAn IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_05 in scope_40 (Chicago, facebook_feed): 20 outcomes for $72; already excluded: secondary 20.0% fails <= 8%\n- ad_04 in scope_40 (Chicago, facebook_feed): 19 outcomes for $75; qualifies\n- ad_02 in scope_40 (Chicago, facebook_feed): 16 outcomes for $82; already excluded: secondary pending or missing\n- ad_01 in scope_40 (Chicago, facebook_feed): 13 outcomes for $62; qualifies\n- ad_03 in scope_40 (Chicago, facebook_feed): 10 outcomes for $58; already excluded: secondary 9.1% fails <= 8%\n- ad_02 in scope_54 (New York City, facebook_feed): 21 outcomes for $68; already excluded: secondary 19.2% fails <= 8%\n- ad_05 in scope_54 (New York City, facebook_feed): 19 outcomes for $52; qualifies\n- ad_04 in scope_54 (New York City, facebook_feed): 16 outcomes for $82; already excluded: secondary pending or missing\n- ad_03 in scope_54 (New York City, facebook_feed): 13 outcomes for $65; qualifies\n- ad_01 in scope_54 (New York City, facebook_feed): 8 outcomes for $79; already excluded: secondary 11.1% fails <= 8%\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_02: copy \"Get your free kit Safer homes start here\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_03: copy \"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg\n- ad_04: copy \"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-dresser-1642332730796213.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3019,
+  "output_tokens": 407
+ }
+}

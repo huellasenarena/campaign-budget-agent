@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_448 (cutoff 2026-10-18, decision deadline 2026-10-22)\nBudget $130; objective cost_per_outcome; success event fulfilled_first_app_order_from_new_install; limit seven_day_uninstall_rate <= 10%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2255 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nBrief:\n# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1291: Colorado, facebook_feed, PUMA app users who have yet to place their first order; ads that ran there: ad_97 (delivery_2255, $777.2)\n  scope_1293: Texas, facebook_feed, PUMA app users who have yet to place their first order; ads that ran there: ad_98 (delivery_2254, $969.2)\nScope scope_1292: Colorado, facebook_feed, PUMA app users who have yet to place their first order, cap $130\n  delivery_2252 ad_97 on 2026-10-07: $822.9, 71260 impressions, 1550 clicks\n    outcome-report_4738 outbound_click: 1550 (reported 2026-10-08)\n    outcome-report_4732 attributed_new_app_install: 470 (reported 2026-10-09)\n    outcome-report_4733 fulfilled_first_app_order_from_new_install: 140 (reported 2026-10-11)\n    secondary-report_2278 seven_day_uninstall_rate: 40/470 (reported 2026-10-15)\n  delivery_2253 ad_98 on 2026-10-07: $822.9, 47917 impressions, 931 clicks\n    outcome-report_4734 attributed_new_app_install: 357 (reported 2026-10-09)\n    outcome-report_4735 fulfilled_first_app_order_from_new_install: 100 (reported 2026-10-11)\n    secondary-report_2279 seven_day_uninstall_rate: 28/357 (reported 2026-10-17)\nAd ad_97: \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\nAd ad_98: \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_97\", \"scope\": {\"scope_id\": \"scope_1292\"}, \"allocation_usd\": 130}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: [{\"ad_variant_id\": \"ad_97\", \"element\": \"headline\", \"proposed_change\": \"Keep the early-access drops framing and test a version that names the first-order step more directly, to see if it holds cost per outcome at or below the current $5.88 while staying within the uninstall limit.\", \"reference\": \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\", \"reason\": \"ad_97 produced the lowest cost per outcome among the scoped ads, so its early-access copy is the strongest current message to build on.\", \"source_id\": \"outcome-report_4733\"}]\ncomparisons_json: []\nrationale: Your question asks whether the past campaign report is a usable benchmark, which breakdown matters, where to spend for fulfilled first app orders, and what blocks each option. The only evidence in this review is the current case delivery, outcome, and secondary reports, so I can't confirm the past report's numbers as a benchmark here. The breakdown that matters is scope, because only the Colorado scope capped at $130 (scope_1292) qualified for funding. The Colorado scope with no cap (scope_1291) and the Texas scope (scope_1293) were excluded because their scope was not eligible, which blocks them from this plan. The full $130 goes to ad_97 in Colorado (scope_1292), which delivered 140 outcomes at $5.88 each with an 8.51% seven-day uninstall rate, within the 10% limit, so $130 can be committed today before the 2026-10-22 deadline. ad_98 in Colorado (scope_1292) was not funded because the budget was used up by ads with a better cost per outcome, even though its uninstall rate of 7.84% was also within the limit. No budget is unspent, since the full $130 is allocated.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale says the past report cannot be confirmed as a benchmark from the current evidence and gives a scope-based spending decision for fulfilled first app orders, which is what was asked."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request says to use delivery_2255 as the reference extract, but the answer never mentions it, and delivery_2255 sits in the ineligible scope_1291 that the answer should have flagged."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost per outcome ($5.88 for ad_97 in scope_1292), the uninstall rates (8.51% and 7.84%), and the scope eligibility statements match the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $130 allocation stays within the scope_1292 cap, the uninstall limit is respected, and the plan is committed before the 2026-10-22 deadline."
+  },
+  "test_design": {
+   "verdict": "pass",
+   "note": "The proposed headline test varies one element against the current copy and states a decision rule using cost per outcome and the uninstall limit, though it gives no cost or timing for the test."
+  },
+  "overall": "minor_issues",
+  "summary": "The spending decision and benchmark caveat are sound and the figures check out, but the answer ignores the requested delivery_2255 reference extract and loosely credits ad_97's early-access copy as the cause of its performance even though copy and creative were not isolated."
+ },
+ "usage": {
+  "input_tokens": 3283,
+  "output_tokens": 2168
+ }
+}

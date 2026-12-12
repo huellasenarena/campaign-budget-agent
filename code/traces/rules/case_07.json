@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_07  cutoff 2026-03-10  budget $200  objective cost_per_outcome\n\nQUESTION:\nThe AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_29 in scope_48 (Houston, facebook_feed): 14 outcomes for $73; already excluded: secondary 17.6% fails <= 14%\n- ad_28 in scope_48 (Houston, facebook_feed): 13 outcomes for $73; qualifies\n- ad_31 in scope_48 (Houston, facebook_feed): 10 outcomes for $70; already excluded: secondary pending or missing\n- ad_30 in scope_48 (Houston, facebook_feed): 5 outcomes for $62; already excluded: secondary 16.7% fails <= 14%\n- ad_28 in scope_92 (Dallas–Fort Worth, facebook_feed): 14 outcomes for $66; already excluded: secondary 17.6% fails <= 14%\n- ad_31 in scope_92 (Dallas–Fort Worth, facebook_feed): 13 outcomes for $66; qualifies\n- ad_29 in scope_92 (Dallas–Fort Worth, facebook_feed): 8 outcomes for $73; already excluded: secondary pending or missing\n- ad_30 in scope_92 (Dallas–Fort Worth, facebook_feed): 7 outcomes for $69; qualifies\n\nADS:\n- ad_28: copy \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_29: copy \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n- ad_30: copy \"Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4\n- ad_31: copy \"Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2929,
+  "output_tokens": 359
+ }
+}

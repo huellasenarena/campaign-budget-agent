@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_255  cutoff 2026-04-10  budget $135  objective cost_per_outcome\n\nQUESTION:\nWhere would the next spend be backed by the most efficient qualified delivery for first verified two-channel cross-posts? Explain which breakdown matters. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_798 (US Eastern, dashboard_before_channel_connection): 40 outcomes for $256.68; qualifies\n- ad_61 in scope_798 (US Eastern, dashboard_before_channel_connection): 92 outcomes for $256.68; qualifies\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2285,
+  "output_tokens": 385
+ }
+}

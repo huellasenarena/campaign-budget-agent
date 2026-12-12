@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_14  cutoff 2026-04-01  budget $160  objective cost_per_outcome\n\nQUESTION:\nFanout's onboarding team sees a high number of scheduled announcements and wants to boost the prompts. Find the Pacific promo with the most confirmed two-channel publishes and check whether it qualifies. Reserve the new inventory for the prompts that actually clear the publication floor in the Eastern and Pacific audiences. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_58 in scope_14 (US Eastern, workspace_prompt): 19 outcomes for $55; already excluded: secondary 82.6% fails >= 89%\n- ad_60 in scope_14 (US Eastern, workspace_prompt): 16 outcomes for $69; qualifies\n- ad_59 in scope_14 (US Eastern, workspace_prompt): 12 outcomes for $51; already excluded: secondary pending or missing\n- ad_62 in scope_14 (US Eastern, workspace_prompt): 9 outcomes for $55; qualifies\n- ad_61 in scope_14 (US Eastern, workspace_prompt): 7 outcomes for $54; already excluded: secondary 87.5% fails >= 89%\n- ad_58 in scope_57 (US Pacific, workspace_prompt): 20 outcomes for $62; already excluded: secondary 80.0% fails >= 89%\n- ad_59 in scope_57 (US Pacific, workspace_prompt): 17 outcomes for $73; qualifies\n- ad_62 in scope_57 (US Pacific, workspace_prompt): 14 outcomes for $79; already excluded: secondary pending or missing\n- ad_60 in scope_57 (US Pacific, workspace_prompt): 11 outcomes for $77; qualifies\n- ad_61 in scope_57 (US Pacific, workspace_prompt): 7 outcomes for $62; already excluded: secondary 87.5% fails >= 89%\n\nADS:\n- ad_58: copy \"Schedule a test post\nOpen on the calendar\" CTA \"Schedule a test post\" media none (text only)\n- ad_59: copy \"Schedule a test post\nOpen on the calendar\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n- ad_60: copy \"Schedule a test post\nOpen on the scheduled post preview\" CTA \"Schedule a test post\" media none (text only)\n- ad_61: copy \"Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\" CTA \"Schedule a test post\" media none (text only)\n- ad_62: copy \"Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\" CTA \"Schedule a test post\" media none (text only)",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2916,
+  "output_tokens": 305
+ }
+}

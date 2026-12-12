@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_199 (cutoff 2026-12-18, decision deadline 2026-12-21)\nBudget $125; objective net_value; success event retained_eligible_playset_order; limit late_gift_delivery_rate <= 8%; value per outcome $26.0, incentive $0\nQuestion: The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\nBrief:\n# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\n\n- **Campaign ID** `campaign_11`\n\n## What the campaign is about\n\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 440.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_420: Toronto, instagram_feed, Parents and relatives checking store stock for the holiday; ads that ran there: ad_50 (delivery_954, $909.5)\nScope scope_419: Northeast, instagram_feed, Parents and relatives checking store stock for the holiday, cap $125\n  delivery_952 ad_50 on 2026-12-05: $909.5, 76888 impressions, 2322 clicks\n    outcome-report_1944 playset_order_placed: 786 (reported 2026-12-07)\n    outcome-report_1945 retained_eligible_playset_order: 260 (reported 2026-12-12)\n    outcome-report_1948 retained_eligible_playset_order: 160 (reported 2026-12-15)\n    secondary-report_1021 late_gift_delivery_rate: 42/786 (reported 2026-12-09)\n  delivery_953 ad_51 on 2026-12-05: $909.5, 75221 impressions, 2032 clicks\n    outcome-report_1946 playset_order_placed: 675 (reported 2026-12-07)\n    outcome-report_1947 retained_eligible_playset_order: 200 (reported 2026-12-12)\n    secondary-report_1022 late_gift_delivery_rate: 36/675 (reported 2026-12-09)\nAd ad_50: \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\" CTA \"Shop now\" media media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\nAd ad_51: \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\" CTA \"Shop Now\" media media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_51\", \"scope\": {\"scope_id\": \"scope_419\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Your goal is net value from retained, eligible playset orders, so the breakdown that matters is paid, fulfilled orders kept through the return window, not carts or raw order counts; that is why the plan's cost per outcome uses that definition. The full $125 goes to ad_51 in Northeast, which delivered $4.55 per outcome across 200 outcomes and a 5.33% late-gift rate, under your 8% limit. ad_50 in Northeast was not funded because the budget was used up by ads with a better primary metric, even though its 5.34% late-gift rate was also under the limit. ad_50 in Toronto was excluded because its scope is not eligible, and it has no confirmed outcomes. No budget is unspent, since the full $125 is allocated. The plan does not explain the cart-versus-order gap itself, because no cart data was provided, so I cannot say why carts and final results differ.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale addresses where the $125 goes and states the paid, fulfilled, retained-order definition, though it leaves the cart-versus-order question open."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The client asked why carts, orders placed, and final retained results disagree, but the answer says it cannot explain the gap, even though the evidence (786 placed versus 160 retained for ad_50, 675 versus 200 for ad_51) allowed at least a partial explanation from returns and non-retention."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out: $909.5/200 is about $4.55, 36/675 is 5.33%, 42/786 is 5.34%, and the claim that ad_51 beat ad_50 on the primary metric is consistent with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $125 goes to one eligible scope, which respects the $125 cap and the single-allocation limit, and no ineligible Toronto scope is funded."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so no test design is required."
+  },
+  "overall": "minor_issues",
+  "summary": "The allocation to ad_51 in Northeast is well supported and the cap is respected, but the answer declines to explain the cart and order versus retained-result gap that the client explicitly asked about, despite evidence that partly explains it."
+ },
+ "usage": {
+  "input_tokens": 3007,
+  "output_tokens": 1329
+ }
+}

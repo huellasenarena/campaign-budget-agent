@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_288  cutoff 2026-03-15  budget $145  objective cost_per_outcome\n\nQUESTION:\nA past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_28 in scope_1220 (Dallas–Fort Worth, facebook_feed): 105 outcomes for $566.5; qualifies\n- ad_29 in scope_1220 (Dallas–Fort Worth, facebook_feed): 85 outcomes for $566.5; qualifies\n\nADS:\n- ad_28: copy \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\" CTA \"Shop Now\" media media/att/bring-your-phone-still-1448495016928983.jpg\n- ad_29: copy \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\" CTA \"Learn More\" media media/att/bring-your-phone-video-1001434886017838.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2388,
+  "output_tokens": 378
+ }
+}

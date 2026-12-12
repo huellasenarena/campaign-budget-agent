@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_551 (cutoff 2026-10-10, decision deadline 2026-10-13)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: Which creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_614: West Coast, linkedin_feed, Developers reviewing how to run the starter repo tests; ads that ran there: ad_135 (delivery_1250, $384.66)\nScope scope_613: Northeast, linkedin_feed, Developers reviewing how to run the starter repo tests, cap $125\n  delivery_1248 ad_135 on 2026-09-26: $307.74, 15599 impressions, 628 clicks\n    outcome-report_2617 starter_review_opened: 250 (reported 2026-09-28)\n    outcome-report_2618 first_submitted_review_of_passing_agent_change: 66 (reported 2026-09-30)\n    secondary-report_1317 first_exercise_test_failure_rate: 26/200 (reported 2026-10-01)\n  delivery_1249 ad_136 on 2026-09-26: $307.74, 21788 impressions, 709 clicks\n    outcome-report_2619 starter_review_opened: 267 (reported 2026-09-27)\n    outcome-report_2620 first_submitted_review_of_passing_agent_change: 51 (reported 2026-09-30)\n    secondary-report_1318 first_exercise_test_failure_rate: 26/260 (reported 2026-10-01)\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_136\", \"scope\": {\"scope_id\": \"scope_613\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The next $125 goes to ad_136 in the Northeast scope on LinkedIn feed, which is the only ad-and-scope combination that cleared the 12% first exercise test failure limit, with a 10.00% rate (26 of 260). Ad_136 cost $6.03 per first submitted review of a passing agent change, which is higher than ad_135's $4.66, but ad_135 was excluded because its 13.0% failure rate (26 of 200) is above the 12% cap, so its lower cost cannot be used. The West Coast placement of ad_135 was excluded because that scope is not eligible, and it has no confirmed reviews or secondary-metric data. The Northeast scope is the breakdown that matters here because it is the only eligible scope with passing secondary data. The full $125 is committed, so no budget is left unspent, and no written rules changed the result.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly identifies which creative earns the next $125 under the cost-per-review objective and the 12% failure-rate cap."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for an allocation of the $125, and the answer provides one."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The stated rates (26/260 = 10.00%, 26/200 = 13.0%) and costs ($6.03 vs $4.66 per review) match the evidence, and the West Coast exclusion is correctly tied to the ineligible scope."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan funds only the eligible Northeast scope, excludes the ineligible West Coast scope, and respects the 12% failure-rate cap."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly allocates the full $125 to ad_136 in the eligible Northeast scope, since ad_135 breaches the 12% failure cap; all figures and constraints check out."
+ },
+ "usage": {
+  "input_tokens": 2912,
+  "output_tokens": 1070
+ }
+}

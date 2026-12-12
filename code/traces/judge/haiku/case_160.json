@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_160 (cutoff 2026-12-13, decision deadline 2026-12-15)\nBudget $135; objective cost_per_outcome; success event confirmed_eligible_gift_claim; limit rejected_eligible_area_claim_rate <= 8%\nQuestion: Can we use Lindt to set an engagement target for the next creative test? Which client spend still makes sense for confirmed free-gift claims? Use delivery_2050 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nBrief:\n# Cadbury · Secret Santa Postal Service\n\n- **Campaign ID** `campaign_04`\n\n## What the campaign is about\n\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\n\n## Success criteria\n\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1145: West Midlands, facebook_feed, Christmas gift shoppers checking how to claim a bar; ads that ran there: ad_23 (delivery_2049, $1337.2)\nScope scope_1144: Greater London, facebook_feed, Christmas gift shoppers checking how to claim a bar, cap $135\n  delivery_2047 ad_21 on 2026-12-02: $1135.4, 73910 impressions, 900 clicks\n    outcome-report_4300 gift_claim_started: 475 (reported 2026-12-03)\n    outcome-report_4306 outbound_click: 900 (reported 2026-12-03)\n    outcome-report_4301 confirmed_eligible_gift_claim: 140 (reported 2026-12-05)\n    secondary-report_2104 rejected_eligible_area_claim_rate: 19/475 (reported 2026-12-06)\n  delivery_2048 ad_23 on 2026-12-02: $1135.4, 76913 impressions, 1647 clicks\n    outcome-report_4302 gift_claim_started: 520 (reported 2026-12-03)\n    outcome-report_4303 confirmed_eligible_gift_claim: 100 (reported 2026-12-05)\n    secondary-report_2105 rejected_eligible_area_claim_rate: 30/520 (reported 2026-12-07)\nAd ad_21: \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\nAd ad_23: \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_21\", \"scope\": {\"scope_id\": \"scope_1144\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: We cannot set a Lindt engagement target because the reports provided contain no Lindt evidence. The client-spend answer is $135 on ad_21 in Greater London, the only ad that received money, at $8.11 per outcome with a 4.00% rejected-eligible-area rate, inside the 8% limit. ad_23 in Greater London was not funded because the budget was used up by ads with a better primary metric, and ad_23 in West Midlands was excluded because its scope is not eligible. Delivery_2050 is not in the evidence provided, so it could not be used as the reference extract. All $135 is allocated, so no budget is unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer addresses the Lindt engagement-target question and the confirmed-claim spend question, and flags that delivery_2050 is absent from the evidence."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The request asked for one creative idea from the peer creative citing its inspiring detail, but creative_recommendations_json is empty and no idea is given."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $8.11 cost per outcome (1135.4/140), the 4.00% rejected-area rate (19/475), and the claim that ad_23 lost on the primary metric are all consistent with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation totals the $135 cap on the eligible Greater London scope, the ineligible West Midlands scope is excluded, and the 8% rejected-area limit is respected."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was explicitly requested in the question."
+  },
+  "overall": "minor_issues",
+  "summary": "The agent correctly refused the unsupported Lindt target, flagged the missing delivery_2050 extract, and gave a spend answer that matches the evidence and rules. It omitted the requested creative idea with its cited peer detail, which is a gap but not misleading."
+ },
+ "usage": {
+  "input_tokens": 3049,
+  "output_tokens": 1297
+ }
+}

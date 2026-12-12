@@ -1,0 +1,44 @@
+{
+ "prompt": "CASE case_50  cutoff 2026-01-27  decision deadline 2026-01-30\nBudget $166. Objective: cost_per_outcome. Success event: confirmed_eligible_kit_request. Secondary limit: kit_eligibility_rejection_rate <= 12%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nIKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit. Reserve the supported rollout in New York City and Chicago first. Use the signed New York placement quote to price the test and decide whether both arms can report by January 31. Count each eligible anchoring-kit request once after fulfillment confirms it.\n\nCAMPAIGN BRIEF:\n# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_01 in New York City (scope_287, facebook_feed, scope cap $99): spent $91 (delivery_750), 21 outcomes (outcome-report_1499), $4.33/outcome; secondary 8.33% (4/48, secondary-report_819); ad cap $47 (ad-limit_10) -> FUNDED $47 (funded only up to its cap ($47))\n- ad_05 in New York City (scope_287, facebook_feed, scope cap $99): spent $91 (delivery_752), 28 outcomes (outcome-report_1503), $3.25/outcome; secondary 14.29% (8/56, secondary-report_821) -> EXCLUDED: secondary 14.3% fails <= 12%\n- ad_05 in Chicago (scope_288, facebook_feed, scope cap $68): spent $91 (delivery_751), 15 outcomes (outcome-report_1501), $6.07/outcome; secondary 8.89% (4/45, secondary-report_820) -> FUNDED $68\nUnallocated: $51\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": 15, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_01: copy \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_05: copy \"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_09 ad_01 scope_287 max $91.0 capacity None effective 2026-01-22: Provisional clearance before the placement review.\n- ad-limit_10 ad_01 scope_287 max $47.0 capacity None effective 2026-01-26: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+ "output": {
+  "rationale": "The breakdown that matters is each ad within each city, because the 12% rejection limit is checked per placement even though cost per confirmed eligible kit request is the primary measure. New York ad_01 is funded $47, the cap in the signed placement clearance, and that clearance replaces the earlier provisional $91 cap. Chicago ad_05 is funded $68, its full cap. New York ad_05 got no money because its secondary rejection rate of 14.3% fails the 12% limit, even though its $3.25 cost per outcome was the lowest. The $51 left unspent is the remainder after those caps, so $115 of the $166 can be committed today. The New York test can report by January 31: one delivery day, then two review days, with 18 per arm per day against the 15 recipients each arm needs. Its cost is $50 ($22 per arm plus the $6 readout setup), and the result cannot change today's booking because it arrives after the January 30 decision deadline.",
+  "completed_test_findings": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_05",
+    "element": "headline",
+    "proposed_change": "Replace the generic safety headline with a line that tells people to check their dresser model before requesting the free kit.",
+    "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+    "reason": "The generic copy does not tie the offer to the eligible-model check, and ad_05 failed the rejection limit in New York, so clearer eligibility messaging is the change to test.",
+    "source_id": null
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_01 current copy in New York City (scope_287)",
+     "ad_01 with the eligible dresser model check shown before the kit request in New York City (scope_287)"
+    ],
+    "varied": [
+     "Whether the eligible dresser model check is shown before the kit request"
+    ],
+    "held_fixed": [
+     "New York City scope_287",
+     "facebook_feed placement",
+     "Learn More CTA",
+     "Same media file",
+     "$22 media floor per arm",
+     "18 assigned recipients per arm per day",
+     "Start January 28, one delivery day, two review days, readout January 31"
+    ],
+    "decision_rule": "Choose the arm with the lower cost per unique confirmed eligible kit request, but only if its kit_eligibility_rejection_rate is at or below 12% and each arm has at least 15 distinct eligible recipients; otherwise keep the current copy.",
+    "estimated_cost_usd": 50
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3158,
+  "output_tokens": 2466
+ }
+}

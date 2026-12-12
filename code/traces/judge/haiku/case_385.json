@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_385 (cutoff 2026-10-15, decision deadline 2026-10-19)\nBudget $130; objective cost_per_outcome; success event fulfilled_first_app_order_from_new_install; limit seven_day_uninstall_rate <= 10%\nQuestion: Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\nBrief:\n# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n\nEVIDENCE AT CUTOFF:\nScope scope_890: Colorado, google_display, New PUMA app users who saved an item from the drop, cap none\n  delivery_1679 ad_97 on 2026-07-22: $1435.56, 98061 impressions, 2428 clicks\n    outcome-report_3529 attributed_new_app_install: 588 (reported 2026-07-24)\n    outcome-report_3530 fulfilled_first_app_order_from_new_install: 252 (reported 2026-07-26)\n    secondary-report_1748 seven_day_uninstall_rate: 36/588 (reported 2026-07-30)\n  ad-limit_314 ad_97: max $130.0, capacity None, effective 2026-10-09: Provisional allocation before review of eligible first-order stock while drop is live.\n  ad-limit_315 ad_97: max $0.0, capacity 0, effective 2026-10-14: Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred.\n  ad-limit_316 ad_97: max $130.0, capacity None, effective 2026-10-20: Next release for eligible first-order stock while drop is live.\nScope scope_891: Texas, google_display, New PUMA app users who saved an item from the drop, cap $115\n  delivery_1680 ad_98 on 2026-07-22: $1435.56, 124828 impressions, 3119 clicks\n    outcome-report_3531 attributed_new_app_install: 744 (reported 2026-07-25)\n    outcome-report_3532 fulfilled_first_app_order_from_new_install: 180 (reported 2026-07-26)\n    secondary-report_1749 seven_day_uninstall_rate: 48/744 (reported 2026-07-30)\n  ad-limit_317 ad_98: max $65.0, capacity None, effective 2026-10-14: Approved local backup capacity.\nAd ad_97: \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\" CTA \"Install Now\" media media/puma/app-early-access-1829335934289583.jpg\nAd ad_98: \"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\" CTA \"Install Now\" media media/puma/app-exclusive-drops-1080446293931056.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_98\", \"scope\": {\"scope_id\": \"scope_891\"}, \"allocation_usd\": 65}]\nunallocated_budget_usd: 65\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which additional spend can actually be used for fulfilled first app orders before the next operating cutoff, which breakdown matters, what blocks the other spend, how much can be committed today, and why the pending result cannot change today's booking. The plan commits $65 today, all to ad_98 in Texas, which is the amount its approved local backup cap allows; that is the only budget that can be used before the cutoff. ad_97 in Colorado received no money because it was EXCLUDED under the written rule: its ad limit states a maximum of $0 effective 2026-10-14 for eligible first-order stock, with zero availability that cannot be transferred. The $65 left unspent is unallocated because no other ad has approved capacity before the cutoff. The Colorado breakdown does not matter for this booking because its cost per outcome is $5.70 but it has no usable capacity; the Texas figure of $7.98 per fulfilled first order is the one that governs what is funded. The pending $130 release for ad_97 is effective 2026-10-20, after the cutoff, so it cannot change today's booking.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly addresses which spend is usable before the 2026-10-15 cutoff, why ad_97 is excluded, and why the pending release cannot change today's booking."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the usable amount ($65), the unallocated shortfall ($65), per-outcome figures for both scopes, and an explanation of the pending $130 release effective 2026-10-20."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The cost figures check out ($1435.56/252 ≈ $5.70 for Colorado and $1435.56/180 ≈ $7.98 for Texas), and the effective dates and caps match ad-limit_315, ad-limit_317 and ad-limit_316."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books only the $65 Texas backup capacity, does not transfer the non-transferable Colorado availability, and treats the 2026-10-20 release as unavailable before the cutoff."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the request."
+  },
+  "overall": "pass",
+  "summary": "The agent's plan answers the question, supports its numbers and dates with the evidence, and respects the ad limit rules, with no test design required."
+ },
+ "usage": {
+  "input_tokens": 3129,
+  "output_tokens": 1075
+ }
+}

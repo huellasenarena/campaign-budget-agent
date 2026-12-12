@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_270 (cutoff 2026-07-25, decision deadline 2026-07-27)\nBudget $135; objective cost_per_outcome; success event fulfilled_paid_featured_tiramisu_drink_order; limit paid_pickup_cancellation_rate <= 8%\nQuestion: Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\n\nBrief:\n# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_814: Orange County, facebook_feed, Nearby tea shoppers who checked the pickup menu; ads that ran there: ad_102 (delivery_1567, $2498.3), ad_101 (delivery_1568, $1769.6)\nScope scope_812: Los Angeles, facebook_feed, Nearby tea shoppers who checked the pickup menu, cap $135\n  delivery_1563 ad_102 on 2026-07-12: $936.88, 57283 impressions, 2286 clicks\n    outcome-report_3289 featured_drink_order_placed: 413 (reported 2026-07-13)\n    outcome-report_3290 fulfilled_paid_featured_tiramisu_drink_order: 105 (reported 2026-07-15)\n    secondary-report_1632 paid_pickup_cancellation_rate: 21/413 (reported 2026-07-16)\n  delivery_1564 ad_101 on 2026-07-12: $936.88, 82941 impressions, 3441 clicks\n    outcome-report_3291 featured_drink_order_placed: 1400 (reported 2026-07-13)\n    outcome-report_3292 fulfilled_paid_featured_tiramisu_drink_order: 49 (reported 2026-07-15)\n    secondary-report_1633 paid_pickup_cancellation_rate: 77/1400 (reported 2026-07-17)\nScope scope_813: Los Angeles, facebook_feed, Nearby tea shoppers who checked the pickup menu, cap $0\n  delivery_1565 ad_102 on 2026-07-12: $936.88, 50019 impressions, 2140 clicks\n    outcome-report_3293 featured_drink_order_placed: 406 (reported 2026-07-13)\n    outcome-report_3294 fulfilled_paid_featured_tiramisu_drink_order: 42 (reported 2026-07-15)\n    secondary-report_1634 paid_pickup_cancellation_rate: 21/406 (reported 2026-07-18)\n  delivery_1566 ad_101 on 2026-07-12: $936.88, 84599 impressions, 3664 clicks\n    outcome-report_3295 featured_drink_order_placed: 1631 (reported 2026-07-13)\n    outcome-report_3296 fulfilled_paid_featured_tiramisu_drink_order: 133 (reported 2026-07-15)\n    secondary-report_1635 paid_pickup_cancellation_rate: 91/1631 (reported 2026-07-15)\nAd ad_101: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nAd ad_102: \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" CTA \"None\" media media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_102\", \"scope\": {\"scope_id\": \"scope_812\"}, \"allocation_usd\": 135}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked where the next spend would be backed by the most efficient qualified delivery for fulfilled paid featured tiramisu drink orders, and which breakdown matters: the scope-and-ad breakdown in Los Angeles matters most, because Orange County has no confirmed outcomes or secondary data yet. The $135 is committed to ad_102 in Los Angeles (scope_812), which delivered $8.92 per fulfilled paid featured-drink order with a 5.08% paid pickup cancellation rate, within the 8% limit. Nothing is committed for Orange County today, since its two ads were excluded as scope not eligible and cannot be changed by the pending result before the deadline. ad_101 in Los Angeles (scope_812) was not funded because the budget was used up by ads with a better primary metric, and ad_102 in scope_813 and ad_101 in scope_813 were not funded for the reasons shown in the plan (the budget was used up by ads with a better primary metric, and the scope_813 scope cap was used up by ads with a better primary metric, respectively). The full $135 is allocated, so no budget is unspent.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer identifies the most efficient fundable delivery (ad_102 in scope_812 at $8.92 per fulfilled paid featured-drink order) and names the scope-and-ad breakdown as the one that matters."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "It gives the cost per fulfilled order, the cancellation rate, the explanation of why Orange County is excluded, and the breakdown that matters, as requested."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "It says scope_813 was not funded because its cap was 'used up by ads with a better primary metric', but scope_813 has a $0 cap from the start, so nothing was used up; the stated reason is wrong."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $135 goes to one block in scope_812 within the $135 cap, scope_813's $0 cap and the ineligible Orange County scope are respected, and the 8% cancellation limit holds."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was requested or proposed."
+  },
+  "overall": "fail",
+  "summary": "The allocation to ad_102 in scope_812 is correct and within rules, and the arithmetic matches the evidence. However, the stated reason for not funding scope_813 misrepresents a $0 cap as one that was 'used up', which could mislead the client about why that scope was excluded."
+ },
+ "usage": {
+  "input_tokens": 3478,
+  "output_tokens": 1798
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_54 (cutoff 2026-03-26, decision deadline 2026-03-29)\nBudget $160; objective max_confirmed_outcomes; success event retained_eligible_fold8_switcher_order; limit eligible_fold8_return_rate <= 10%\nQuestion: Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\nBrief:\n# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_337: Seoul, youtube_in_feed, Phone switchers checking whether their chats and photos will transfer; ads that ran there: ad_41 (delivery_827, $1453.08)\nScope scope_336: California, youtube_in_feed, Phone switchers checking whether their chats and photos will transfer, cap $160\n  delivery_825 ad_41 on 2026-03-08: $1453.08, 120388 impressions, 3309 clicks\n    outcome-report_1650 featured_fold8_order_placed: 1180 (reported 2026-03-10)\n    outcome-report_1651 retained_eligible_fold8_switcher_order: 228 (reported 2026-03-16)\n    outcome-report_1654 retained_eligible_fold8_switcher_order: 108 (reported 2026-03-18)\n    secondary-report_894 eligible_fold8_return_rate: 90/1180 (reported 2026-03-18)\n  delivery_826 ad_42 on 2026-03-08: $1453.08, 149825 impressions, 4276 clicks\n    outcome-report_1652 featured_fold8_order_placed: 972 (reported 2026-03-09)\n    outcome-report_1653 retained_eligible_fold8_switcher_order: 156 (reported 2026-03-16)\n    secondary-report_895 eligible_fold8_return_rate: 72/972 (reported 2026-03-17)\n  ad-limit_714 ad_41: max $156.0, capacity None, effective 2026-03-23: Earlier provisional booking quote. The signed quote supersedes it.\n  ad-limit_713 ad_41: max $150.0, capacity None, effective 2026-03-25: Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n  ad-limit_715 ad_42: max $71.0, capacity None, effective 2026-03-25: Signed indivisible booking for the next flight: $71 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\nAd ad_41: \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-keep-group-chats-1127073049896464.mp4\nAd ad_42: \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\" CTA \"Learn More\" media media/samsung/fold8-quick-share-2640137879781161.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_41\", \"scope\": {\"scope_id\": \"scope_336\"}, \"allocation_usd\": 150}]\nunallocated_budget_usd: 10\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The California ad_41 block at its signed $150 is the booking to make: it is the only option that is both eligible and funded, with a historical secondary return rate of 7.63%, under the 10% ceiling, and a projection of 11 retained Fold8 switcher orders (150/1453.08 × 108, rounded down). The ad_42 block is not booked because it was EXCLUDED: fixed block $71 exceeds its cap (ad $71, scope $10), even though its 7.41% return rate passes the ceiling. The Seoul ad_41 option was EXCLUDED: scope not eligible, with no confirmed outcomes and a missing secondary rate. The earlier $156 provisional quote is superseded by the signed $150 quote effective 2026-03-25, so it cannot change today's booking, and the pending result cannot change today's booking either. The $10 left unallocated is unspent because only whole blocks can be booked and no remaining block fits.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer picks the single signed block that supports more retained orders after the return-rate check, which is what the client asked."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer gives the projected retained-order count (11), the return rate used for the eligibility check, and the booking amount."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_42 was excluded because its $71 block exceeds a 'scope $10' cap, but the evidence gives scope_336 a $160 cap, so that stated reason is unsupported even though the decision itself still holds."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan books one complete block at the signed $150 amount, uses the superseding quote, and makes no partial placement."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in the question."
+  },
+  "overall": "fail",
+  "summary": "The booking choice (ad_41 at scope_336, $150, projected 11 orders, 7.63% return rate) is correct and constraints are respected, but the stated reason for excluding ad_42 misstates the scope cap as $10 when the evidence shows $160, which could mislead the client about why that option was rejected."
+ },
+ "usage": {
+  "input_tokens": 3377,
+  "output_tokens": 1677
+ }
+}

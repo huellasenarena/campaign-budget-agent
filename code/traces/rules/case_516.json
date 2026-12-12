@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_516  cutoff 2026-12-18  budget $125  objective max_confirmed_outcomes\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_09 in scope_1325 (Twin Cities, google_display): 170 outcomes for $721.8; qualifies\n- ad_11 in scope_1325 (Twin Cities, google_display): 170 outcomes for $721.8; qualifies\n\nADS:\n- ad_09: copy \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg\n- ad_11: copy \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/airpods-max-sound-waves-3648227128660176.jpg\n- ad_145: copy \"Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\" CTA \"Shop Now\" media media/target/apple-watch-series-12-1413050974101019.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1325",
+    "reason": "Placement approval requires AirPods Max 2 creative in the shipped ad; ad_09 features Apple Watch Series 12 and does not use it.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_145",
+    "scope_id": null,
+    "reason": "Placement approval requires AirPods Max 2 creative in the shipped ad; ad_145 features Apple Watch Series 12 and does not use it.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2542,
+  "output_tokens": 694
+ }
+}

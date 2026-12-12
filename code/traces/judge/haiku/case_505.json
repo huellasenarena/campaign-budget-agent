@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_505 (cutoff 2026-07-15, decision deadline 2026-07-18)\nBudget $150; objective cost_per_outcome; success event retained_eligible_soundgear_clips_order; limit eligible_soundgear_clips_return_rate <= 10%\nQuestion: The latest performance deck credits one creative for retained Soundgear Clips orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\nBrief:\n# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_975: California, instagram_stories, JBL shoppers who opened the clips fit guide, cap $75\n  delivery_1800 ad_118 on 2026-07-01: $587.07, 54430 impressions, 1127 clicks\n    outcome-report_3780 soundgear_order_placed: 255 (reported 2026-07-02)\n    outcome-report_3781 retained_eligible_soundgear_clips_order: 108 (reported 2026-07-08)\n    outcome-report_3786 planning_deck_credited_outcomes: 162 (reported 2026-07-10)\n    secondary-report_1869 eligible_soundgear_clips_return_rate: 17/255 (reported 2026-07-09)\n  delivery_1801 ad_117 on 2026-07-01: $587.07, 52224 impressions, 1765 clicks\n    outcome-report_3782 soundgear_order_placed: 435 (reported 2026-07-03)\n    outcome-report_3783 retained_eligible_soundgear_clips_order: 162 (reported 2026-07-08)\n    secondary-report_1870 eligible_soundgear_clips_return_rate: 33/435 (reported 2026-07-09)\n  ad-limit_396 ad_118: max $75.0, capacity None, effective 2026-07-14: Placement approval for this variant and segment.\n  ad-limit_397 ad_117: max $75.0, capacity None, effective 2026-07-14: Placement approval for this variant and segment.\nScope scope_976: Florida, instagram_stories, JBL shoppers who opened the clips fit guide, cap $35\n  delivery_1802 ad_118 on 2026-07-01: $623.7, 58570 impressions, 2436 clicks\n    outcome-report_3784 soundgear_order_placed: 604 (reported 2026-07-03)\n    outcome-report_3785 retained_eligible_soundgear_clips_order: 81 (reported 2026-07-08)\n    secondary-report_1871 eligible_soundgear_clips_return_rate: 44/604 (reported 2026-07-08)\nAd ad_117: \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\nAd ad_118: \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\" CTA \"Shop now\" media media/jbl/soundgear-sisters-training-1022795287549995.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_117\", \"scope\": {\"scope_id\": \"scope_975\"}, \"allocation_usd\": 75}, {\"ad_variant_id\": \"ad_118\", \"scope\": {\"scope_id\": \"scope_976\"}, \"allocation_usd\": 35}]\nunallocated_budget_usd: 40\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which version to fund, where, and how much, and the plan funds ad_117 in California at $75 and ad_118 in Florida at $35, leaving $40 unspent. Ad_117 in California has the lowest cost per retained order at $3.62 and a 7.59% return rate, which stays under the 10% limit. Ad_118 in Florida is funded at $35 because it passed the limit and is the only other ad with a funded scope in the approved markets. Ad_118 in California was NOT FUNDED because the scope_975 scope cap was used up by ads with a better primary metric. The $40 is unspent because the remaining approved room in the California and Florida scopes was not supported by passing delivery results. The pending results cannot change today's booking because the decision deadline is 2026-07-18 and the plan is final as of the 2026-07-15 cutoff.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers which version to fund (ad_117 in California, ad_118 in Florida), where, and how much ($75 and $35), and explains the $40 left unspent."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asks for a version, market, and amount per market, and the plan provides all three, with the unspent remainder explained."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check out ($587.07/162 = $3.62 for ad_117 CA, 33/435 = 7.59% return rate, and ad_118 CA at $5.44 per retained order is worse), though 'ads' is plural when only ad_117 was funded in that scope."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The $75 and $35 scope caps are respected, the cap notes are in effect before the 2026-07-15 cutoff, and both funded ads are under the 10% return-rate limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so there is no test design to grade."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan picks the right funded ads per market, stays within caps and the return-rate limit, and its key numbers are accurate. The only gap is a small wording error ('ads' plural) in explaining why ad_118 in California was not funded."
+ },
+ "usage": {
+  "input_tokens": 3245,
+  "output_tokens": 1537
+ }
+}

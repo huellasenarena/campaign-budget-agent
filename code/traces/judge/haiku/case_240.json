@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_240 (cutoff 2026-10-10, decision deadline 2026-10-13)\nBudget $125; objective cost_per_outcome; success event first_submitted_review_of_passing_agent_change; limit first_exercise_test_failure_rate <= 12%\nQuestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_2106 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nBrief:\n# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n\nEVIDENCE AT CUTOFF:\nIneligible scopes (not fundable; results not listed):\n  scope_1183: Northeast, facebook_feed, Developers preparing their first tested agent change; ads that ran there: ad_135 (delivery_2106, $401.96)\n  scope_1185: West Coast, facebook_feed, Developers preparing their first tested agent change; ads that ran there: ad_136 (delivery_2105, $501.24)\nScope scope_1184: Northeast, facebook_feed, Developers preparing their first tested agent change, cap $125\n  delivery_2103 ad_135 on 2026-09-29: $425.6, 29760 impressions, 744 clicks\n    outcome-report_4423 outbound_click: 744 (reported 2026-09-30)\n    outcome-report_4417 starter_review_opened: 160 (reported 2026-10-02)\n    outcome-report_4418 first_submitted_review_of_passing_agent_change: 76 (reported 2026-10-03)\n    secondary-report_2152 first_exercise_test_failure_rate: 16/160 (reported 2026-10-03)\n  delivery_2104 ad_136 on 2026-09-29: $425.6, 29291 impressions, 641 clicks\n    outcome-report_4419 starter_review_opened: 204 (reported 2026-09-30)\n    outcome-report_4420 first_submitted_review_of_passing_agent_change: 60 (reported 2026-10-03)\n    secondary-report_2153 first_exercise_test_failure_rate: 20/204 (reported 2026-10-06)\nAd ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\nAd ad_136: \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_135\", \"scope\": {\"scope_id\": \"scope_1184\"}, \"allocation_usd\": 125}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: The reference extract delivery_2106 is not a usable benchmark for this client's Northeast review goal: its ad_135 scope_1183 has no confirmed outcomes and no secondary result, and its scope has no cap, so it was EXCLUDED as scope not eligible. Because that extract has no cost per first submitted review and no secondary rate, it cannot show what a review costs here. The $125 is committed to ad_135 in Northeast scope_1184, which produced 76 outcomes at $5.60 per outcome, with a 10.00% first exercise test failure rate that passes the 12% limit. ad_136 in Northeast scope_1184 was NOT FUNDED because the budget was used up by ads with a better primary metric, even though its 9.80% secondary rate also passes, at $7.09 per outcome. ad_136 in West Coast scope_1185 was EXCLUDED as scope not eligible, and the West Coast spend in delivery_2105 has no confirmed outcomes. The full $125 is allocated, so no budget is unspent, and no written rules changed the allocation beyond the cost-per-outcome ranking and the secondary limit.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly assesses whether delivery_2106 is a usable benchmark and states where the $125 should go for first submitted reviews."
+  },
+  "requested_items_present": {
+   "verdict": "na",
+   "note": "The request asks only for a benchmark judgment and an allocation, with no separate test, timestamp, or shortfall figure required."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The figures check against the evidence: 425.6/76 = $5.60 and 16/160 = 10.00% for ad_135, and 425.6/60 = $7.09 and 20/204 = 9.80% for ad_136, with the exclusions of scope_1183 and scope_1185 matching the ineligible-scope list."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation is a single $125 block to the capped scope_1184, with the ad_135 test failure rate of 10% under the 12% limit."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "pass",
+  "summary": "The agent correctly rejects delivery_2106 as a benchmark, allocates the full $125 to ad_135 in the eligible Northeast scope, and its stated numbers, exclusions, and secondary-limit check all match the evidence."
+ },
+ "usage": {
+  "input_tokens": 3110,
+  "output_tokens": 1424
+ }
+}

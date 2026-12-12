@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_572  cutoff 2026-08-27  budget $120  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_1337 (Texas, linkedin_feed): 54 outcomes for $457.8; qualifies\n- ad_132 in scope_1337 (Texas, linkedin_feed): 54 outcomes for $457.8; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n- ad_134: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Learn More\" media media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1337",
+    "reason": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy; ad_132 copy does not use it.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": null,
+    "reason": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy; ad_134 copy does not use it.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2450,
+  "output_tokens": 738
+ }
+}

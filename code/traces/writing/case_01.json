@@ -1,0 +1,61 @@
+{
+ "prompt": "CASE case_01  cutoff 2026-06-05  decision deadline 2026-06-07\nBudget $180. Objective: cost_per_outcome. Success event: first_fulfilled_attributed_app_order. Secondary limit: seven_day_uninstall_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nBoston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\nCAMPAIGN BRIEF:\n# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n\nPLAN AND METRICS (computed by code, final):\n- ad_13 in Seattle (scope_29, facebook_feed, scope cap $110): spent $90 (delivery_03), 15 outcomes (outcome-report_06), $6.00/outcome; secondary 3.33% (1/30, secondary-report_03) -> FUNDED $110\n- ad_12 in Seattle (scope_29, facebook_feed, scope cap $110): spent $90 (delivery_04), 9 outcomes (outcome-report_08), $10.00/outcome; secondary pending until 2026-06-08 (secondary-report_04) -> EXCLUDED: secondary pending or missing\n- ad_13 in Boston (scope_110, facebook_feed, scope cap $70): spent $72 (delivery_01), 12 outcomes (outcome-report_02), $6.00/outcome; secondary 12.00% (3/25, secondary-report_01) -> EXCLUDED: secondary 12.0% fails <= 10.0%\n- ad_12 in Boston (scope_110, facebook_feed, scope cap $70): spent $72 (delivery_02), 8 outcomes (outcome-report_04), $9.00/outcome; secondary 4.00% (1/25, secondary-report_02); ad cap $55 (ad-limit_01) -> FUNDED $55 (funded only up to its cap ($55))\nUnallocated: $15\n\nADS:\n- ad_12: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media none (text only)\n- ad_13: copy \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" CTA \"Install Now\" media media/starbucks/scheduled-pickup-1094349916323568.mp4\n\nAD LIMIT NOTES (as reported by the cutoff):\n- ad-limit_01 ad_12 scope_110 max $55.0 capacity 12 effective 2026-06-05: Boston operations cleared up to $55 of additional spend for this placement and variant.\n\nCOMPLETED A/B TESTS:\n- ab-test_01:\n  arm_01 ad_13 scope_110: spend $72.0, 12 outcomes, primary 6.0, secondary 12.0%. This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. Arm B contains the change. The attachment changed from video to text only. Held fixed: Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026-05-26.\n  arm_02 ad_12 scope_110: spend $72.0, 8 outcomes, primary 9.0, secondary 4.0%. This is the Starbucks treatment in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. The attachment changed from video to text only. Held fixed: Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks treatment ran on Facebook feed in Boston on 2026-05-26.\n  better on primary (cost_per_outcome): arm_01 ad_13\n  better on secondary (seven_day_uninstall_rate): arm_02 ad_12\n\nVIDEO SEGMENTS (timestamps from the start of the original video):\n- video-segment_01 delivery_03 0-3s: viewers 1180->690, 14 CTA clicks\n- video-segment_02 delivery_03 3-4s: viewers 690->580, 36 CTA clicks\n- video-segment_471 delivery_03 4-7.8s: viewers 580->431, 15 CTA clicks\n- video-segment_472 delivery_03 7.8-10.005s: viewers 431->375, 8 CTA clicks",
+ "output": {
+  "rationale": "Your $180 is committed as $110 to Seattle's video ad_13 and $55 to Boston's text ad_12, so $165 is committed today and $15 stays unspent because no other eligible ad has room under the limits. Boston's video ad_13 is excluded because its 12.00% seven-day uninstall rate (3/25) fails the 10% limit, so the secondary limit gates eligibility while cost per first fulfilled in-app order decides how the money is split among eligible ads. Boston's text ad_12 receives only $55 because operations cleared that amount as its ad cap, and its 4.00% uninstall rate and $9.00 per outcome passed the limit. Seattle's text ad_12 cannot change today's booking because its uninstall result is pending until 2026-06-08, after the 2026-06-07 deadline, and it is excluded until that metric exists; its $10.00 per outcome is also above Seattle's video ad_13 at $6.00 with a 3.33% uninstall rate (1/30). Counting follows your definition: one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_01",
+    "varied": [
+     "Attachment changed from video (arm_01 ad_13 Boston) to text only (arm_02 ad_12 Boston)"
+    ],
+    "held_fixed": [
+     "Copy opening 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+     "CTA label Install Now",
+     "Offer",
+     "Audience",
+     "Facebook feed placement in Boston",
+     "Delivery dates from 2026-05-26",
+     "Total arm spend of $72 each"
+    ],
+    "finding": "Better on primary (cost_per_outcome): arm_01 ad_13 at $6.00 versus arm_02 ad_12 at $9.00. Better on secondary (seven_day_uninstall_rate): arm_02 ad_12 at 4.00% versus arm_01 ad_13 at 12.00%. The attachment is the only isolated change, so the video-versus-text difference explains both results, and video won on cost while text won on uninstall rate."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "video opening",
+    "proposed_change": "Replace the first 3 seconds of the scheduled-pickup video with a new opening frame that shows the pickup benefit sooner, then keep the rest of the video unchanged for a test.",
+    "reference": "00:00-00:03",
+    "reason": "Viewers fall from 1180 to 690 in the first 3 seconds, a 41.5% drop, which is the largest loss in the video.",
+    "source_id": "video-segment_01"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "Arm A: ad_13 Seattle scheduled-pickup video with current 00:00-00:03 opening",
+     "Arm B: ad_13 Seattle scheduled-pickup video with revised 00:00-00:03 opening"
+    ],
+    "varied": [
+     "Opening 00:00-00:03 shot of the video"
+    ],
+    "held_fixed": [
+     "Caption copy",
+     "CTA label Install Now",
+     "Offer",
+     "Audience",
+     "Facebook feed placement in Seattle",
+     "Delivery dates",
+     "Total spend within the $110 scope cap for ad_13 Seattle"
+    ],
+    "decision_rule": "Choose the arm with the lower cost per first fulfilled in-app order, but only if its seven-day uninstall rate is at or below 10%; if neither arm meets the limit, neither arm is funded further.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3778,
+  "output_tokens": 3377
+ }
+}

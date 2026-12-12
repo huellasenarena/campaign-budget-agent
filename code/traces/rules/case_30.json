@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_30  cutoff 2026-10-21  budget $188  objective cost_per_outcome\n\nQUESTION:\nCursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that tells developers when to run the starter tests and specify the qualifying review result that would justify switching the copy. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_135 in scope_27 (Northeast, facebook_feed): 17 outcomes for $66; already excluded: secondary 19.0% fails <= 16%\n- ad_137 in scope_27 (Northeast, facebook_feed): 14 outcomes for $55; qualifies\n- ad_136 in scope_27 (Northeast, facebook_feed): 11 outcomes for $79; already excluded: secondary pending or missing\n- ad_138 in scope_27 (Northeast, facebook_feed): 8 outcomes for $53; qualifies\n- ad_136 in scope_71 (West Coast, facebook_feed): 17 outcomes for $53; already excluded: secondary 19.0% fails <= 16%\n- ad_135 in scope_71 (West Coast, facebook_feed): 16 outcomes for $58; qualifies\n- ad_138 in scope_71 (West Coast, facebook_feed): 11 outcomes for $77; already excluded: secondary pending or missing\n- ad_137 in scope_71 (West Coast, facebook_feed): 10 outcomes for $56; qualifies\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n- ad_137: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4\n- ad_138: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Sign Up\" media media/cursor/review-agent-work-faster-1594766782215046.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 2,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2850,
+  "output_tokens": 582
+ }
+}

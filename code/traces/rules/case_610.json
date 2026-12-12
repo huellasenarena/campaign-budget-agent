@@ -1,0 +1,28 @@
+{
+ "prompt": "CASE case_610  cutoff 2026-06-19  budget $155  objective net_value\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_1369 (New York, facebook_feed): 112 outcomes for $518.72; qualifies\n- ad_124 in scope_1369 (New York, facebook_feed): 112 outcomes for $518.72; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n- ad_126: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Shop Now\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1369",
+    "reason": "Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_124 features QuietComfort Headphones, not open-ear earbuds.",
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_126",
+    "scope_id": null,
+    "reason": "Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds; ad_126 features QuietComfort Headphones, not open-ear earbuds.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2481,
+  "output_tokens": 760
+ }
+}

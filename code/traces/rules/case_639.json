@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_639  cutoff 2026-05-22  budget $150  objective cost_per_outcome\n\nQUESTION:\nThe Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_71 in scope_1455 (Nashik, facebook_feed): 16 outcomes for $115.62; qualifies\n- ad_188 in scope_1455 (Nashik, facebook_feed): 8 outcomes for $69.37; qualifies\n- ad_188 in scope_1455 (Nashik, facebook_feed): 19 outcomes for $46.25; qualifies\n\nADS:\n- ad_188: copy \"पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": null,
+    "reason": "Rollout ads may use only confirmed Panchvati copy; ad_72 copy refers to Parbhani.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2626,
+  "output_tokens": 1077
+ }
+}

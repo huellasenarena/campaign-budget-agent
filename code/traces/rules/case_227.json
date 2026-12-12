@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_227  cutoff 2026-06-17  budget $155  objective net_value\n\nQUESTION:\nCan we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_123 in scope_435 (New York, instagram_feed): None outcomes for $94.21; already excluded: no confirmed outcome by cutoff\n- ad_124 in scope_435 (New York, instagram_feed): 12 outcomes for $94.21; qualifies\n\nADS:\n- ad_123: copy \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\n- ad_124: copy \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_92 ad_124 scope_435 max $77.0 effective 2026-06-16: Current approved ceiling for this delivery line.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": 10,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2460,
+  "output_tokens": 429
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "prompt": "CASE case_638  cutoff 2026-05-22  decision deadline 2026-05-24\nBudget $150. Objective: cost_per_outcome. Success event: verified_eligible_in_store_purchase. Secondary limit: invalid_campaign_code_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged. No other asset changes are approved. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\nCAMPAIGN BRIEF:\n# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n\nPLAN AND METRICS (computed by code, final):\n- ad_71 in Nashik (scope_1453, facebook_feed, scope cap $150): spent $115.62 (delivery_2468), 16 outcomes (outcome-report_5172), $7.23/outcome; secondary 9.17% (10/109, secondary-report_2479) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_188 in Nashik (scope_1453, facebook_feed, scope cap $150): spent $69.37 (delivery_2469), 8 outcomes (outcome-report_5174), $8.67/outcome; secondary 8.33% (5/60, secondary-report_2480) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_188 in Nashik (scope_1453, facebook_feed, scope cap $150): spent $46.25 (delivery_2470), 19 outcomes (outcome-report_5176), $2.43/outcome; secondary 8.51% (4/47, secondary-report_2481) -> FUNDED $150\n- ad_72 in Parbhani (scope_1454, facebook_feed, scope cap none): spent $98.27 (delivery_2471), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nWRITTEN RULES APPLIED (read from the request and limit notes):\n{\"exclusions\": [{\"ad_id\": \"ad_72\", \"scope_id\": null, \"reason\": \"Question allows only confirmed Panchvati copy in rollout ads; ad_72 copy is for Parbhani\", \"source\": \"question\"}], \"caps\": [], \"shared_caps\": [], \"min_confirmed_outcomes\": null, \"max_placements\": null, \"blocks\": null}\n\nADS:\n- ad_188: copy \"पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_71: copy \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" CTA \"Learn more\" media media/amul/nashik-scooping-parlour-1931441694681199.jpg\n- ad_72: copy \"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\" CTA \"Learn more\" media media/amul/parbhani-parlour-1705825387657865.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_638:\n  arm_01 ad_71 scope_1453: spend $115.62, 16 outcomes, primary 7.23, secondary 9.17%. This is the Amul control in Nashik. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”. Arm B contains the change. Primary ad copy language from English to Marathi. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul control ran on Facebook feed in Nashik on 2026-05-11.\n  arm_02 ad_188 scope_1453: spend $69.37, 8 outcomes, primary 8.67, secondary 8.33%. This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”. Primary ad copy language from English to Marathi. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul treatment ran on Facebook feed in Nashik on 2026-05-11.\n  arm_02 ad_188 scope_1453: spend $46.25, 19 outcomes, primary 2.43, secondary 8.51%. This is the Amul treatment in Nashik. Primary ad copy language from English to Marathi. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”. Held fixed: The Amul treatment ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+ "output": {
+  "rationale": "The plan can go live with one ad: ad_188, using the confirmed Panchvati Marathi copy in Nashik, funded at $150, the full scope cap, at $2.43 per verified purchase with an 8.51% invalid-code rate, which is within the 10% limit. Because the Nashik storefront address and the production rule must be confirmed before spend, this booking is conditional on the creative either showing the correct Panchvati location or shipping the signed top-76% crop before the May 24 deadline, with copy and CTA unchanged. ad_71 was NOT FUNDED because the budget was used up by ads with a better primary metric, and the earlier ad_188 row was NOT FUNDED for the same reason at $8.67 per outcome. ad_72 was EXCLUDED because its scope is not eligible and its copy is for Parbhani, not Panchvati. Unallocated budget is $0, so nothing is left unspent within the $150 scope cap. No pending result is listed in the evidence, so none can change today's booking. The historical test isolated the change from English to Marathi ad copy, with the image, CTA, offer, audience, placement, and spend held fixed.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_638 arm_01 ad_71 vs arm_02 ad_188 (first row)",
+    "varied": [
+     "ad copy language, English to Marathi"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement (Facebook feed, Nashik)",
+     "delivery dates (2026-05-11)",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label (Learn more)",
+     "total arm spend"
+    ],
+    "finding": "Control ad_71 reached $7.23 per outcome with a 9.17% invalid-code rate; the Marathi ad_188 arm reached $8.67 per outcome (worse on the lower-is-better primary metric) with an 8.33% invalid-code rate (better on the secondary metric). Credit only the language change, since it is the only isolated element."
+   },
+   {
+    "comparison_id": "ab-test_638 arm_02 ad_188 (second row, delivery_2470)",
+    "varied": [
+     "ad copy language, English to Marathi"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement (Facebook feed, Nashik)",
+     "delivery dates (2026-05-11)",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label (Learn more)",
+     "total arm spend"
+    ],
+    "finding": "The same Marathi ad_188 copy reached $2.43 per outcome with an 8.51% invalid-code rate across $46.25 spend and 19 outcomes, which is the row the plan funded. The two ad_188 rows give conflicting primary results, so the language effect is not settled by this test alone."
+   }
+  ],
+  "creative_recommendations": [],
+  "proposed_tests": []
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 4032,
+  "output_tokens": 2159
+ }
+}

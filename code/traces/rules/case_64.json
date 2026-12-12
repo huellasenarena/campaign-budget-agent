@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_64  cutoff 2026-08-27  budget $120  objective cost_per_outcome\n\nQUESTION:\nWhich existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_131 in scope_1089 (Texas, linkedin_feed): 36 outcomes for $294.12; qualifies\n- ad_132 in scope_1089 (Texas, linkedin_feed): 36 outcomes for $294.12; qualifies\n\nADS:\n- ad_131: copy \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\" CTA \"Learn More\" media media/linkedin/designed-to-work-1117316390974202.jpg\n- ad_132: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Try the campaign exercise\" media media/linkedin/views-without-conversions-1132163459198338.jpg\n- ad_134: copy \"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\" CTA \"Learn More\" media media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1089",
+    "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy; ad_131 uses different copy and media (designed-to-work), so it cannot be funded.",
+    "source": "question"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2448,
+  "output_tokens": 643
+ }
+}

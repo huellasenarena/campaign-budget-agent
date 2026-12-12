@@ -1,0 +1,22 @@
+{
+ "prompt": "CASE case_305  cutoff 2026-01-29  budget $120  objective cost_per_outcome\n\nQUESTION:\nIKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_213 in scope_1229 (New York City, google_display): 49 outcomes for $689.43; qualifies\n- ad_212 in scope_1229 (New York City, google_display): 36 outcomes for $689.43; qualifies\n\nADS:\n- ad_02: copy \"Get your free kit Safer homes start here\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n- ad_212: copy \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" CTA \"Learn More\" media media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\n- ad_213: copy \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" CTA \"Learn More\" media media/ikea/free-kit-family-context-1336231831609815.jpg\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_889 ad_212 scope_1229 max $120.0 effective 2026-01-26: Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.\n- ad-limit_892 ad_212 scope_1229 max $120.0 effective 2026-01-28: Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\n- ad-limit_887 ad_213 scope_1229 max $120.0 effective 2026-01-26: Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.\n- ad-limit_891 ad_213 scope_1229 max $120.0 effective 2026-01-28: Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+ "output": {
+  "exclusions": [
+   {
+    "ad_id": "ad_212",
+    "scope_id": "scope_1229",
+    "reason": "Per ad-limit_892, the approved package uses the delivered ad and its served asset. The served media file is a preview master (wall-anchoring-general-...-preview), which is reserved for production reference only, so it cannot be funded as served.",
+    "source": "ad-limit_892"
+   }
+  ],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 3045,
+  "output_tokens": 1088
+ }
+}

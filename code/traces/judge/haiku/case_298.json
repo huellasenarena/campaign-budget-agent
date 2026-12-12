@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_298 (cutoff 2026-05-13, decision deadline 2026-05-15)\nBudget $150; objective cost_per_outcome; success event retained_eligible_stack_case_order; limit eligible_case_return_rate <= 10%\nQuestion: Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\nBrief:\n# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n\nEVIDENCE AT CUTOFF:\nScope scope_477: Mumbai, instagram_feed, iPhone owners comparing case sizes for their model, cap none\n  delivery_1040 ad_33 on 2026-05-02: $115.66, 20089 impressions, 636 clicks\n    outcome-report_2149 case_order_placed: 108 (reported 2026-05-04)\n    outcome-report_2152 retained_eligible_stack_case_order: pending, settles 2026-05-16 (reported 2026-05-10)\n    secondary-report_1109 eligible_case_return_rate: 8/108 (reported 2026-05-11)\n  delivery_1041 ad_34 on 2026-05-02: $115.66, 21726 impressions, 365 clicks\n    outcome-report_2150 case_order_placed: 100 (reported 2026-05-05)\n    outcome-report_2151 retained_eligible_stack_case_order: 13 (reported 2026-05-09)\n    secondary-report_1110 eligible_case_return_rate: 8/100 (reported 2026-05-12)\n  ad-limit_101 ad_34: max $75.0, capacity None, effective 2026-05-12: Current approved ceiling for this delivery line.\nAd ad_33: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\nAd ad_34: \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" CTA \"None\" media media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_34\", \"scope\": {\"scope_id\": \"scope_477\"}, \"allocation_usd\": 75}]\nunallocated_budget_usd: 75\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked whether the last $150 can be committed today, so the answer is that $75 can be committed now and $75 cannot, because the plan funds ad_34 in Mumbai only up to its approved $75 ceiling. Ad_34 has 13 confirmed outcomes against your requirement of at least 11, at $8.90 per outcome, and its secondary return rate of 8.00% is within your 10% limit, so it is the only option with proven results. Ad_33 received no funding because it had no confirmed outcome by the cutoff, even though it spent $115.66 and its return rate was 7.41%; it cannot be funded until it records a confirmed outcome. The remaining $75 stays unallocated because no other ad has enough confirmed outcomes to justify funding, and it cannot be moved to ad_34 while that ad is at its cap. The result that would change today's booking is a confirmed outcome for ad_33, but it cannot change today's booking because it is not in the cutoff data. No written exclusions, caps, or blocks were applied, but the 11-outcome minimum determined that ad_33 was not funded.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the last $150 can be committed today, explaining the $75 committed versus $75 held back and why."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The request asked for a plan with an allocation, a shortfall/unallocated figure, and an explanation of the pending ad_33 result, all of which are present."
+  },
+  "claims_supported": {
+   "verdict": "fail",
+   "note": "The rationale says ad_34 is the only option with proven results and that ad_33 has no confirmed outcome, but the evidence shows ad_33's retained outcome is pending (settles 2026-05-16) rather than zero, and its return rate of 7.41% is not a confirmed outcome comparison, so the framing that ad_33 has no result is incomplete and the claim that the 11-outcome rule alone decided the funding is partly unsupported."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The allocation of $75 respects the ad_34 approved ceiling of $75 effective 2026-05-12 and the $150 total budget."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested in this request."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan funds ad_34 up to its $75 cap and holds back $75, with a reasonable answer to the question, but it overstates ad_33's status by omitting that its retained-order result is pending until 2026-05-16, and it does not clearly say that the deadline falls before that settlement."
+ },
+ "usage": {
+  "input_tokens": 3247,
+  "output_tokens": 505
+ }
+}

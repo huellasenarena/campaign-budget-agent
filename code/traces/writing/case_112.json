@@ -1,0 +1,69 @@
+{
+ "prompt": "CASE case_112  cutoff 2026-11-20  decision deadline 2026-11-23\nBudget $120. Objective: cost_per_outcome. Success event: first_paid_delivered_eligible_app_order. Secondary limit: first_order_delivery_failure_rate <= 10%.\nPrimary metric: lower is better. Secondary metric: lower is better.\n\nCLIENT QUESTION:\nThe account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\nCAMPAIGN BRIEF:\n# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n\nPLAN AND METRICS (computed by code, final):\n- ad_85 in Hyderabad (scope_204, google_display, scope cap $120): spent $863.12 (delivery_640), 112 outcomes (outcome-report_1336), $7.71/outcome; secondary 9.09% (55/605, secondary-report_734) -> NOT FUNDED: the budget was used up by ads with a better primary metric\n- ad_172 in Hyderabad (scope_204, google_display, scope cap $120): spent $863.12 (delivery_641), 224 outcomes (outcome-report_1338), $3.85/outcome; secondary 8.85% (80/904, secondary-report_735) -> FUNDED $120\n- ad_86 in Pune (scope_205, google_display, scope cap none): spent $733.6 (delivery_642), None outcomes (None), no confirmed outcomes; secondary missing -> EXCLUDED: scope not eligible\nUnallocated: $0\n\nADS:\n- ad_172: copy \"Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Learn More\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_85: copy \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" CTA \"Shop Now\" media media/flipkart/apparel-first-order-2747340085716616.jpg\n- ad_86: copy \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" CTA \"Shop Now\" media media/flipkart/pet-accessory-first-order-4829636330599991.jpg\n\nCOMPLETED A/B TESTS:\n- ab-test_112:\n  arm_01 ad_85 scope_204: spend $863.12, 112 outcomes, primary 7.71, secondary 9.09%. This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-25.\n  arm_02 ad_172 scope_204: spend $863.12, 224 outcomes, primary 3.85, secondary 8.85%. This is the Flipkart treatment in Hyderabad. The caption opens with “Check delivery for your PIN code before browsing the first-order offer.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”. Held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart treatment ran on Google display in Hyderabad on 2026-07-25.\n  better on primary (cost_per_outcome): arm_02 ad_172\n  better on secondary (first_order_delivery_failure_rate): arm_02 ad_172",
+ "output": {
+  "rationale": "You asked what can be claimed about the single creative edit and where it could be repeated. The test changed two things at once in arm B: an added opening line that asks shoppers to check delivery for their PIN code, and a CTA change from Shop Now to Learn More, so the result cannot be credited to the opening line alone. Arm B (ad_172) cut cost per first paid delivered eligible app order from $7.71 to $3.85 and lowered delivery failure from 9.09% to 8.85%, which is within the 10% limit. The $120 is committed to ad_172 in Hyderabad, and the $0 unallocated balance means no budget is left unspent. ad_85 was not funded because the budget was used up by ads with a better primary metric, and ad_86 was excluded because its Pune scope is not eligible and it has no confirmed outcomes or secondary result. Because the decision deadline is 2026-11-23 and no pending result changes today's booking, the allocation stands as computed; the pending result for ad_86 is not needed to set today's amount.",
+  "completed_test_findings": [
+   {
+    "comparison_id": "ab-test_112",
+    "varied": [
+     "Opening line added to ad copy (PIN-code delivery check)",
+     "CTA changed from Shop Now to Learn More"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement (Google display, Hyderabad)",
+     "Delivery dates (2026-07-25)",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend ($863.12)"
+    ],
+    "finding": "Arm B (ad_172) was better on primary cost_per_outcome, falling from $7.71 to $3.85, and on secondary first_order_delivery_failure_rate, falling from 9.09% to 8.85%. Because the opening line and CTA changed together, the test does not isolate which element caused the improvement."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_86",
+    "element": "headline",
+    "proposed_change": "Open with the PIN-code delivery check, as in the winning ad_172 copy, before the offer and product mention.",
+    "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+    "reason": "The delivery-check opener is the only copy change tied to the better arm; applying it to ad_86 would test whether it transfers to a different product and scope, but ad_86 cannot be funded in Pune under the current scope rule.",
+    "source_id": "ab-test_112"
+   },
+   {
+    "ad_variant_id": "ad_172",
+    "element": "CTA",
+    "proposed_change": "Keep Learn More as the CTA in the next test of the opening line, and hold it fixed so the opening line can be isolated.",
+    "reference": "Learn More",
+    "reason": "The CTA changed alongside the opening line in the completed test, so the next test should keep the CTA fixed to separate the two effects.",
+    "source_id": "ab-test_112"
+   }
+  ],
+  "proposed_tests": [
+   {
+    "arms": [
+     "ad_172 with delivery-check opener and Learn More CTA",
+     "ad_172 copy with original opener and Learn More CTA"
+    ],
+    "varied": [
+     "Presence of the PIN-code delivery-check opening line"
+    ],
+    "held_fixed": [
+     "CTA Learn More",
+     "Hyderabad Google display placement",
+     "Media asset",
+     "Offer",
+     "Delivery dates",
+     "Total arm spend"
+    ],
+    "decision_rule": "Prefer the arm with lower cost_per_outcome as the primary metric, provided its first_order_delivery_failure_rate stays at or below 10%.",
+    "estimated_cost_usd": null
+   }
+  ]
+ },
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 3371,
+  "output_tokens": 1143
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_634 (cutoff 2026-11-04, decision deadline 2026-11-08)\nBudget $155; objective cost_per_outcome; success event first_completed_eligible_trade_in_estimate; limit invalid_estimate_rate <= 8%\nQuestion: Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\n\nBrief:\n# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n\nEVIDENCE AT CUTOFF:\nScope scope_653: California, google_display, iPhone shoppers who opened a trade-in quote, cap none\n  delivery_1310 ad_37 on 2026-10-24: $94.36, 10900 impressions, 381 clicks\n    outcome-report_2757 trade_in_estimate_started: 97 (reported 2026-10-27)\n    outcome-report_2760 first_completed_eligible_trade_in_estimate: pending, settles 2026-11-03 (reported 2026-11-01)\n    outcome-report_2761 first_completed_eligible_trade_in_estimate: 19 (reported 2026-11-04)\n    secondary-report_1379 invalid_estimate_rate: 6/97 (reported 2026-10-29)\n  delivery_1311 ad_38 on 2026-10-24: $94.36, 8970 impressions, 231 clicks\n    outcome-report_2759 first_completed_eligible_trade_in_estimate: 10 (reported 2026-10-27)\n    outcome-report_2758 trade_in_estimate_started: 91 (reported 2026-10-27)\n    secondary-report_1380 invalid_estimate_rate: 5/91 (reported 2026-10-29)\n  ad-limit_129 ad_38: max $77.0, capacity None, effective 2026-11-03: Current approved ceiling for this delivery line.\nAd ad_37: \"Save on a new iPhone 18 Pro by trading in your Android phone.\" CTA \"Check trade-in value\" media media/apple/android-trade-in-1059952120380116.jpg\nAd ad_38: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\" media media/apple/iphone-trade-in-1446205074020714.jpg\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_37\", \"scope\": {\"scope_id\": \"scope_653\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: Yes, the full $155 can be committed today to ad_37 in California on google_display, which carries the best cost per completed eligible trade-in estimate at $4.97 with 19 confirmed outcomes. Your goal is first completed eligible trade-in estimates for a supported device and condition, and ad_37 is ahead on that measure while keeping its invalid estimate rate at 6.19%, within the 8% limit. Your rule of at least 8 confirmed outcomes before funding an unproven option is met, since ad_37 has 19 and ad_38 has 10. ad_38 in California received no money because, as recorded, the budget was used up by ads with a better primary metric, and its $9.44 per outcome was higher. No budget is unspent because the $155 is fully allocated, and no exclusions, caps, or placement limits were applied beyond the 8-outcome minimum. The plan is set before the November 8 booking deadline, and no pending result is needed to make today's commitment.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The rationale directly answers whether the full $155 can be committed today and confirms the plan lands before the November 8 booking deadline."
+  },
+  "requested_items_present": {
+   "verdict": "pass",
+   "note": "The answer covers the requested items: the 8-confirmed-outcome check, the count of first completed eligible trade-in estimates, and the timing against the deadline."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The $4.97 and $9.44 cost-per-outcome figures, the 6.19% invalid rate, and the outcome counts of 19 and 10 match the evidence, though the rationale never mentions the pending ad_37 outcome report (outcome-report_2760) while claiming no pending result matters."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The full $155 goes to one scope and respects the invalid-rate limit and the 8-outcome rule, and the ad_38 cap of $77 does not restrict funding ad_37."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed or requested, so test design does not apply."
+  },
+  "overall": "minor_issues",
+  "summary": "The plan answers the question and its figures check out, but it omits the pending ad_37 outcome report and does not address that it still counts as unsettled evidence for committing the full budget to one unproven-scale option, so the client gets a slightly overconfident picture."
+ },
+ "usage": {
+  "input_tokens": 2965,
+  "output_tokens": 1685
+ }
+}

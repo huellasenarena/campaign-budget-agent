@@ -1,0 +1,32 @@
+{
+ "prompt": "REQUEST case_158 (cutoff 2026-06-17, decision deadline 2026-06-20)\nBudget $155; objective net_value; success event retained_eligible_coastal_collection_order; limit coastal_collection_return_rate <= 8%\nQuestion: We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\nBrief:\n# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n\nEVIDENCE AT CUTOFF:\nScope scope_1387: New York, instagram_stories, Audio shoppers checking whether the Coastal finish can ship locally, cap $155\n  delivery_2383 ad_123 on 2026-05-31: $996.93, 69096 impressions, 3457 clicks\n    outcome-report_5001 coastal_order_placed: 858 (reported 2026-06-01)\n    outcome-report_5002 retained_eligible_coastal_collection_order: 220 (reported 2026-06-08)\n    secondary-report_2394 coastal_collection_return_rate: 44/858 (reported 2026-06-09)\n  delivery_2384 ad_124 on 2026-05-31: $996.93, 88510 impressions, 2304 clicks\n    outcome-report_5003 coastal_order_placed: 720 (reported 2026-06-01)\n    outcome-report_5004 retained_eligible_coastal_collection_order: 176 (reported 2026-06-08)\n    secondary-report_2395 coastal_collection_return_rate: 30/720 (reported 2026-06-10)\nAd ad_123: \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" CTA \"Shop Now\" media media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\nAd ad_124: \"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\" CTA \"Check availability\" media media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\n\nAGENT'S ANSWER:\nallocations_json: [{\"ad_variant_id\": \"ad_123\", \"scope\": {\"scope_id\": \"scope_1387\"}, \"allocation_usd\": 155}]\nunallocated_budget_usd: 0\ncreative_recommendations_json: []\ncomparisons_json: []\nrationale: You asked which product should lead for maximizing retained eligible units while keeping coastal collection returns at or below 8%, using the signed contribution terms of $22 per qualifying unit for ad_123 and $25 for ad_124. The plan funds ad_123 in New York with the single $155 block, because it is the option that passes the service limit at 5.13% return rate (44 of 858) and the only one of the two that is eligible for funding under the scope cap. ad_124 was not funded: it was EXCLUDED because the fixed $155 block exceeds its cap (ad $inf, scope $0), even though its contribution per unit is higher and its return rate of 4.17% (30 of 720) is within the limit. Because the plan commits the full $155 block to ad_123, $0 remains unallocated, so none of the $155 is left unspent. The single-block written rule chose by highest net value, and this is the only reason the plan stops at one block. Note that ad_124 would have been the product with the higher per-unit contribution if it could be funded, but the cap makes it ineligible for this block.",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "answers_question": {
+   "verdict": "pass",
+   "note": "The answer names ad_123 as the lead product, which matches the client's question about maximizing retained eligible contribution within the service limit."
+  },
+  "requested_items_present": {
+   "verdict": "fail",
+   "note": "The client asked for a value calculation using the $22 and $25 signed contributions for each product, but the answer never computes the totals (220×$22 = $4,840 vs. 176×$25 = $4,400)."
+  },
+  "claims_supported": {
+   "verdict": "pass",
+   "note": "The return rates (44/858 ≈ 5.13% and 30/720 ≈ 4.17%) and the per-unit contribution comparison ($25 for ad_124 vs. $22 for ad_123) agree with the evidence."
+  },
+  "constraints_respected": {
+   "verdict": "pass",
+   "note": "The plan funds a single full $155 block to one scope, with no partial block and no second block, consistent with the written rules."
+  },
+  "test_design": {
+   "verdict": "na",
+   "note": "No test was proposed and none was requested."
+  },
+  "overall": "minor_issues",
+  "summary": "The recommendation of ad_123 is correct and its figures are accurate, but the answer omits the explicit contribution calculation the client requested and its framing that ad_124 is the higher-value option ignores that ad_123 yields more total contribution. The omission does not change the conclusion."
+ },
+ "usage": {
+  "input_tokens": 3007,
+  "output_tokens": 1603
+ }
+}

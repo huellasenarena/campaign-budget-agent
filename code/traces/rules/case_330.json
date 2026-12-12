@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_330  cutoff 2026-12-10  budget $135  objective cost_per_outcome\n\nQUESTION:\nThe latest performance deck credits one creative for confirmed free-gift claims. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_21 in scope_848 (Greater London, instagram_reels): 140 outcomes for $905.5; qualifies\n- ad_23 in scope_848 (Greater London, instagram_reels): 80 outcomes for $905.5; qualifies\n- ad_23 in scope_849 (West Midlands, instagram_reels): 50 outcomes for $962.1; qualifies\n\nADS:\n- ad_21: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\n- ad_23: copy \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" CTA \"Learn More\" media media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\n\nAD LIMIT NOTES (reported by the cutoff):\n- ad-limit_278 ad_21 scope_848 max $67.0 effective 2026-12-09: Placement approval for this variant and segment.\n- ad-limit_279 ad_23 scope_848 max $67.0 effective 2026-12-09: Placement approval for this variant and segment.",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": null,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2516,
+  "output_tokens": 592
+ }
+}

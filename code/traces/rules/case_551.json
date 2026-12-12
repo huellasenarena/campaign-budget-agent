@@ -1,0 +1,15 @@
+{
+ "prompt": "CASE case_551  cutoff 2026-10-10  budget $125  objective cost_per_outcome\n\nQUESTION:\nWhich creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\nCANDIDATE PLACEMENTS (eligible scopes):\n- ad_135 in scope_613 (Northeast, linkedin_feed): 66 outcomes for $307.74; already excluded: secondary 13.0% fails <= 12%\n- ad_136 in scope_613 (Northeast, linkedin_feed): 51 outcomes for $307.74; qualifies\n\nADS:\n- ad_135: copy \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\" CTA \"Open the starter exercise\" media media/cursor/review-agent-work-faster-1594766782215046.mp4\n- ad_136: copy \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\" CTA \"Sign Up\" media media/cursor/demo-first-review-1533986461599660.mp4",
+ "output": {
+  "exclusions": [],
+  "caps": [],
+  "shared_caps": [],
+  "min_confirmed_outcomes": null,
+  "max_placements": 1,
+  "blocks": null
+ },
+ "usage": {
+  "input_tokens": 2372,
+  "output_tokens": 381
+ }
+}
